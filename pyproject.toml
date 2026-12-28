@@ -1,0 +1,331 @@
+[project]
+name = "confabulation-detection"
+version = "0.1.0"
+description = "Unfaithful statements in retrieval-augmented answers about human gene targets: detection, structural subtypes, mitigation and attention-head ablation"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Adi Simhi" },
+    { name = "Tal Haklay" },
+    { name = "Vineet Verma" },
+    { name = "Dakota Robarts" },
+    { name = "Karin Noy" },
+    { name = "Mayur Khanna" },
+    { name = "Pei-Yun Sabrina Hsueh" },
+    { name = "Yonatan Belinkov" },
+    { name = "Hendrik Luuk" },
+]
+keywords = [
+    "confabulation",
+    "hallucination",
+    "retrieval-augmented generation",
+    "faithfulness",
+    "biomedical",
+    "LLM evaluation",
+    "attention heads",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+requires-python = "==3.14.*"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "httpx>=0.28.1",
+    "litellm>=1.110.2,<2",
+    "numpy>=2.5.5",
+    "pydantic>=2.14.4",
+    "scipy>=1.17",
+]
+
+[project.optional-dependencies]
+local = [
+    "datasets>=5.2",
+    "torch>=2.15",
+    "transformers>=5.25",
+    "zstandard>=0.25",
+]
+
+[project.urls]
+Repository = "https://github.com/pfizer-opensource/confabulation-detection"
+Issues = "https://github.com/pfizer-opensource/confabulation-detection/issues"
+
+[project.scripts]
+confabulation = "confabulation.main:main"
+confabulation-local = "confabulation.local_main:main"
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.40.2",
+    "confabulation-detection[local]",
+    "import-linter>=2.17",
+    "pyrefly>=1.5.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+    "scipy-stubs>=1.18.1.1",
+    "types-defusedxml>=0.7.0.20260504",
+]
+reproduce = [
+    "matplotlib>=3.11",
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+default-groups = ["dev", "reproduce"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.11.24,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "confabulation"
+namespace = true
+
+[tool.basedpyright]
+typeCheckingMode = "all"
+enableTypeIgnoreComments = false
+deprecateTypingAliases = true
+executionEnvironments = [
+    { root = "reproduce/figures.py", extraPaths = [".", "src"], reportUnknownMemberType = false },
+    { root = "src/confabulation/local_model.py", reportAny = false, reportUnknownMemberType = false, reportUnknownArgumentType = false, reportUnknownVariableType = false },
+    { root = "src/confabulation/head_ablation.py", reportAny = false, reportMissingTypeStubs = false, reportUnknownMemberType = false, reportUnknownArgumentType = false, reportUnknownVariableType = false },
+    { root = "tests/local", reportAny = false, reportMissingTypeStubs = false, reportUnknownMemberType = false, reportUnknownArgumentType = false, reportUnknownVariableType = false },
+    { root = "." },
+]
+
+[tool.pyrefly]
+preset = "all"
+errors = { partially-unknown-type = false }
+search-path = ["."]
+
+[[tool.pyrefly.sub-config]]
+matches = "src/confabulation/local_model.py"
+errors = { explicit-any-use = false, unknown-argument-type = false, unknown-attribute-access = false, unknown-variable-type = false }
+
+[[tool.pyrefly.sub-config]]
+matches = "src/confabulation/head_ablation.py"
+errors = { explicit-any-use = false, unknown-argument-type = false, unknown-attribute-access = false, unknown-variable-type = false }
+
+[[tool.pyrefly.sub-config]]
+matches = "tests/local/*.py"
+errors = { explicit-any-use = false, unknown-argument-type = false, unknown-attribute-access = false, unknown-variable-type = false }
+
+[tool.ruff]
+line-length = 100
+cache-dir = "~/.cache/ruff"
+
+[tool.ruff.lint]
+select = ["ALL"]
+ignore = ["COM812", "CPY001", "D", "EM101", "EM102", "INP001", "S101", "SIM300", "TC", "TRY003"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"dataclasses.asdict".msg = "Bind each field explicitly."
+"typing.cast".msg = "Parse at the boundary; never cast."
+"typing.Optional".msg = "Write `T | None`."
+"functools.cache".msg = "Build it once in main and pass it in."
+"functools.lru_cache".msg = "Build it once in main and pass it in."
+"os.environ".msg = "Only main reads the environment, through settings."
+"os.getenv".msg = "Only main reads the environment, through settings."
+"random.random".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.seed".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.choice".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.choices".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.shuffle".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.sample".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.randint".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.randrange".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.uniform".msg = "Randomness is an input: build one seeded generator and pass it in."
+"random.gauss".msg = "Randomness is an input: build one seeded generator and pass it in."
+"numpy.random.default_rng".msg = "Randomness is an input: main builds one numpy Generator and passes it in."
+"numpy.random.seed".msg = "Randomness is an input: main builds one numpy Generator and passes it in."
+"time.time".msg = "The clock is an input: main reads it and passes it in."
+"datetime.datetime.now".msg = "The clock is an input: main reads it and passes it in."
+
+[tool.ruff.lint.per-file-ignores]
+"src/confabulation/main.py" = ["S311"]  # a seeded pilot sample, not security
+"src/confabulation/synthetic_cases.py" = ["S311"]  # a seeded benchmark generator, not security
+"reproduce/study.py" = ["S311", "TID251"]  # the one place seeded generators are built
+"tests/**" = ["PLR2004", "S311", "TID251"]
+
+[tool.pytest]
+minversion = "9.0"
+testpaths = ["tests"]
+addopts = ["-ra", "--showlocals", "--import-mode=importlib", "-p", "no:cacheprovider"]
+strict = true
+filterwarnings = [
+    "error",
+    "ignore:Items? .* (are|is) using the `ReadOnly` qualifier:UserWarning:pydantic",
+    "ignore:Skipping device Apple Paravirtual device:UserWarning",
+]
+log_level = "INFO"
+
+[tool.typos.files]
+extend-exclude = ["data/", "croissant.json"]
+
+[tool.typos.default.extend-identifiers]
+GTPase = "GTPase"
+
+[tool.typos.default.extend-words]
+WNT = "WNT"
+Noy = "Noy"
+
+[tool.importlinter]
+root_packages = ["confabulation", "reproduce"]
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Sections stand on the data and the statistics, never the reverse"
+type = "layers"
+layers = [
+    "confabulation.main | confabulation.local_main",
+    "confabulation.local_runs",
+    "confabulation.runs | confabulation.collection",
+    "confabulation.journal | confabulation.subtyping | confabulation.validation | confabulation.ablation | confabulation.agreement",
+    "confabulation.adjudication | confabulation.subtyper | confabulation.flips | confabulation.synthetic_cases | confabulation.head_ablation",
+    "confabulation.evaluability | confabulation.generation | confabulation.local_model",
+    "confabulation.detection | confabulation.screening | confabulation.typology",
+    "confabulation.dataset | confabulation.statistics | confabulation.matching | confabulation.gateway | confabulation.genes | confabulation.questions | confabulation.corpus",
+    "confabulation.model_settings | confabulation.retrieval | confabulation.replies | confabulation.arguments",
+    "confabulation.files | confabulation.backoff | confabulation.whitespace",
+]
+
+[[tool.importlinter.contracts]]
+name = "The library never depends on the reproduction"
+type = "forbidden"
+source_modules = ["confabulation"]
+forbidden_modules = ["reproduce"]
+
+[[tool.importlinter.contracts]]
+name = "Only the gateway imports litellm, whose import fetches a price list unless told not to"
+type = "forbidden"
+source_modules = [
+    "confabulation.dataset",
+    "confabulation.statistics",
+    "confabulation.matching",
+    "confabulation.detection",
+    "confabulation.screening",
+    "confabulation.evaluability",
+    "confabulation.adjudication",
+    "confabulation.typology",
+    "confabulation.subtyper",
+    "confabulation.replies",
+    "confabulation.flips",
+    "confabulation.synthetic_cases",
+    "confabulation.genes",
+    "confabulation.questions",
+    "confabulation.retrieval",
+    "confabulation.corpus",
+    "confabulation.model_settings",
+    "confabulation.arguments",
+    "confabulation.files",
+    "confabulation.backoff",
+    "confabulation.whitespace",
+    "confabulation.runs",
+    "confabulation.subtyping",
+    "confabulation.validation",
+    "confabulation.ablation",
+    "confabulation.agreement",
+    "confabulation.local_model",
+    "confabulation.head_ablation",
+    "confabulation.local_runs",
+    "confabulation.local_main",
+    "reproduce",
+]
+forbidden_modules = ["litellm"]
+allow_indirect_imports = true
+
+[[tool.importlinter.contracts]]
+name = "Only the local stages import torch, transformers and datasets, an optional install"
+type = "forbidden"
+source_modules = [
+    "confabulation.main",
+    "confabulation.runs",
+    "confabulation.collection",
+    "confabulation.journal",
+    "confabulation.subtyping",
+    "confabulation.validation",
+    "confabulation.ablation",
+    "confabulation.agreement",
+    "confabulation.adjudication",
+    "confabulation.subtyper",
+    "confabulation.flips",
+    "confabulation.synthetic_cases",
+    "confabulation.evaluability",
+    "confabulation.replies",
+    "confabulation.generation",
+    "confabulation.detection",
+    "confabulation.screening",
+    "confabulation.typology",
+    "confabulation.dataset",
+    "confabulation.statistics",
+    "confabulation.matching",
+    "confabulation.gateway",
+    "confabulation.genes",
+    "confabulation.questions",
+    "confabulation.corpus",
+    "confabulation.model_settings",
+    "confabulation.retrieval",
+    "confabulation.arguments",
+    "confabulation.files",
+    "confabulation.backoff",
+    "confabulation.whitespace",
+    "reproduce",
+]
+forbidden_modules = ["torch", "transformers", "datasets"]
+
+[[tool.importlinter.contracts]]
+name = "Reproduction sections stand on the study, never on each other"
+type = "layers"
+layers = [
+    "reproduce.test_reproduce",
+    "reproduce.figures | reproduce.croissant",
+    "reproduce.sections",
+    "reproduce.detection | reproduce.subtyping | reproduce.mitigation | reproduce.validation | reproduce.ablation",
+    "reproduce.latex | reproduce.study",
+]
+
+[[tool.importlinter.contracts]]
+name = "Figures draw the built tables and compute no statistics of their own"
+type = "forbidden"
+source_modules = ["reproduce.figures"]
+forbidden_modules = [
+    "confabulation.statistics",
+    "confabulation.detection",
+    "confabulation.subtyping",
+    "confabulation.validation",
+    "confabulation.ablation",
+    "confabulation.matching",
+    "confabulation.screening",
+    "confabulation.evaluability",
+    "confabulation.adjudication",
+    "confabulation.typology",
+    "confabulation.subtyper",
+    "confabulation.replies",
+    "confabulation.flips",
+    "confabulation.synthetic_cases",
+    "confabulation.genes",
+    "confabulation.questions",
+    "confabulation.retrieval",
+    "confabulation.corpus",
+    "confabulation.runs",
+    "confabulation.main",
+]
+allow_indirect_imports = true

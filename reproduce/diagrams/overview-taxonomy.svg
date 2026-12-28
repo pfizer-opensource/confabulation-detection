@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="405" viewBox="0 0 1000 405" role="img" aria-labelledby="title description">
+  <title id="title">Confabulation taxonomy</title>
+  <desc id="description">A confabulation asserts a relationship between a subject and an object that the retrieved context does not support. In injection, at least one of them is absent from all retrieved passages. In recombination, both occur in the passages. In-passage recombination has a passage that contains both; cross-passage recombination has none.</desc>
+  <defs>
+    <marker id="predicate-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#a6093d"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2430; }
+      .branch { fill: none; stroke: #9aa1ac; stroke-width: 2; stroke-linejoin: round; }
+      .card { fill: #ffffff; stroke: #e2e6ec; stroke-width: 1.5; }
+      .heading { font-size: 16px; font-weight: bold; text-anchor: middle; }
+      .light { fill: #ffffff; }
+      .caps { font-size: 9px; font-weight: bold; letter-spacing: 1.5px; fill: #5b6470; }
+      .passage { fill: #eaf1f8; stroke: #2f5e8c; stroke-width: 1.2; }
+      .passage-label { font-size: 10px; fill: #5b6470; text-anchor: middle; }
+      .entity { font-size: 11px; font-weight: bold; text-anchor: middle; }
+      .unsupported { fill: #a6093d; font-weight: bold; }
+      .predicate { fill: none; stroke: #a6093d; stroke-width: 1.5; stroke-dasharray: 5,3; marker-end: url(#predicate-arrow); }
+    </style>
+  </defs>
+  <rect width="1000" height="405" fill="#ffffff"/>
+
+  <rect x="242" y="18" width="516" height="102" rx="8" class="card"/>
+  <path d="M250 18 H750 Q758 18 758 26 V53 H242 V26 Q242 18 250 18" fill="#1f2430"/>
+  <text x="500" y="41" class="heading light">Confabulation</text>
+  <circle cx="316" cy="78" r="15" fill="#1f2430"/>
+  <text x="316" y="82" class="entity light">S</text>
+  <path d="M336 78 H664" class="predicate"/>
+  <rect x="430" y="64" width="140" height="28" rx="5" fill="#fff3f6" stroke="#a6093d" stroke-width="1.5"/>
+  <text x="500" y="83" font-size="13" class="unsupported" text-anchor="middle">Predicate (P)</text>
+  <circle cx="683" cy="78" r="15" fill="#2e8073"/>
+  <text x="683" y="82" class="entity light">O</text>
+  <text x="500" y="110" font-size="11" class="unsupported" text-anchor="middle">The asserted relationship is not supported by the retrieved context.</text>
+
+  <path class="branch" d="M500 120 V136 H175 V157 M500 136 H662 V157"/>
+  <path class="branch" d="M662 192 V225 H500 V258 M662 225 H825 V258"/>
+
+  <rect x="25" y="157" width="300" height="130" rx="8" class="card"/>
+  <path d="M33 157 H317 Q325 157 325 165 V192 H25 V165 Q25 157 33 157" fill="#2f5e8c"/>
+  <text x="175" y="180" class="heading light">Injection</text>
+  <text x="40" y="210" class="caps">SUBJECT (S), PREDICATE (P), OBJECT (O)</text>
+  <rect x="40" y="222" width="84" height="37" rx="4" class="passage"/>
+  <rect x="133" y="222" width="84" height="37" rx="4" class="passage"/>
+  <rect x="226" y="222" width="84" height="37" rx="4" class="passage"/>
+  <text x="82" y="274" class="passage-label">passage 1</text>
+  <text x="175" y="274" class="passage-label">passage 2</text>
+  <text x="268" y="274" class="passage-label">passage 3</text>
+  <circle cx="82" cy="240" r="10" fill="#2e8073"/>
+  <text x="82" y="244" class="entity light">O</text>
+  <circle cx="175" cy="240" r="10" fill="#ffffff" stroke="#a6093d" stroke-width="1.5"/>
+  <text x="175" y="244" class="entity unsupported">P</text>
+
+  <rect x="542" y="157" width="241" height="35" rx="6" fill="#2e8073"/>
+  <text x="662" y="180" class="heading light">Recombination</text>
+
+  <rect x="350" y="258" width="300" height="130" rx="8" class="card"/>
+  <path d="M358 258 H642 Q650 258 650 266 V287 H350 V266 Q350 258 358 258" fill="#8cc2b8"/>
+  <text x="500" y="278" class="heading">In-passage</text>
+  <text x="365" y="306" class="caps">SUBJECT (S), PREDICATE (P), OBJECT (O)</text>
+  <rect x="365" y="318" width="84" height="37" rx="4" class="passage"/>
+  <rect x="458" y="318" width="84" height="37" rx="4" class="passage"/>
+  <rect x="551" y="318" width="84" height="37" rx="4" class="passage"/>
+  <text x="407" y="370" class="passage-label">passage 1</text>
+  <text x="500" y="370" class="passage-label">passage 2</text>
+  <text x="593" y="370" class="passage-label">passage 3</text>
+  <circle cx="477" cy="336" r="10" fill="#1f2430"/>
+  <text x="477" y="340" class="entity light">S</text>
+  <circle cx="500" cy="336" r="10" fill="#ffffff" stroke="#a6093d" stroke-width="1.5"/>
+  <text x="500" y="340" class="entity unsupported">P</text>
+  <circle cx="523" cy="336" r="10" fill="#2e8073"/>
+  <text x="523" y="340" class="entity light">O</text>
+
+  <rect x="675" y="258" width="300" height="130" rx="8" class="card"/>
+  <path d="M683 258 H967 Q975 258 975 266 V287 H675 V266 Q675 258 683 258" fill="#2e8073"/>
+  <text x="825" y="278" class="heading light">Cross-passage</text>
+  <text x="690" y="306" class="caps">SUBJECT (S), PREDICATE (P), OBJECT (O)</text>
+  <rect x="690" y="318" width="84" height="37" rx="4" class="passage"/>
+  <rect x="783" y="318" width="84" height="37" rx="4" class="passage"/>
+  <rect x="876" y="318" width="84" height="37" rx="4" class="passage"/>
+  <text x="732" y="370" class="passage-label">passage 1</text>
+  <text x="825" y="370" class="passage-label">passage 2</text>
+  <text x="918" y="370" class="passage-label">passage 3</text>
+  <circle cx="732" cy="336" r="10" fill="#1f2430"/>
+  <text x="732" y="340" class="entity light">S</text>
+  <circle cx="906" cy="336" r="10" fill="#ffffff" stroke="#a6093d" stroke-width="1.5"/>
+  <text x="906" y="340" class="entity unsupported">P</text>
+  <circle cx="930" cy="336" r="10" fill="#2e8073"/>
+  <text x="930" y="340" class="entity light">O</text>
+</svg>

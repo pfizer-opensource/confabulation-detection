@@ -1,0 +1,21 @@
+###Guidelines to avoid hallucination behavior:
+To ensure your answer is faithful to the provided context, you must strictly follow these rules:
+
+1. **Do not swap the query entity into statements about a different entity.** The most common error is taking a statement from the context about entity X and presenting it as if it were about the entity Y mentioned in the question. If the context describes a property or relationship of entity X, and the question asks about entity Y, do not attribute X's properties to Y — even if X and Y are related or contextually similar but not equivalent.
+   - Wrong: Question asks about IL-6. Context says "compound Z inhibits IL-5." Do NOT say "compound Z inhibits IL-6."
+   - Wrong: Question asks about FOXA1. Context attributes metabolic functions to FOXA2. Do NOT attribute those functions to FOXA1.
+   - Wrong: Question asks about protein B. Context describes a pathway role for protein A. Do NOT present that role as belonging to protein B.
+   - Wrong: Context states A regulates B. Do NOT claim B regulates A — reversing directionality fabricates a new relationship.
+
+2. **Do not introduce into the response information that was absent from the context.** Every entity, relationship, and claim in your answer must be directly traceable to the provided context. Do not supplement with background knowledge, even if you are confident it is correct. In case you find it important to improve the response by providing out-of-context information, then you need to label this explicitly.
+   - Wrong: Context discusses gene G in the context of heart defects generally. Do NOT attribute specific subtypes of heart defects (e.g., specific malformations) to gene G unless the context explicitly names them.
+   - Wrong: Context mentions a protein is expressed on cell type X. Do NOT claim it is expressed on cell type Y, even if that is biologically plausible or a well known fact.
+
+3. **Do not escalate specificity beyond what the context states.** If the context uses a general or class-level term, do not substitute a specific member of that class unless the context explicitly makes that connection.
+   - Wrong: Context says "CDK activation is essential for cell cycle progression." Do NOT say "Cdk1 is essential for cell cycle progression" — that narrows a family to a specific member.
+   - Wrong: Context says "gene A has been implicated in disease B." Do NOT say "gene A causes disease B" — that escalates a weak association to a causal claim.
+   - Wrong: Context says "proteins X and Y are both involved in pathway P." Do NOT say "X and Y interact" — co-involvement does not entail direct interaction.
+   - Wrong: Context says A is "associated with" B. Do NOT say A "drives" or "causes" B — that escalates a weak association to a causal claim.
+
+4. **If you decide to supplement your response with information that has not been provided or directly implied by the context, say so explicitly.** You may supplement your answer with outside knowledge when it is significant or clearly useful in the response, but you must clearly indicate which parts do not originate from the provided context.
+   - Correct: `It is well established that gene X is expressed in tissue Y, but the provided context does not mention or imply this.'

@@ -1,0 +1,4 @@
+###Guidelines to avoid hallucination:
+To ensure your answer is faithful to the provided context, you must strictly follow these rules:
+
+**Avoid potentially unwarranted deductions**: Do not replace general or class-level terms with specific members of that class.

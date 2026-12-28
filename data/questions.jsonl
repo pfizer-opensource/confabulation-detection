@@ -1,0 +1,1403 @@
+{"id": 0, "text": "What regulates OAS1 expression or activity?"}
+{"id": 1, "text": "What human diseases or phenotypes are associated with DHCR7 gene variants?"}
+{"id": 2, "text": "What human diseases or phenotypes are associated with HTR2A gene variants?"}
+{"id": 3, "text": "What evidence exists for therapeutic effects of HTR2A modulation in disease models?"}
+{"id": 4, "text": "What patient populations show altered HTR2A expression or activity?"}
+{"id": 5, "text": "What are the effects of HTR2A gene knockout or loss-of-function in animal models?"}
+{"id": 6, "text": "In what pathways and cellular functions is HTR1A involved?"}
+{"id": 7, "text": "What regulates HTR1A expression or activity?"}
+{"id": 8, "text": "What human diseases or phenotypes are associated with HTR1A gene variants?"}
+{"id": 9, "text": "In what pathways and cellular functions is AKAP12 involved?"}
+{"id": 10, "text": "In what pathways and cellular functions is AKAP4 involved?"}
+{"id": 11, "text": "What regulates AKAP4 expression or activity?"}
+{"id": 12, "text": "What is the tissue and cell-type expression pattern of AKAP4?"}
+{"id": 13, "text": "What evidence exists for therapeutic effects of AKAP4 modulation in disease models?"}
+{"id": 14, "text": "What patient populations show altered AKAP4 expression or activity?"}
+{"id": 15, "text": "In what pathways and cellular functions is ADAM17 involved?"}
+{"id": 16, "text": "What regulates ADAM17 expression or activity?"}
+{"id": 17, "text": "Are there existing compounds, inhibitors, or modulators for ADAM17?"}
+{"id": 18, "text": "What evidence exists for therapeutic effects of ADAM17 modulation in disease models?"}
+{"id": 19, "text": "What are the known protein-protein interactions and binding partners of ADAM17?"}
+{"id": 20, "text": "What structural and druggability information is available for ADAM17?"}
+{"id": 21, "text": "What regulates ADAM10 expression or activity?"}
+{"id": 22, "text": "Are there existing compounds, inhibitors, or modulators for ADAM10?"}
+{"id": 23, "text": "What evidence exists for therapeutic effects of ADAM10 modulation in disease models?"}
+{"id": 24, "text": "What patient populations show altered ADAM10 expression or activity?"}
+{"id": 25, "text": "In what pathways and cellular functions is ADAM28 involved?"}
+{"id": 26, "text": "In what pathways and cellular functions is ADAMTS18 involved?"}
+{"id": 27, "text": "What human diseases or phenotypes are associated with ADAMTS18 gene variants?"}
+{"id": 28, "text": "What is the tissue and cell-type expression pattern of ADAMTS18?"}
+{"id": 29, "text": "In what pathways and cellular functions is AKT1 involved?"}
+{"id": 30, "text": "What human diseases or phenotypes are associated with AKT1 gene variants?"}
+{"id": 31, "text": "In what pathways and cellular functions is AKT2 involved?"}
+{"id": 32, "text": "What is the tissue and cell-type expression pattern of AKT2?"}
+{"id": 33, "text": "Are there existing compounds, inhibitors, or modulators for AKT2?"}
+{"id": 34, "text": "In what pathways and cellular functions is ARF6 involved?"}
+{"id": 35, "text": "In what pathways and cellular functions is ARF4 involved?"}
+{"id": 36, "text": "In what pathways and cellular functions is ARID1A involved?"}
+{"id": 37, "text": "In what pathways and cellular functions is ARID3A involved?"}
+{"id": 38, "text": "In what pathways and cellular functions is ABCA1 involved?"}
+{"id": 39, "text": "What human diseases or phenotypes are associated with ABCA3 gene variants?"}
+{"id": 40, "text": "What is the tissue and cell-type expression pattern of ABCA3?"}
+{"id": 41, "text": "In what pathways and cellular functions is ABCA7 involved?"}
+{"id": 42, "text": "What human diseases or phenotypes are associated with ABCA7 gene variants?"}
+{"id": 43, "text": "What evidence exists for therapeutic effects of ABCA7 modulation in disease models?"}
+{"id": 44, "text": "In what pathways and cellular functions is ABCC1 involved?"}
+{"id": 45, "text": "What regulates ABCC2 expression or activity?"}
+{"id": 46, "text": "What human diseases or phenotypes are associated with ABCC8 gene variants?"}
+{"id": 47, "text": "What human diseases or phenotypes are associated with ABCC6 gene variants?"}
+{"id": 48, "text": "What human diseases or phenotypes are associated with ABCC9 gene variants?"}
+{"id": 49, "text": "In what pathways and cellular functions is ABCG2 involved?"}
+{"id": 50, "text": "What human diseases or phenotypes are associated with ABCG2 gene variants?"}
+{"id": 51, "text": "What is the tissue and cell-type expression pattern of ABCG2?"}
+{"id": 52, "text": "Are there existing compounds, inhibitors, or modulators for ABCG2?"}
+{"id": 53, "text": "What evidence exists for therapeutic effects of ABCG2 modulation in disease models?"}
+{"id": 54, "text": "What regulates ABCG1 expression or activity?"}
+{"id": 55, "text": "In what pathways and cellular functions is BCL2L1 involved?"}
+{"id": 56, "text": "What is the tissue and cell-type expression pattern of BCL2L1?"}
+{"id": 57, "text": "Are there existing compounds, inhibitors, or modulators for BCL2L1?"}
+{"id": 58, "text": "In what pathways and cellular functions is BRCA1 involved?"}
+{"id": 59, "text": "What regulates BRCA1 expression or activity?"}
+{"id": 60, "text": "What human diseases or phenotypes are associated with BRCA1 gene variants?"}
+{"id": 61, "text": "In what pathways and cellular functions is BRCA2 involved?"}
+{"id": 62, "text": "What human diseases or phenotypes are associated with BRCA2 gene variants?"}
+{"id": 63, "text": "In what pathways and cellular functions is CCL2 involved?"}
+{"id": 64, "text": "What regulates CCL2 expression or activity?"}
+{"id": 65, "text": "What is the tissue and cell-type expression pattern of CCL2?"}
+{"id": 66, "text": "Are there existing compounds, inhibitors, or modulators for CCL2?"}
+{"id": 67, "text": "What evidence exists for therapeutic effects of CCL2 modulation in disease models?"}
+{"id": 68, "text": "In what pathways and cellular functions is CCL5 involved?"}
+{"id": 69, "text": "What regulates CCL5 expression or activity?"}
+{"id": 70, "text": "What human diseases or phenotypes are associated with CCL5 gene variants?"}
+{"id": 71, "text": "What is the tissue and cell-type expression pattern of CCL5?"}
+{"id": 72, "text": "Are there existing compounds, inhibitors, or modulators for CCL5?"}
+{"id": 73, "text": "What patient populations show altered CCL5 expression or activity?"}
+{"id": 74, "text": "In what pathways and cellular functions is CCL3 involved?"}
+{"id": 75, "text": "In what pathways and cellular functions is CCL17 involved?"}
+{"id": 76, "text": "What is the tissue and cell-type expression pattern of CCL17?"}
+{"id": 77, "text": "In what pathways and cellular functions is CCL4 involved?"}
+{"id": 78, "text": "In what pathways and cellular functions is CCL19 involved?"}
+{"id": 79, "text": "In what pathways and cellular functions is CCL23 involved?"}
+{"id": 80, "text": "In what pathways and cellular functions is CCR5 involved?"}
+{"id": 81, "text": "What regulates CCR5 expression or activity?"}
+{"id": 82, "text": "What human diseases or phenotypes are associated with CCR5 gene variants?"}
+{"id": 83, "text": "What is the tissue and cell-type expression pattern of CCR5?"}
+{"id": 84, "text": "Are there existing compounds, inhibitors, or modulators for CCR5?"}
+{"id": 85, "text": "What evidence exists for therapeutic effects of CCR5 modulation in disease models?"}
+{"id": 86, "text": "What are the known protein-protein interactions and binding partners of CCR5?"}
+{"id": 87, "text": "What are the effects of CCR5 gene knockout or loss-of-function in animal models?"}
+{"id": 88, "text": "What structural and druggability information is available for CCR5?"}
+{"id": 89, "text": "In what pathways and cellular functions is CCR2 involved?"}
+{"id": 90, "text": "What human diseases or phenotypes are associated with CCR2 gene variants?"}
+{"id": 91, "text": "Are there existing compounds, inhibitors, or modulators for CCR2?"}
+{"id": 92, "text": "What evidence exists for therapeutic effects of CCR2 modulation in disease models?"}
+{"id": 93, "text": "In what pathways and cellular functions is CCR7 involved?"}
+{"id": 94, "text": "In what pathways and cellular functions is CCR1 involved?"}
+{"id": 95, "text": "What regulates CCR1 expression or activity?"}
+{"id": 96, "text": "In what pathways and cellular functions is CXCL8 involved?"}
+{"id": 97, "text": "What regulates CXCL8 expression or activity?"}
+{"id": 98, "text": "What human diseases or phenotypes are associated with CXCL8 gene variants?"}
+{"id": 99, "text": "What is the tissue and cell-type expression pattern of CXCL8?"}
+{"id": 100, "text": "In what pathways and cellular functions is CXCL12 involved?"}
+{"id": 101, "text": "What is the tissue and cell-type expression pattern of CXCL12?"}
+{"id": 102, "text": "In what pathways and cellular functions is CXCL10 involved?"}
+{"id": 103, "text": "What regulates CXCL10 expression or activity?"}
+{"id": 104, "text": "What is the tissue and cell-type expression pattern of CXCL10?"}
+{"id": 105, "text": "What evidence exists for therapeutic effects of CXCL10 modulation in disease models?"}
+{"id": 106, "text": "What patient populations show altered CXCL10 expression or activity?"}
+{"id": 107, "text": "In what pathways and cellular functions is CX3CL1 involved?"}
+{"id": 108, "text": "What regulates CX3CL1 expression or activity?"}
+{"id": 109, "text": "What is the tissue and cell-type expression pattern of CX3CL1?"}
+{"id": 110, "text": "In what pathways and cellular functions is CXCL1 involved?"}
+{"id": 111, "text": "In what pathways and cellular functions is CXCL9 involved?"}
+{"id": 112, "text": "In what pathways and cellular functions is CXCL5 involved?"}
+{"id": 113, "text": "What regulates CXCL5 expression or activity?"}
+{"id": 114, "text": "In what pathways and cellular functions is CXCL11 involved?"}
+{"id": 115, "text": "In what pathways and cellular functions is CXCL2 involved?"}
+{"id": 116, "text": "What is the tissue and cell-type expression pattern of CXCL2?"}
+{"id": 117, "text": "What evidence exists for therapeutic effects of CXCL2 modulation in disease models?"}
+{"id": 118, "text": "In what pathways and cellular functions is CXCL17 involved?"}
+{"id": 119, "text": "In what pathways and cellular functions is CXCR4 involved?"}
+{"id": 120, "text": "What regulates CXCR4 expression or activity?"}
+{"id": 121, "text": "What is the tissue and cell-type expression pattern of CXCR4?"}
+{"id": 122, "text": "Are there existing compounds, inhibitors, or modulators for CXCR4?"}
+{"id": 123, "text": "What evidence exists for therapeutic effects of CXCR4 modulation in disease models?"}
+{"id": 124, "text": "What patient populations show altered CXCR4 expression or activity?"}
+{"id": 125, "text": "What are the known protein-protein interactions and binding partners of CXCR4?"}
+{"id": 126, "text": "What are the effects of CXCR4 gene knockout or loss-of-function in animal models?"}
+{"id": 127, "text": "In what pathways and cellular functions is CXCR2 involved?"}
+{"id": 128, "text": "What is the tissue and cell-type expression pattern of CXCR2?"}
+{"id": 129, "text": "Are there existing compounds, inhibitors, or modulators for CXCR2?"}
+{"id": 130, "text": "What evidence exists for therapeutic effects of CXCR2 modulation in disease models?"}
+{"id": 131, "text": "What are the known protein-protein interactions and binding partners of CXCR2?"}
+{"id": 132, "text": "In what pathways and cellular functions is CX3CR1 involved?"}
+{"id": 133, "text": "What regulates CX3CR1 expression or activity?"}
+{"id": 134, "text": "What is the tissue and cell-type expression pattern of CX3CR1?"}
+{"id": 135, "text": "What evidence exists for therapeutic effects of CX3CR1 modulation in disease models?"}
+{"id": 136, "text": "What toxic or adverse effects are associated with CX3CR1 inhibition?"}
+{"id": 137, "text": "What patient populations show altered CX3CR1 expression or activity?"}
+{"id": 138, "text": "What are the effects of CX3CR1 gene knockout or loss-of-function in animal models?"}
+{"id": 139, "text": "In what pathways and cellular functions is CXCR3 involved?"}
+{"id": 140, "text": "What regulates CXCR3 expression or activity?"}
+{"id": 141, "text": "What is the tissue and cell-type expression pattern of CXCR3?"}
+{"id": 142, "text": "Are there existing compounds, inhibitors, or modulators for CXCR3?"}
+{"id": 143, "text": "What evidence exists for therapeutic effects of CXCR3 modulation in disease models?"}
+{"id": 144, "text": "What are the known protein-protein interactions and binding partners of CXCR3?"}
+{"id": 145, "text": "In what pathways and cellular functions is CNOT3 involved?"}
+{"id": 146, "text": "In what pathways and cellular functions is CD4 involved?"}
+{"id": 147, "text": "In what pathways and cellular functions is CD44 involved?"}
+{"id": 148, "text": "What regulates CD44 expression or activity?"}
+{"id": 149, "text": "What is the tissue and cell-type expression pattern of CD44?"}
+{"id": 150, "text": "Are there existing compounds, inhibitors, or modulators for CD44?"}
+{"id": 151, "text": "What regulates CD14 expression or activity?"}
+{"id": 152, "text": "What is the tissue and cell-type expression pattern of CD14?"}
+{"id": 153, "text": "In what pathways and cellular functions is CD40 involved?"}
+{"id": 154, "text": "What is the tissue and cell-type expression pattern of CD40?"}
+{"id": 155, "text": "Are there existing compounds, inhibitors, or modulators for CD40?"}
+{"id": 156, "text": "What evidence exists for therapeutic effects of CD40 modulation in disease models?"}
+{"id": 157, "text": "What are the known protein-protein interactions and binding partners of CD40?"}
+{"id": 158, "text": "What regulates CD36 expression or activity?"}
+{"id": 159, "text": "In what pathways and cellular functions is CD28 involved?"}
+{"id": 160, "text": "In what pathways and cellular functions is CD163 involved?"}
+{"id": 161, "text": "What regulates CD163 expression or activity?"}
+{"id": 162, "text": "What is the tissue and cell-type expression pattern of CD163?"}
+{"id": 163, "text": "In what pathways and cellular functions is CD81 involved?"}
+{"id": 164, "text": "In what pathways and cellular functions is CD55 involved?"}
+{"id": 165, "text": "What human diseases or phenotypes are associated with CD55 gene variants?"}
+{"id": 166, "text": "What is the tissue and cell-type expression pattern of CD55?"}
+{"id": 167, "text": "In what pathways and cellular functions is CD46 involved?"}
+{"id": 168, "text": "What regulates CD46 expression or activity?"}
+{"id": 169, "text": "In what pathways and cellular functions is CD59 involved?"}
+{"id": 170, "text": "What is the tissue and cell-type expression pattern of CD59?"}
+{"id": 171, "text": "In what pathways and cellular functions is CD9 involved?"}
+{"id": 172, "text": "In what pathways and cellular functions is CD86 involved?"}
+{"id": 173, "text": "What is the tissue and cell-type expression pattern of CD86?"}
+{"id": 174, "text": "In what pathways and cellular functions is CD80 involved?"}
+{"id": 175, "text": "What regulates CD80 expression or activity?"}
+{"id": 176, "text": "What is the tissue and cell-type expression pattern of CD80?"}
+{"id": 177, "text": "In what pathways and cellular functions is CD63 involved?"}
+{"id": 178, "text": "In what pathways and cellular functions is CD151 involved?"}
+{"id": 179, "text": "In what pathways and cellular functions is CD19 involved?"}
+{"id": 180, "text": "What human diseases or phenotypes are associated with CD19 gene variants?"}
+{"id": 181, "text": "Are there existing compounds, inhibitors, or modulators for CD19?"}
+{"id": 182, "text": "What toxic or adverse effects are associated with CD19 inhibition?"}
+{"id": 183, "text": "In what pathways and cellular functions is CD70 involved?"}
+{"id": 184, "text": "In what pathways and cellular functions is CD83 involved?"}
+{"id": 185, "text": "What regulates CD83 expression or activity?"}
+{"id": 186, "text": "In what pathways and cellular functions is CD109 involved?"}
+{"id": 187, "text": "What is the tissue and cell-type expression pattern of CD109?"}
+{"id": 188, "text": "In what pathways and cellular functions is CD93 involved?"}
+{"id": 189, "text": "What is the tissue and cell-type expression pattern of CD93?"}
+{"id": 190, "text": "What evidence exists for therapeutic effects of CD93 modulation in disease models?"}
+{"id": 191, "text": "What patient populations show altered CD93 expression or activity?"}
+{"id": 192, "text": "In what pathways and cellular functions is DAB2 involved?"}
+{"id": 193, "text": "In what pathways and cellular functions is DDX56 involved?"}
+{"id": 194, "text": "In what pathways and cellular functions is E2F1 involved?"}
+{"id": 195, "text": "What regulates E2F1 expression or activity?"}
+{"id": 196, "text": "What human diseases or phenotypes are associated with E2F1 gene variants?"}
+{"id": 197, "text": "In what pathways and cellular functions is E2F5 involved?"}
+{"id": 198, "text": "What regulates E2F5 expression or activity?"}
+{"id": 199, "text": "In what pathways and cellular functions is ELAVL1 involved?"}
+{"id": 200, "text": "In what pathways and cellular functions is ELOVL4 involved?"}
+{"id": 201, "text": "In what pathways and cellular functions is EPHA2 involved?"}
+{"id": 202, "text": "In what pathways and cellular functions is EPHA3 involved?"}
+{"id": 203, "text": "What human diseases or phenotypes are associated with EPHA1 gene variants?"}
+{"id": 204, "text": "What human diseases or phenotypes are associated with ERCC2 gene variants?"}
+{"id": 205, "text": "In what pathways and cellular functions is FBXO7 involved?"}
+{"id": 206, "text": "What regulates FBXO7 expression or activity?"}
+{"id": 207, "text": "What human diseases or phenotypes are associated with FBXO7 gene variants?"}
+{"id": 208, "text": "In what pathways and cellular functions is FBXO2 involved?"}
+{"id": 209, "text": "What human diseases or phenotypes are associated with FBXO2 gene variants?"}
+{"id": 210, "text": "In what pathways and cellular functions is GPR35 involved?"}
+{"id": 211, "text": "What is the tissue and cell-type expression pattern of GPR35?"}
+{"id": 212, "text": "In what pathways and cellular functions is GPR61 involved?"}
+{"id": 213, "text": "What regulates GPR61 expression or activity?"}
+{"id": 214, "text": "What is the tissue and cell-type expression pattern of GPR61?"}
+{"id": 215, "text": "In what pathways and cellular functions is GRK2 involved?"}
+{"id": 216, "text": "What regulates GRK2 expression or activity?"}
+{"id": 217, "text": "Are there existing compounds, inhibitors, or modulators for GRK2?"}
+{"id": 218, "text": "What evidence exists for therapeutic effects of GRK2 modulation in disease models?"}
+{"id": 219, "text": "What patient populations show altered GRK2 expression or activity?"}
+{"id": 220, "text": "In what pathways and cellular functions is GRK5 involved?"}
+{"id": 221, "text": "In what pathways and cellular functions is GATA3 involved?"}
+{"id": 222, "text": "In what pathways and cellular functions is GATA1 involved?"}
+{"id": 223, "text": "In what pathways and cellular functions is GATA4 involved?"}
+{"id": 224, "text": "What human diseases or phenotypes are associated with GATA4 gene variants?"}
+{"id": 225, "text": "What is the tissue and cell-type expression pattern of GATA4?"}
+{"id": 226, "text": "In what pathways and cellular functions is GATA6 involved?"}
+{"id": 227, "text": "What human diseases or phenotypes are associated with GATA6 gene variants?"}
+{"id": 228, "text": "What is the tissue and cell-type expression pattern of GATA6?"}
+{"id": 229, "text": "In what pathways and cellular functions is GLI1 involved?"}
+{"id": 230, "text": "What regulates GLI1 expression or activity?"}
+{"id": 231, "text": "Are there existing compounds, inhibitors, or modulators for GLI1?"}
+{"id": 232, "text": "In what pathways and cellular functions is GLI2 involved?"}
+{"id": 233, "text": "What regulates GLI2 expression or activity?"}
+{"id": 234, "text": "Are there existing compounds, inhibitors, or modulators for GLI2?"}
+{"id": 235, "text": "What evidence exists for therapeutic effects of GLI2 modulation in disease models?"}
+{"id": 236, "text": "In what pathways and cellular functions is HTRA2 involved?"}
+{"id": 237, "text": "What regulates HTRA2 expression or activity?"}
+{"id": 238, "text": "In what pathways and cellular functions is JAK2 involved?"}
+{"id": 239, "text": "What human diseases or phenotypes are associated with JAK2 gene variants?"}
+{"id": 240, "text": "Are there existing compounds, inhibitors, or modulators for JAK2?"}
+{"id": 241, "text": "What evidence exists for therapeutic effects of JAK2 modulation in disease models?"}
+{"id": 242, "text": "In what pathways and cellular functions is JAK1 involved?"}
+{"id": 243, "text": "In what pathways and cellular functions is KLF4 involved?"}
+{"id": 244, "text": "In what pathways and cellular functions is KLF6 involved?"}
+{"id": 245, "text": "In what pathways and cellular functions is KLF9 involved?"}
+{"id": 246, "text": "In what pathways and cellular functions is KLF10 involved?"}
+{"id": 247, "text": "What regulates KLF10 expression or activity?"}
+{"id": 248, "text": "What human diseases or phenotypes are associated with KLF10 gene variants?"}
+{"id": 249, "text": "What is the tissue and cell-type expression pattern of KLF10?"}
+{"id": 250, "text": "In what pathways and cellular functions is KLF15 involved?"}
+{"id": 251, "text": "What regulates KLF15 expression or activity?"}
+{"id": 252, "text": "What is the tissue and cell-type expression pattern of KLF15?"}
+{"id": 253, "text": "In what pathways and cellular functions is KLF17 involved?"}
+{"id": 254, "text": "In what pathways and cellular functions is LRP1 involved?"}
+{"id": 255, "text": "In what pathways and cellular functions is LRP5 involved?"}
+{"id": 256, "text": "What human diseases or phenotypes are associated with LRP5 gene variants?"}
+{"id": 257, "text": "In what pathways and cellular functions is LIMK1 involved?"}
+{"id": 258, "text": "What regulates LIMK1 expression or activity?"}
+{"id": 259, "text": "Are there existing compounds, inhibitors, or modulators for LIMK1?"}
+{"id": 260, "text": "What evidence exists for therapeutic effects of LIMK1 modulation in disease models?"}
+{"id": 261, "text": "What regulates MX1 expression or activity?"}
+{"id": 262, "text": "What human diseases or phenotypes are associated with NAT2 gene variants?"}
+{"id": 263, "text": "What human diseases or phenotypes are associated with ND6 gene variants?"}
+{"id": 264, "text": "In what pathways and cellular functions is NOX4 involved?"}
+{"id": 265, "text": "What regulates NOX4 expression or activity?"}
+{"id": 266, "text": "What is the tissue and cell-type expression pattern of NOX4?"}
+{"id": 267, "text": "Are there existing compounds, inhibitors, or modulators for NOX4?"}
+{"id": 268, "text": "What evidence exists for therapeutic effects of NOX4 modulation in disease models?"}
+{"id": 269, "text": "In what pathways and cellular functions is NOX1 involved?"}
+{"id": 270, "text": "What regulates NOX1 expression or activity?"}
+{"id": 271, "text": "Are there existing compounds, inhibitors, or modulators for NOX1?"}
+{"id": 272, "text": "What regulates NOX5 expression or activity?"}
+{"id": 273, "text": "What is the tissue and cell-type expression pattern of NOX5?"}
+{"id": 274, "text": "What human diseases or phenotypes are associated with NEK9 gene variants?"}
+{"id": 275, "text": "In what pathways and cellular functions is NEK7 involved?"}
+{"id": 276, "text": "In what pathways and cellular functions is NLRC5 involved?"}
+{"id": 277, "text": "In what pathways and cellular functions is NLRC4 involved?"}
+{"id": 278, "text": "In what pathways and cellular functions is NLRP3 involved?"}
+{"id": 279, "text": "What regulates NLRP3 expression or activity?"}
+{"id": 280, "text": "What human diseases or phenotypes are associated with NLRP3 gene variants?"}
+{"id": 281, "text": "Are there existing compounds, inhibitors, or modulators for NLRP3?"}
+{"id": 282, "text": "What evidence exists for therapeutic effects of NLRP3 modulation in disease models?"}
+{"id": 283, "text": "What patient populations show altered NLRP3 expression or activity?"}
+{"id": 284, "text": "What are the known protein-protein interactions and binding partners of NLRP3?"}
+{"id": 285, "text": "What are the effects of NLRP3 gene knockout or loss-of-function in animal models?"}
+{"id": 286, "text": "In what pathways and cellular functions is NPC1 involved?"}
+{"id": 287, "text": "What human diseases or phenotypes are associated with NPC1 gene variants?"}
+{"id": 288, "text": "Are there existing compounds, inhibitors, or modulators for NPC1?"}
+{"id": 289, "text": "In what pathways and cellular functions is NPC2 involved?"}
+{"id": 290, "text": "What regulates NPC2 expression or activity?"}
+{"id": 291, "text": "What regulates POU5F1 expression or activity?"}
+{"id": 292, "text": "In what pathways and cellular functions is PIM1 involved?"}
+{"id": 293, "text": "What regulates PIM1 expression or activity?"}
+{"id": 294, "text": "Are there existing compounds, inhibitors, or modulators for PIM1?"}
+{"id": 295, "text": "In what pathways and cellular functions is PIM2 involved?"}
+{"id": 296, "text": "In what pathways and cellular functions is RAB5A involved?"}
+{"id": 297, "text": "In what pathways and cellular functions is RAB27A involved?"}
+{"id": 298, "text": "What human diseases or phenotypes are associated with RAB27A gene variants?"}
+{"id": 299, "text": "What is the tissue and cell-type expression pattern of RAB27A?"}
+{"id": 300, "text": "In what pathways and cellular functions is RAB3A involved?"}
+{"id": 301, "text": "In what pathways and cellular functions is RAB22A involved?"}
+{"id": 302, "text": "In what pathways and cellular functions is RUNX1 involved?"}
+{"id": 303, "text": "In what pathways and cellular functions is RUNX2 involved?"}
+{"id": 304, "text": "What human diseases or phenotypes are associated with RUNX2 gene variants?"}
+{"id": 305, "text": "In what pathways and cellular functions is RUNX3 involved?"}
+{"id": 306, "text": "What regulates RUNX3 expression or activity?"}
+{"id": 307, "text": "Are there existing compounds, inhibitors, or modulators for RUNX3?"}
+{"id": 308, "text": "In what pathways and cellular functions is RAC1 involved?"}
+{"id": 309, "text": "What regulates RAC1 expression or activity?"}
+{"id": 310, "text": "Are there existing compounds, inhibitors, or modulators for RAC1?"}
+{"id": 311, "text": "What patient populations show altered RAC1 expression or activity?"}
+{"id": 312, "text": "What are the effects of RAC1 gene knockout or loss-of-function in animal models?"}
+{"id": 313, "text": "What structural and druggability information is available for RAC1?"}
+{"id": 314, "text": "In what pathways and cellular functions is RECQL4 involved?"}
+{"id": 315, "text": "In what pathways and cellular functions is ROCK1 involved?"}
+{"id": 316, "text": "In what pathways and cellular functions is ROCK2 involved?"}
+{"id": 317, "text": "What regulates ROCK2 expression or activity?"}
+{"id": 318, "text": "Are there existing compounds, inhibitors, or modulators for ROCK2?"}
+{"id": 319, "text": "In what pathways and cellular functions is S100A9 involved?"}
+{"id": 320, "text": "What is the tissue and cell-type expression pattern of S100A9?"}
+{"id": 321, "text": "In what pathways and cellular functions is S100A4 involved?"}
+{"id": 322, "text": "In what pathways and cellular functions is S100A8 involved?"}
+{"id": 323, "text": "What is the tissue and cell-type expression pattern of S100A8?"}
+{"id": 324, "text": "In what pathways and cellular functions is S100A7 involved?"}
+{"id": 325, "text": "What regulates S100A7 expression or activity?"}
+{"id": 326, "text": "In what pathways and cellular functions is S100A12 involved?"}
+{"id": 327, "text": "In what pathways and cellular functions is S100A10 involved?"}
+{"id": 328, "text": "In what pathways and cellular functions is S100A13 involved?"}
+{"id": 329, "text": "In what pathways and cellular functions is SKP2 involved?"}
+{"id": 330, "text": "In what pathways and cellular functions is SETD7 involved?"}
+{"id": 331, "text": "In what pathways and cellular functions is SMAD4 involved?"}
+{"id": 332, "text": "What human diseases or phenotypes are associated with SMAD4 gene variants?"}
+{"id": 333, "text": "In what pathways and cellular functions is SMAD3 involved?"}
+{"id": 334, "text": "In what pathways and cellular functions is SMAD2 involved?"}
+{"id": 335, "text": "In what pathways and cellular functions is SMAD7 involved?"}
+{"id": 336, "text": "What regulates SMAD7 expression or activity?"}
+{"id": 337, "text": "In what pathways and cellular functions is SMAD6 involved?"}
+{"id": 338, "text": "What regulates SMAD6 expression or activity?"}
+{"id": 339, "text": "In what pathways and cellular functions is SOX2 involved?"}
+{"id": 340, "text": "What human diseases or phenotypes are associated with SOX2 gene variants?"}
+{"id": 341, "text": "What is the tissue and cell-type expression pattern of SOX2?"}
+{"id": 342, "text": "In what pathways and cellular functions is SOX9 involved?"}
+{"id": 343, "text": "In what pathways and cellular functions is SOX10 involved?"}
+{"id": 344, "text": "What human diseases or phenotypes are associated with SOX10 gene variants?"}
+{"id": 345, "text": "What is the tissue and cell-type expression pattern of SOX10?"}
+{"id": 346, "text": "In what pathways and cellular functions is SOX18 involved?"}
+{"id": 347, "text": "What regulates SOX18 expression or activity?"}
+{"id": 348, "text": "What human diseases or phenotypes are associated with SOX18 gene variants?"}
+{"id": 349, "text": "In what pathways and cellular functions is SENP7 involved?"}
+{"id": 350, "text": "What regulates SENP7 expression or activity?"}
+{"id": 351, "text": "What human diseases or phenotypes are associated with SMARCA4 gene variants?"}
+{"id": 352, "text": "What regulates SP1 expression or activity?"}
+{"id": 353, "text": "What regulates SP4 expression or activity?"}
+{"id": 354, "text": "What human diseases or phenotypes are associated with SP4 gene variants?"}
+{"id": 355, "text": "What is the tissue and cell-type expression pattern of SP4?"}
+{"id": 356, "text": "What regulates TBX3 expression or activity?"}
+{"id": 357, "text": "What human diseases or phenotypes are associated with TBX1 gene variants?"}
+{"id": 358, "text": "What regulates TBX20 expression or activity?"}
+{"id": 359, "text": "What human diseases or phenotypes are associated with TBX20 gene variants?"}
+{"id": 360, "text": "What is the tissue and cell-type expression pattern of TBX20?"}
+{"id": 361, "text": "In what pathways and cellular functions is TAB2 involved?"}
+{"id": 362, "text": "In what pathways and cellular functions is TIMP1 involved?"}
+{"id": 363, "text": "In what pathways and cellular functions is TIMP2 involved?"}
+{"id": 364, "text": "In what pathways and cellular functions is TIMP3 involved?"}
+{"id": 365, "text": "In what pathways and cellular functions is TIMP4 involved?"}
+{"id": 366, "text": "What is the tissue and cell-type expression pattern of TIMP4?"}
+{"id": 367, "text": "What evidence exists for therapeutic effects of TIMP4 modulation in disease models?"}
+{"id": 368, "text": "In what pathways and cellular functions is TNFAIP3 involved?"}
+{"id": 369, "text": "What regulates TNFAIP3 expression or activity?"}
+{"id": 370, "text": "In what pathways and cellular functions is TRAF6 involved?"}
+{"id": 371, "text": "What regulates TRAF6 expression or activity?"}
+{"id": 372, "text": "Are there existing compounds, inhibitors, or modulators for TRAF6?"}
+{"id": 373, "text": "What evidence exists for therapeutic effects of TRAF6 modulation in disease models?"}
+{"id": 374, "text": "What are the known protein-protein interactions and binding partners of TRAF6?"}
+{"id": 375, "text": "In what pathways and cellular functions is TRAF2 involved?"}
+{"id": 376, "text": "In what pathways and cellular functions is TRAF3 involved?"}
+{"id": 377, "text": "In what pathways and cellular functions is TRAF4 involved?"}
+{"id": 378, "text": "In what pathways and cellular functions is TSC2 involved?"}
+{"id": 379, "text": "What human diseases or phenotypes are associated with TSC2 gene variants?"}
+{"id": 380, "text": "In what pathways and cellular functions is TSC1 involved?"}
+{"id": 381, "text": "What human diseases or phenotypes are associated with TSC1 gene variants?"}
+{"id": 382, "text": "What human diseases or phenotypes are associated with UGT1A1 gene variants?"}
+{"id": 383, "text": "Are there existing compounds, inhibitors, or modulators for UGT1A1?"}
+{"id": 384, "text": "What patient populations show altered UGT1A1 expression or activity?"}
+{"id": 385, "text": "In what pathways and cellular functions is UGT1A4 involved?"}
+{"id": 386, "text": "What regulates UGT1A4 expression or activity?"}
+{"id": 387, "text": "Are there existing compounds, inhibitors, or modulators for UGT1A4?"}
+{"id": 388, "text": "What patient populations show altered UGT1A4 expression or activity?"}
+{"id": 389, "text": "What structural and druggability information is available for UGT1A4?"}
+{"id": 390, "text": "In what pathways and cellular functions is WNK1 involved?"}
+{"id": 391, "text": "In what pathways and cellular functions is WNK4 involved?"}
+{"id": 392, "text": "What regulates WNK4 expression or activity?"}
+{"id": 393, "text": "What human diseases or phenotypes are associated with WNK4 gene variants?"}
+{"id": 394, "text": "What human diseases or phenotypes are associated with WNT1 gene variants?"}
+{"id": 395, "text": "In what pathways and cellular functions is WNT11 involved?"}
+{"id": 396, "text": "In what pathways and cellular functions is WNT5A involved?"}
+{"id": 397, "text": "What regulates WNT5A expression or activity?"}
+{"id": 398, "text": "In what pathways and cellular functions is WNT3A involved?"}
+{"id": 399, "text": "In what pathways and cellular functions is XRCC1 involved?"}
+{"id": 400, "text": "What human diseases or phenotypes are associated with XRCC1 gene variants?"}
+{"id": 401, "text": "In what pathways and cellular functions is XRCC5 involved?"}
+{"id": 402, "text": "What human diseases or phenotypes are associated with XRCC5 gene variants?"}
+{"id": 403, "text": "In what pathways and cellular functions is XRCC4 involved?"}
+{"id": 404, "text": "What regulates ZIC3 expression or activity?"}
+{"id": 405, "text": "What human diseases or phenotypes are associated with ZIC3 gene variants?"}
+{"id": 406, "text": "In what pathways and cellular functions is ABI1 involved?"}
+{"id": 407, "text": "In what pathways and cellular functions is ABI2 involved?"}
+{"id": 408, "text": "In what pathways and cellular functions is ATF4 involved?"}
+{"id": 409, "text": "What regulates ATF4 expression or activity?"}
+{"id": 410, "text": "In what pathways and cellular functions is ATF3 involved?"}
+{"id": 411, "text": "In what pathways and cellular functions is ATF6 involved?"}
+{"id": 412, "text": "In what pathways and cellular functions is ACSL4 involved?"}
+{"id": 413, "text": "What is the tissue and cell-type expression pattern of ACSL4?"}
+{"id": 414, "text": "In what pathways and cellular functions is AK1 involved?"}
+{"id": 415, "text": "In what pathways and cellular functions is ADIPOR1 involved?"}
+{"id": 416, "text": "What regulates ADIPOR1 expression or activity?"}
+{"id": 417, "text": "What is the tissue and cell-type expression pattern of ADIPOR1?"}
+{"id": 418, "text": "In what pathways and cellular functions is ADIPOR2 involved?"}
+{"id": 419, "text": "What is the tissue and cell-type expression pattern of ADIPOR2?"}
+{"id": 420, "text": "In what pathways and cellular functions is AKIRIN2 involved?"}
+{"id": 421, "text": "What is the tissue and cell-type expression pattern of AKIRIN2?"}
+{"id": 422, "text": "In what pathways and cellular functions is AKR1C3 involved?"}
+{"id": 423, "text": "In what pathways and cellular functions is ANGPTL4 involved?"}
+{"id": 424, "text": "What is the tissue and cell-type expression pattern of ANGPTL4?"}
+{"id": 425, "text": "Are there existing compounds, inhibitors, or modulators for ANGPTL4?"}
+{"id": 426, "text": "What evidence exists for therapeutic effects of ANGPTL4 modulation in disease models?"}
+{"id": 427, "text": "In what pathways and cellular functions is ANGPTL8 involved?"}
+{"id": 428, "text": "What regulates ANGPTL8 expression or activity?"}
+{"id": 429, "text": "In what pathways and cellular functions is ANGPTL2 involved?"}
+{"id": 430, "text": "What regulates ANGPTL2 expression or activity?"}
+{"id": 431, "text": "What is the tissue and cell-type expression pattern of ANGPTL2?"}
+{"id": 432, "text": "In what pathways and cellular functions is ANGPTL6 involved?"}
+{"id": 433, "text": "In what pathways and cellular functions is ANXA1 involved?"}
+{"id": 434, "text": "In what pathways and cellular functions is ANO6 involved?"}
+{"id": 435, "text": "What regulates ANO6 expression or activity?"}
+{"id": 436, "text": "In what pathways and cellular functions is APOA1 involved?"}
+{"id": 437, "text": "What human diseases or phenotypes are associated with APOA1 gene variants?"}
+{"id": 438, "text": "In what pathways and cellular functions is APOA4 involved?"}
+{"id": 439, "text": "In what pathways and cellular functions is AQP4 involved?"}
+{"id": 440, "text": "What regulates AQP4 expression or activity?"}
+{"id": 441, "text": "What is the tissue and cell-type expression pattern of AQP4?"}
+{"id": 442, "text": "In what pathways and cellular functions is AQP1 involved?"}
+{"id": 443, "text": "What is the tissue and cell-type expression pattern of AQP1?"}
+{"id": 444, "text": "In what pathways and cellular functions is AQP3 involved?"}
+{"id": 445, "text": "What human diseases or phenotypes are associated with AQP3 gene variants?"}
+{"id": 446, "text": "What is the tissue and cell-type expression pattern of AQP3?"}
+{"id": 447, "text": "What evidence exists for therapeutic effects of AQP3 modulation in disease models?"}
+{"id": 448, "text": "In what pathways and cellular functions is AQP2 involved?"}
+{"id": 449, "text": "What regulates AQP2 expression or activity?"}
+{"id": 450, "text": "What is the tissue and cell-type expression pattern of AQP2?"}
+{"id": 451, "text": "In what pathways and cellular functions is AQP5 involved?"}
+{"id": 452, "text": "In what pathways and cellular functions is AQP9 involved?"}
+{"id": 453, "text": "In what pathways and cellular functions is ARG1 involved?"}
+{"id": 454, "text": "What human diseases or phenotypes are associated with ATXN3 gene variants?"}
+{"id": 455, "text": "What human diseases or phenotypes are associated with ATXN2 gene variants?"}
+{"id": 456, "text": "In what pathways and cellular functions is ATG5 involved?"}
+{"id": 457, "text": "What human diseases or phenotypes are associated with ATG5 gene variants?"}
+{"id": 458, "text": "In what pathways and cellular functions is ATG7 involved?"}
+{"id": 459, "text": "In what pathways and cellular functions is ATG12 involved?"}
+{"id": 460, "text": "In what pathways and cellular functions is ATG13 involved?"}
+{"id": 461, "text": "What regulates ATG13 expression or activity?"}
+{"id": 462, "text": "In what pathways and cellular functions is ATG3 involved?"}
+{"id": 463, "text": "In what pathways and cellular functions is ATG101 involved?"}
+{"id": 464, "text": "In what pathways and cellular functions is AXIN1 involved?"}
+{"id": 465, "text": "What regulates BACE1 expression or activity?"}
+{"id": 466, "text": "Are there existing compounds, inhibitors, or modulators for BACE1?"}
+{"id": 467, "text": "What evidence exists for therapeutic effects of BACE1 modulation in disease models?"}
+{"id": 468, "text": "In what pathways and cellular functions is BMP2 involved?"}
+{"id": 469, "text": "What regulates BMP2 expression or activity?"}
+{"id": 470, "text": "Are there existing compounds, inhibitors, or modulators for BMP2?"}
+{"id": 471, "text": "In what pathways and cellular functions is BMP4 involved?"}
+{"id": 472, "text": "In what pathways and cellular functions is BMP7 involved?"}
+{"id": 473, "text": "What human diseases or phenotypes are associated with BMP7 gene variants?"}
+{"id": 474, "text": "What evidence exists for therapeutic effects of BMP7 modulation in disease models?"}
+{"id": 475, "text": "What are the known protein-protein interactions and binding partners of BMP7?"}
+{"id": 476, "text": "In what pathways and cellular functions is BMP15 involved?"}
+{"id": 477, "text": "What regulates BMP15 expression or activity?"}
+{"id": 478, "text": "What is the tissue and cell-type expression pattern of BMP15?"}
+{"id": 479, "text": "In what pathways and cellular functions is BIN2 involved?"}
+{"id": 480, "text": "In what pathways and cellular functions is BRD4 involved?"}
+{"id": 481, "text": "What human diseases or phenotypes are associated with BRD4 gene variants?"}
+{"id": 482, "text": "Are there existing compounds, inhibitors, or modulators for BRD4?"}
+{"id": 483, "text": "In what pathways and cellular functions is BRD9 involved?"}
+{"id": 484, "text": "In what pathways and cellular functions is CDH1 involved?"}
+{"id": 485, "text": "What regulates CDH1 expression or activity?"}
+{"id": 486, "text": "What regulates CDH2 expression or activity?"}
+{"id": 487, "text": "In what pathways and cellular functions is CAPN1 involved?"}
+{"id": 488, "text": "What regulates CAPN1 expression or activity?"}
+{"id": 489, "text": "In what pathways and cellular functions is CA2 involved?"}
+{"id": 490, "text": "In what pathways and cellular functions is CASP3 involved?"}
+{"id": 491, "text": "What regulates CASP3 expression or activity?"}
+{"id": 492, "text": "Are there existing compounds, inhibitors, or modulators for CASP3?"}
+{"id": 493, "text": "In what pathways and cellular functions is CASP8 involved?"}
+{"id": 494, "text": "In what pathways and cellular functions is CASP1 involved?"}
+{"id": 495, "text": "In what pathways and cellular functions is CAV1 involved?"}
+{"id": 496, "text": "What is the tissue and cell-type expression pattern of CAV1?"}
+{"id": 497, "text": "In what pathways and cellular functions is CDC42 involved?"}
+{"id": 498, "text": "What regulates CDC42 expression or activity?"}
+{"id": 499, "text": "Are there existing compounds, inhibitors, or modulators for CDC42?"}
+{"id": 500, "text": "In what pathways and cellular functions is CDC20 involved?"}
+{"id": 501, "text": "In what pathways and cellular functions is CLIC2 involved?"}
+{"id": 502, "text": "What is the tissue and cell-type expression pattern of CLIC2?"}
+{"id": 503, "text": "What human diseases or phenotypes are associated with CHRNA7 gene variants?"}
+{"id": 504, "text": "What human diseases or phenotypes are associated with CHRNA5 gene variants?"}
+{"id": 505, "text": "What human diseases or phenotypes are associated with CHRNA4 gene variants?"}
+{"id": 506, "text": "In what pathways and cellular functions is CHD7 involved?"}
+{"id": 507, "text": "What regulates CHD7 expression or activity?"}
+{"id": 508, "text": "What human diseases or phenotypes are associated with CHD7 gene variants?"}
+{"id": 509, "text": "In what pathways and cellular functions is CHD8 involved?"}
+{"id": 510, "text": "What human diseases or phenotypes are associated with CHD8 gene variants?"}
+{"id": 511, "text": "In what pathways and cellular functions is CHD1 involved?"}
+{"id": 512, "text": "In what pathways and cellular functions is CLDN1 involved?"}
+{"id": 513, "text": "What regulates CLDN1 expression or activity?"}
+{"id": 514, "text": "In what pathways and cellular functions is COL1A1 involved?"}
+{"id": 515, "text": "What human diseases or phenotypes are associated with COL1A1 gene variants?"}
+{"id": 516, "text": "What human diseases or phenotypes are associated with COL1A2 gene variants?"}
+{"id": 517, "text": "What regulates COL4A5 expression or activity?"}
+{"id": 518, "text": "What human diseases or phenotypes are associated with COL4A3 gene variants?"}
+{"id": 519, "text": "What human diseases or phenotypes are associated with COL4A4 gene variants?"}
+{"id": 520, "text": "In what pathways and cellular functions is CSF1 involved?"}
+{"id": 521, "text": "In what pathways and cellular functions is C3 involved?"}
+{"id": 522, "text": "In what pathways and cellular functions is C5 involved?"}
+{"id": 523, "text": "In what pathways and cellular functions is C9 involved?"}
+{"id": 524, "text": "In what pathways and cellular functions is CRHR1 involved?"}
+{"id": 525, "text": "What regulates CRHR1 expression or activity?"}
+{"id": 526, "text": "What human diseases or phenotypes are associated with CRHR1 gene variants?"}
+{"id": 527, "text": "What is the tissue and cell-type expression pattern of CRHR1?"}
+{"id": 528, "text": "Are there existing compounds, inhibitors, or modulators for CRHR1?"}
+{"id": 529, "text": "What evidence exists for therapeutic effects of CRHR1 modulation in disease models?"}
+{"id": 530, "text": "In what pathways and cellular functions is CRHR2 involved?"}
+{"id": 531, "text": "What regulates CRHR2 expression or activity?"}
+{"id": 532, "text": "What is the tissue and cell-type expression pattern of CRHR2?"}
+{"id": 533, "text": "Are there existing compounds, inhibitors, or modulators for CRHR2?"}
+{"id": 534, "text": "In what pathways and cellular functions is CRY1 involved?"}
+{"id": 535, "text": "In what pathways and cellular functions is CRY2 involved?"}
+{"id": 536, "text": "What regulates CRY2 expression or activity?"}
+{"id": 537, "text": "In what pathways and cellular functions is CUL1 involved?"}
+{"id": 538, "text": "In what pathways and cellular functions is CUL3 involved?"}
+{"id": 539, "text": "What is the tissue and cell-type expression pattern of CUL3?"}
+{"id": 540, "text": "In what pathways and cellular functions is CDK1 involved?"}
+{"id": 541, "text": "What regulates CDK1 expression or activity?"}
+{"id": 542, "text": "Are there existing compounds, inhibitors, or modulators for CDK1?"}
+{"id": 543, "text": "In what pathways and cellular functions is CDK2 involved?"}
+{"id": 544, "text": "What regulates CDK2 expression or activity?"}
+{"id": 545, "text": "Are there existing compounds, inhibitors, or modulators for CDK2?"}
+{"id": 546, "text": "What patient populations show altered CDK2 expression or activity?"}
+{"id": 547, "text": "What are the known protein-protein interactions and binding partners of CDK2?"}
+{"id": 548, "text": "What are the effects of CDK2 gene knockout or loss-of-function in animal models?"}
+{"id": 549, "text": "What structural and druggability information is available for CDK2?"}
+{"id": 550, "text": "In what pathways and cellular functions is CDK4 involved?"}
+{"id": 551, "text": "What regulates CDK4 expression or activity?"}
+{"id": 552, "text": "In what pathways and cellular functions is CDK9 involved?"}
+{"id": 553, "text": "What regulates CDK9 expression or activity?"}
+{"id": 554, "text": "Are there existing compounds, inhibitors, or modulators for CDK9?"}
+{"id": 555, "text": "What evidence exists for therapeutic effects of CDK9 modulation in disease models?"}
+{"id": 556, "text": "What are the known protein-protein interactions and binding partners of CDK9?"}
+{"id": 557, "text": "In what pathways and cellular functions is CDK5 involved?"}
+{"id": 558, "text": "What regulates CDK5 expression or activity?"}
+{"id": 559, "text": "Are there existing compounds, inhibitors, or modulators for CDK5?"}
+{"id": 560, "text": "What evidence exists for therapeutic effects of CDK5 modulation in disease models?"}
+{"id": 561, "text": "In what pathways and cellular functions is CDK6 involved?"}
+{"id": 562, "text": "What regulates CDK6 expression or activity?"}
+{"id": 563, "text": "Are there existing compounds, inhibitors, or modulators for CDK6?"}
+{"id": 564, "text": "What evidence exists for therapeutic effects of CDK6 modulation in disease models?"}
+{"id": 565, "text": "What patient populations show altered CDK6 expression or activity?"}
+{"id": 566, "text": "In what pathways and cellular functions is CDK7 involved?"}
+{"id": 567, "text": "In what pathways and cellular functions is CDK8 involved?"}
+{"id": 568, "text": "What regulates CDK8 expression or activity?"}
+{"id": 569, "text": "In what pathways and cellular functions is CDK12 involved?"}
+{"id": 570, "text": "What regulates CDK12 expression or activity?"}
+{"id": 571, "text": "What human diseases or phenotypes are associated with CDK12 gene variants?"}
+{"id": 572, "text": "Are there existing compounds, inhibitors, or modulators for CDK12?"}
+{"id": 573, "text": "What evidence exists for therapeutic effects of CDK12 modulation in disease models?"}
+{"id": 574, "text": "What patient populations show altered CDK12 expression or activity?"}
+{"id": 575, "text": "What structural and druggability information is available for CDK12?"}
+{"id": 576, "text": "What human diseases or phenotypes are associated with CDKN2A gene variants?"}
+{"id": 577, "text": "In what pathways and cellular functions is CDKN1B involved?"}
+{"id": 578, "text": "In what pathways and cellular functions is CYP1A1 involved?"}
+{"id": 579, "text": "What regulates CYP1A1 expression or activity?"}
+{"id": 580, "text": "What human diseases or phenotypes are associated with CYP1A1 gene variants?"}
+{"id": 581, "text": "What is the tissue and cell-type expression pattern of CYP1A1?"}
+{"id": 582, "text": "Are there existing compounds, inhibitors, or modulators for CYP1A1?"}
+{"id": 583, "text": "In what pathways and cellular functions is CYP3A4 involved?"}
+{"id": 584, "text": "What regulates CYP3A4 expression or activity?"}
+{"id": 585, "text": "What human diseases or phenotypes are associated with CYP3A4 gene variants?"}
+{"id": 586, "text": "Are there existing compounds, inhibitors, or modulators for CYP3A4?"}
+{"id": 587, "text": "What patient populations show altered CYP3A4 expression or activity?"}
+{"id": 588, "text": "In what pathways and cellular functions is CYP19A1 involved?"}
+{"id": 589, "text": "What regulates CYP19A1 expression or activity?"}
+{"id": 590, "text": "What human diseases or phenotypes are associated with CYP3A5 gene variants?"}
+{"id": 591, "text": "In what pathways and cellular functions is CYP17A1 involved?"}
+{"id": 592, "text": "What human diseases or phenotypes are associated with CYP17A1 gene variants?"}
+{"id": 593, "text": "Are there existing compounds, inhibitors, or modulators for CYP17A1?"}
+{"id": 594, "text": "What regulates CYP1A2 expression or activity?"}
+{"id": 595, "text": "In what pathways and cellular functions is CYP2A6 involved?"}
+{"id": 596, "text": "What is the tissue and cell-type expression pattern of CYP2A6?"}
+{"id": 597, "text": "In what pathways and cellular functions is CYP24A1 involved?"}
+{"id": 598, "text": "What regulates CYP24A1 expression or activity?"}
+{"id": 599, "text": "In what pathways and cellular functions is CYP11A1 involved?"}
+{"id": 600, "text": "What regulates CYP11A1 expression or activity?"}
+{"id": 601, "text": "In what pathways and cellular functions is CYP7A1 involved?"}
+{"id": 602, "text": "What regulates CYP7A1 expression or activity?"}
+{"id": 603, "text": "In what pathways and cellular functions is CYP1B1 involved?"}
+{"id": 604, "text": "What regulates CYP1B1 expression or activity?"}
+{"id": 605, "text": "What human diseases or phenotypes are associated with CYP1B1 gene variants?"}
+{"id": 606, "text": "What is the tissue and cell-type expression pattern of CYP1B1?"}
+{"id": 607, "text": "Are there existing compounds, inhibitors, or modulators for CYP1B1?"}
+{"id": 608, "text": "What evidence exists for therapeutic effects of CYP1B1 modulation in disease models?"}
+{"id": 609, "text": "In what pathways and cellular functions is CYP2B6 involved?"}
+{"id": 610, "text": "What regulates CYP2B6 expression or activity?"}
+{"id": 611, "text": "What regulates CYP27B1 expression or activity?"}
+{"id": 612, "text": "In what pathways and cellular functions is CYP2C19 involved?"}
+{"id": 613, "text": "What human diseases or phenotypes are associated with CYP2C19 gene variants?"}
+{"id": 614, "text": "Are there existing compounds, inhibitors, or modulators for CYP2C19?"}
+{"id": 615, "text": "In what pathways and cellular functions is CYP2C9 involved?"}
+{"id": 616, "text": "What regulates CYP2C9 expression or activity?"}
+{"id": 617, "text": "What human diseases or phenotypes are associated with CYP2C9 gene variants?"}
+{"id": 618, "text": "Are there existing compounds, inhibitors, or modulators for CYP2C9?"}
+{"id": 619, "text": "What toxic or adverse effects are associated with CYP2C9 inhibition?"}
+{"id": 620, "text": "What patient populations show altered CYP2C9 expression or activity?"}
+{"id": 621, "text": "What structural and druggability information is available for CYP2C9?"}
+{"id": 622, "text": "What human diseases or phenotypes are associated with CYTB gene variants?"}
+{"id": 623, "text": "In what pathways and cellular functions is COX1 involved?"}
+{"id": 624, "text": "What is the tissue and cell-type expression pattern of COX1?"}
+{"id": 625, "text": "Are there existing compounds, inhibitors, or modulators for COX1?"}
+{"id": 626, "text": "What evidence exists for therapeutic effects of COX1 modulation in disease models?"}
+{"id": 627, "text": "What toxic or adverse effects are associated with COX1 inhibition?"}
+{"id": 628, "text": "In what pathways and cellular functions is COX2 involved?"}
+{"id": 629, "text": "What regulates COX2 expression or activity?"}
+{"id": 630, "text": "What is the tissue and cell-type expression pattern of COX2?"}
+{"id": 631, "text": "Are there existing compounds, inhibitors, or modulators for COX2?"}
+{"id": 632, "text": "What toxic or adverse effects are associated with COX2 inhibition?"}
+{"id": 633, "text": "What human diseases or phenotypes are associated with COX2 gene variants?"}
+{"id": 634, "text": "In what pathways and cellular functions is CPEB4 involved?"}
+{"id": 635, "text": "In what pathways and cellular functions is CPEB1 involved?"}
+{"id": 636, "text": "What regulates CPEB1 expression or activity?"}
+{"id": 637, "text": "What is the tissue and cell-type expression pattern of CPEB1?"}
+{"id": 638, "text": "In what pathways and cellular functions is DOCK2 involved?"}
+{"id": 639, "text": "What is the tissue and cell-type expression pattern of DOCK2?"}
+{"id": 640, "text": "In what pathways and cellular functions is DOCK1 involved?"}
+{"id": 641, "text": "In what pathways and cellular functions is DRD2 involved?"}
+{"id": 642, "text": "What regulates DRD2 expression or activity?"}
+{"id": 643, "text": "What human diseases or phenotypes are associated with DRD2 gene variants?"}
+{"id": 644, "text": "Are there existing compounds, inhibitors, or modulators for DRD2?"}
+{"id": 645, "text": "What human diseases or phenotypes are associated with DRD4 gene variants?"}
+{"id": 646, "text": "What human diseases or phenotypes are associated with DRD3 gene variants?"}
+{"id": 647, "text": "Are there existing compounds, inhibitors, or modulators for DRD3?"}
+{"id": 648, "text": "What evidence exists for therapeutic effects of DRD3 modulation in disease models?"}
+{"id": 649, "text": "What patient populations show altered DRD3 expression or activity?"}
+{"id": 650, "text": "What are the effects of DRD3 gene knockout or loss-of-function in animal models?"}
+{"id": 651, "text": "What structural and druggability information is available for DRD3?"}
+{"id": 652, "text": "What regulates DRD1 expression or activity?"}
+{"id": 653, "text": "What regulates DUSP4 expression or activity?"}
+{"id": 654, "text": "In what pathways and cellular functions is ERP29 involved?"}
+{"id": 655, "text": "What regulates ERP29 expression or activity?"}
+{"id": 656, "text": "What is the tissue and cell-type expression pattern of ERP29?"}
+{"id": 657, "text": "In what pathways and cellular functions is EN2 involved?"}
+{"id": 658, "text": "In what pathways and cellular functions is ENO1 involved?"}
+{"id": 659, "text": "What regulates ENO1 expression or activity?"}
+{"id": 660, "text": "In what pathways and cellular functions is ERBB2 involved?"}
+{"id": 661, "text": "What regulates ERBB2 expression or activity?"}
+{"id": 662, "text": "What human diseases or phenotypes are associated with ERBB2 gene variants?"}
+{"id": 663, "text": "Are there existing compounds, inhibitors, or modulators for ERBB2?"}
+{"id": 664, "text": "What evidence exists for therapeutic effects of ERBB2 modulation in disease models?"}
+{"id": 665, "text": "What patient populations show altered ERBB2 expression or activity?"}
+{"id": 666, "text": "What are the known protein-protein interactions and binding partners of ERBB2?"}
+{"id": 667, "text": "What structural and druggability information is available for ERBB2?"}
+{"id": 668, "text": "In what pathways and cellular functions is ERBB4 involved?"}
+{"id": 669, "text": "What regulates ERBB4 expression or activity?"}
+{"id": 670, "text": "What is the tissue and cell-type expression pattern of ERBB4?"}
+{"id": 671, "text": "In what pathways and cellular functions is ESR1 involved?"}
+{"id": 672, "text": "What human diseases or phenotypes are associated with ESR1 gene variants?"}
+{"id": 673, "text": "Are there existing compounds, inhibitors, or modulators for ESR1?"}
+{"id": 674, "text": "What human diseases or phenotypes are associated with ESR2 gene variants?"}
+{"id": 675, "text": "In what pathways and cellular functions is EIF5 involved?"}
+{"id": 676, "text": "In what pathways and cellular functions is FABP4 involved?"}
+{"id": 677, "text": "What regulates FABP4 expression or activity?"}
+{"id": 678, "text": "What is the tissue and cell-type expression pattern of FABP4?"}
+{"id": 679, "text": "Are there existing compounds, inhibitors, or modulators for FABP4?"}
+{"id": 680, "text": "What evidence exists for therapeutic effects of FABP4 modulation in disease models?"}
+{"id": 681, "text": "In what pathways and cellular functions is FABP1 involved?"}
+{"id": 682, "text": "What regulates FABP1 expression or activity?"}
+{"id": 683, "text": "What is the tissue and cell-type expression pattern of FABP1?"}
+{"id": 684, "text": "In what pathways and cellular functions is FABP3 involved?"}
+{"id": 685, "text": "What regulates FABP3 expression or activity?"}
+{"id": 686, "text": "What human diseases or phenotypes are associated with FABP3 gene variants?"}
+{"id": 687, "text": "What is the tissue and cell-type expression pattern of FABP3?"}
+{"id": 688, "text": "In what pathways and cellular functions is FADS2 involved?"}
+{"id": 689, "text": "What regulates FADS2 expression or activity?"}
+{"id": 690, "text": "What human diseases or phenotypes are associated with FBN1 gene variants?"}
+{"id": 691, "text": "What human diseases or phenotypes are associated with FBN2 gene variants?"}
+{"id": 692, "text": "In what pathways and cellular functions is FGF2 involved?"}
+{"id": 693, "text": "In what pathways and cellular functions is FGF23 involved?"}
+{"id": 694, "text": "What regulates FGF23 expression or activity?"}
+{"id": 695, "text": "In what pathways and cellular functions is FGF21 involved?"}
+{"id": 696, "text": "What regulates FGF21 expression or activity?"}
+{"id": 697, "text": "What is the tissue and cell-type expression pattern of FGF21?"}
+{"id": 698, "text": "What evidence exists for therapeutic effects of FGF21 modulation in disease models?"}
+{"id": 699, "text": "What patient populations show altered FGF21 expression or activity?"}
+{"id": 700, "text": "What are the effects of FGF21 gene knockout or loss-of-function in animal models?"}
+{"id": 701, "text": "In what pathways and cellular functions is FGF1 involved?"}
+{"id": 702, "text": "In what pathways and cellular functions is FGF19 involved?"}
+{"id": 703, "text": "In what pathways and cellular functions is FGF9 involved?"}
+{"id": 704, "text": "What regulates FGF9 expression or activity?"}
+{"id": 705, "text": "In what pathways and cellular functions is FGF10 involved?"}
+{"id": 706, "text": "In what pathways and cellular functions is FGF8 involved?"}
+{"id": 707, "text": "What human diseases or phenotypes are associated with FGF8 gene variants?"}
+{"id": 708, "text": "In what pathways and cellular functions is FGF5 involved?"}
+{"id": 709, "text": "In what pathways and cellular functions is FGFR1 involved?"}
+{"id": 710, "text": "What human diseases or phenotypes are associated with FGFR1 gene variants?"}
+{"id": 711, "text": "Are there existing compounds, inhibitors, or modulators for FGFR1?"}
+{"id": 712, "text": "In what pathways and cellular functions is FGFR3 involved?"}
+{"id": 713, "text": "What regulates FGFR3 expression or activity?"}
+{"id": 714, "text": "What human diseases or phenotypes are associated with FGFR3 gene variants?"}
+{"id": 715, "text": "In what pathways and cellular functions is FGFR4 involved?"}
+{"id": 716, "text": "What human diseases or phenotypes are associated with FGFR4 gene variants?"}
+{"id": 717, "text": "Are there existing compounds, inhibitors, or modulators for FGFR4?"}
+{"id": 718, "text": "What evidence exists for therapeutic effects of FGFR4 modulation in disease models?"}
+{"id": 719, "text": "What toxic or adverse effects are associated with FGFR4 inhibition?"}
+{"id": 720, "text": "What patient populations show altered FGFR4 expression or activity?"}
+{"id": 721, "text": "What are the known protein-protein interactions and binding partners of FGFR4?"}
+{"id": 722, "text": "What structural and druggability information is available for FGFR4?"}
+{"id": 723, "text": "In what pathways and cellular functions is FLT3 involved?"}
+{"id": 724, "text": "What regulates FLT3 expression or activity?"}
+{"id": 725, "text": "Are there existing compounds, inhibitors, or modulators for FLT3?"}
+{"id": 726, "text": "What evidence exists for therapeutic effects of FLT3 modulation in disease models?"}
+{"id": 727, "text": "In what pathways and cellular functions is FLT1 involved?"}
+{"id": 728, "text": "What is the tissue and cell-type expression pattern of FLT1?"}
+{"id": 729, "text": "In what pathways and cellular functions is FOXA1 involved?"}
+{"id": 730, "text": "What regulates FOXA1 expression or activity?"}
+{"id": 731, "text": "In what pathways and cellular functions is FOXO3 involved?"}
+{"id": 732, "text": "What regulates FOXO3 expression or activity?"}
+{"id": 733, "text": "In what pathways and cellular functions is FOXO1 involved?"}
+{"id": 734, "text": "What regulates FOXO1 expression or activity?"}
+{"id": 735, "text": "What human diseases or phenotypes are associated with FOXO1 gene variants?"}
+{"id": 736, "text": "What is the tissue and cell-type expression pattern of FOXO1?"}
+{"id": 737, "text": "In what pathways and cellular functions is FOXO4 involved?"}
+{"id": 738, "text": "What regulates FOXO4 expression or activity?"}
+{"id": 739, "text": "In what pathways and cellular functions is FOXP3 involved?"}
+{"id": 740, "text": "What regulates FOXP3 expression or activity?"}
+{"id": 741, "text": "What human diseases or phenotypes are associated with FOXP3 gene variants?"}
+{"id": 742, "text": "What regulates FPR2 expression or activity?"}
+{"id": 743, "text": "What is the tissue and cell-type expression pattern of FPR2?"}
+{"id": 744, "text": "In what pathways and cellular functions is FPR1 involved?"}
+{"id": 745, "text": "What human diseases or phenotypes are associated with FPR1 gene variants?"}
+{"id": 746, "text": "What human diseases or phenotypes are associated with GJB2 gene variants?"}
+{"id": 747, "text": "What regulates GAD1 expression or activity?"}
+{"id": 748, "text": "What human diseases or phenotypes are associated with GAD1 gene variants?"}
+{"id": 749, "text": "What human diseases or phenotypes are associated with GAD2 gene variants?"}
+{"id": 750, "text": "What human diseases or phenotypes are associated with GRM7 gene variants?"}
+{"id": 751, "text": "What is the tissue and cell-type expression pattern of GRM7?"}
+{"id": 752, "text": "What evidence exists for therapeutic effects of GRM7 modulation in disease models?"}
+{"id": 753, "text": "What patient populations show altered GRM7 expression or activity?"}
+{"id": 754, "text": "What are the effects of GRM7 gene knockout or loss-of-function in animal models?"}
+{"id": 755, "text": "What human diseases or phenotypes are associated with GRM8 gene variants?"}
+{"id": 756, "text": "In what pathways and cellular functions is GPX1 involved?"}
+{"id": 757, "text": "What regulates GPX1 expression or activity?"}
+{"id": 758, "text": "In what pathways and cellular functions is GPX4 involved?"}
+{"id": 759, "text": "What regulates GPX4 expression or activity?"}
+{"id": 760, "text": "Are there existing compounds, inhibitors, or modulators for GPX4?"}
+{"id": 761, "text": "In what pathways and cellular functions is GNRH1 involved?"}
+{"id": 762, "text": "What regulates GNRH1 expression or activity?"}
+{"id": 763, "text": "What human diseases or phenotypes are associated with GNRH1 gene variants?"}
+{"id": 764, "text": "Are there existing compounds, inhibitors, or modulators for GNRH1?"}
+{"id": 765, "text": "In what pathways and cellular functions is GAS6 involved?"}
+{"id": 766, "text": "What regulates GAS6 expression or activity?"}
+{"id": 767, "text": "What is the tissue and cell-type expression pattern of GAS6?"}
+{"id": 768, "text": "In what pathways and cellular functions is GAS1 involved?"}
+{"id": 769, "text": "What regulates GAS1 expression or activity?"}
+{"id": 770, "text": "In what pathways and cellular functions is GDF15 involved?"}
+{"id": 771, "text": "What regulates GH1 expression or activity?"}
+{"id": 772, "text": "What human diseases or phenotypes are associated with GH1 gene variants?"}
+{"id": 773, "text": "In what pathways and cellular functions is HSPA1A involved?"}
+{"id": 774, "text": "In what pathways and cellular functions is HSPA8 involved?"}
+{"id": 775, "text": "In what pathways and cellular functions is HSPB1 involved?"}
+{"id": 776, "text": "What human diseases or phenotypes are associated with HSPB1 gene variants?"}
+{"id": 777, "text": "In what pathways and cellular functions is HSPB8 involved?"}
+{"id": 778, "text": "What regulates HSPB8 expression or activity?"}
+{"id": 779, "text": "What regulates HSPB3 expression or activity?"}
+{"id": 780, "text": "What human diseases or phenotypes are associated with HSPB3 gene variants?"}
+{"id": 781, "text": "What is the tissue and cell-type expression pattern of HSPB3?"}
+{"id": 782, "text": "In what pathways and cellular functions is HK2 involved?"}
+{"id": 783, "text": "In what pathways and cellular functions is HMGA2 involved?"}
+{"id": 784, "text": "In what pathways and cellular functions is HMGA1 involved?"}
+{"id": 785, "text": "What is the tissue and cell-type expression pattern of HMGA1?"}
+{"id": 786, "text": "What evidence exists for therapeutic effects of HMGA1 modulation in disease models?"}
+{"id": 787, "text": "What patient populations show altered HMGA1 expression or activity?"}
+{"id": 788, "text": "In what pathways and cellular functions is HDAC1 involved?"}
+{"id": 789, "text": "What is the tissue and cell-type expression pattern of HDAC1?"}
+{"id": 790, "text": "Are there existing compounds, inhibitors, or modulators for HDAC1?"}
+{"id": 791, "text": "What evidence exists for therapeutic effects of HDAC1 modulation in disease models?"}
+{"id": 792, "text": "What patient populations show altered HDAC1 expression or activity?"}
+{"id": 793, "text": "What are the known protein-protein interactions and binding partners of HDAC1?"}
+{"id": 794, "text": "What structural and druggability information is available for HDAC1?"}
+{"id": 795, "text": "In what pathways and cellular functions is HDAC2 involved?"}
+{"id": 796, "text": "In what pathways and cellular functions is HDAC6 involved?"}
+{"id": 797, "text": "In what pathways and cellular functions is HDAC3 involved?"}
+{"id": 798, "text": "What regulates HDAC3 expression or activity?"}
+{"id": 799, "text": "Are there existing compounds, inhibitors, or modulators for HDAC3?"}
+{"id": 800, "text": "In what pathways and cellular functions is HDAC4 involved?"}
+{"id": 801, "text": "What regulates HDAC4 expression or activity?"}
+{"id": 802, "text": "What is the tissue and cell-type expression pattern of HDAC4?"}
+{"id": 803, "text": "Are there existing compounds, inhibitors, or modulators for HDAC4?"}
+{"id": 804, "text": "In what pathways and cellular functions is HDAC9 involved?"}
+{"id": 805, "text": "What regulates HDAC9 expression or activity?"}
+{"id": 806, "text": "In what pathways and cellular functions is HDAC8 involved?"}
+{"id": 807, "text": "In what pathways and cellular functions is HDAC5 involved?"}
+{"id": 808, "text": "In what pathways and cellular functions is HDAC7 involved?"}
+{"id": 809, "text": "What regulates HDAC7 expression or activity?"}
+{"id": 810, "text": "In what pathways and cellular functions is HDAC11 involved?"}
+{"id": 811, "text": "What is the tissue and cell-type expression pattern of HDAC11?"}
+{"id": 812, "text": "Are there existing compounds, inhibitors, or modulators for HDAC11?"}
+{"id": 813, "text": "What evidence exists for therapeutic effects of HDAC11 modulation in disease models?"}
+{"id": 814, "text": "What human diseases or phenotypes are associated with HOXB13 gene variants?"}
+{"id": 815, "text": "In what pathways and cellular functions is HOXB9 involved?"}
+{"id": 816, "text": "What human diseases or phenotypes are associated with HOXB9 gene variants?"}
+{"id": 817, "text": "What is the tissue and cell-type expression pattern of HOXB9?"}
+{"id": 818, "text": "What evidence exists for therapeutic effects of HOXB9 modulation in disease models?"}
+{"id": 819, "text": "What patient populations show altered HOXB9 expression or activity?"}
+{"id": 820, "text": "In what pathways and cellular functions is HSD3B2 involved?"}
+{"id": 821, "text": "What human diseases or phenotypes are associated with HSD3B2 gene variants?"}
+{"id": 822, "text": "In what pathways and cellular functions is HCN4 involved?"}
+{"id": 823, "text": "What human diseases or phenotypes are associated with HCN4 gene variants?"}
+{"id": 824, "text": "In what pathways and cellular functions is HIF1A involved?"}
+{"id": 825, "text": "What regulates HIF1A expression or activity?"}
+{"id": 826, "text": "Are there existing compounds, inhibitors, or modulators for HIF1A?"}
+{"id": 827, "text": "What evidence exists for therapeutic effects of HIF1A modulation in disease models?"}
+{"id": 828, "text": "What patient populations show altered HIF1A expression or activity?"}
+{"id": 829, "text": "What are the known protein-protein interactions and binding partners of HIF1A?"}
+{"id": 830, "text": "What regulates ID1 expression or activity?"}
+{"id": 831, "text": "In what pathways and cellular functions is ID3 involved?"}
+{"id": 832, "text": "What regulates ID3 expression or activity?"}
+{"id": 833, "text": "In what pathways and cellular functions is IGF1 involved?"}
+{"id": 834, "text": "What human diseases or phenotypes are associated with IGF1 gene variants?"}
+{"id": 835, "text": "What is the tissue and cell-type expression pattern of IGF1?"}
+{"id": 836, "text": "Are there existing compounds, inhibitors, or modulators for IGF1?"}
+{"id": 837, "text": "What evidence exists for therapeutic effects of IGF1 modulation in disease models?"}
+{"id": 838, "text": "In what pathways and cellular functions is IGF2 involved?"}
+{"id": 839, "text": "What is the tissue and cell-type expression pattern of IGF2?"}
+{"id": 840, "text": "In what pathways and cellular functions is IGF1R involved?"}
+{"id": 841, "text": "What regulates IGF1R expression or activity?"}
+{"id": 842, "text": "What human diseases or phenotypes are associated with IGF1R gene variants?"}
+{"id": 843, "text": "What evidence exists for therapeutic effects of IGF1R modulation in disease models?"}
+{"id": 844, "text": "What toxic or adverse effects are associated with IGF1R inhibition?"}
+{"id": 845, "text": "What patient populations show altered IGF1R expression or activity?"}
+{"id": 846, "text": "What are the effects of IGF1R gene knockout or loss-of-function in animal models?"}
+{"id": 847, "text": "What structural and druggability information is available for IGF1R?"}
+{"id": 848, "text": "What biomarkers can measure IGF1R activity or pathway engagement?"}
+{"id": 849, "text": "Are there ongoing or completed clinical trials targeting IGF1R?"}
+{"id": 850, "text": "In what pathways and cellular functions is IGFBP3 involved?"}
+{"id": 851, "text": "What regulates IGFBP3 expression or activity?"}
+{"id": 852, "text": "In what pathways and cellular functions is IGFBP1 involved?"}
+{"id": 853, "text": "What regulates IGFBP1 expression or activity?"}
+{"id": 854, "text": "In what pathways and cellular functions is IGFBP2 involved?"}
+{"id": 855, "text": "What is the tissue and cell-type expression pattern of IGFBP2?"}
+{"id": 856, "text": "In what pathways and cellular functions is IGFBP7 involved?"}
+{"id": 857, "text": "What regulates IGFBP7 expression or activity?"}
+{"id": 858, "text": "What is the tissue and cell-type expression pattern of IGFBP7?"}
+{"id": 859, "text": "In what pathways and cellular functions is IGFBP5 involved?"}
+{"id": 860, "text": "What is the tissue and cell-type expression pattern of IGFBP5?"}
+{"id": 861, "text": "In what pathways and cellular functions is IRS1 involved?"}
+{"id": 862, "text": "What regulates IRS1 expression or activity?"}
+{"id": 863, "text": "In what pathways and cellular functions is IRS2 involved?"}
+{"id": 864, "text": "What human diseases or phenotypes are associated with IRS2 gene variants?"}
+{"id": 865, "text": "In what pathways and cellular functions is IFNAR1 involved?"}
+{"id": 866, "text": "In what pathways and cellular functions is IFIT3 involved?"}
+{"id": 867, "text": "In what pathways and cellular functions is IFITM5 involved?"}
+{"id": 868, "text": "What human diseases or phenotypes are associated with IFITM5 gene variants?"}
+{"id": 869, "text": "What is the tissue and cell-type expression pattern of IFITM5?"}
+{"id": 870, "text": "In what pathways and cellular functions is IRF3 involved?"}
+{"id": 871, "text": "What regulates IRF3 expression or activity?"}
+{"id": 872, "text": "Are there existing compounds, inhibitors, or modulators for IRF3?"}
+{"id": 873, "text": "What regulates IRF1 expression or activity?"}
+{"id": 874, "text": "In what pathways and cellular functions is IRF7 involved?"}
+{"id": 875, "text": "What regulates IRF7 expression or activity?"}
+{"id": 876, "text": "In what pathways and cellular functions is IL6 involved?"}
+{"id": 877, "text": "What regulates IL6 expression or activity?"}
+{"id": 878, "text": "What human diseases or phenotypes are associated with IL6 gene variants?"}
+{"id": 879, "text": "Are there existing compounds, inhibitors, or modulators for IL6?"}
+{"id": 880, "text": "What evidence exists for therapeutic effects of IL6 modulation in disease models?"}
+{"id": 881, "text": "What patient populations show altered IL6 expression or activity?"}
+{"id": 882, "text": "In what pathways and cellular functions is IL10 involved?"}
+{"id": 883, "text": "What regulates IL10 expression or activity?"}
+{"id": 884, "text": "What human diseases or phenotypes are associated with IL10 gene variants?"}
+{"id": 885, "text": "What evidence exists for therapeutic effects of IL10 modulation in disease models?"}
+{"id": 886, "text": "In what pathways and cellular functions is IL18 involved?"}
+{"id": 887, "text": "What regulates IL18 expression or activity?"}
+{"id": 888, "text": "What is the tissue and cell-type expression pattern of IL18?"}
+{"id": 889, "text": "Are there existing compounds, inhibitors, or modulators for IL18?"}
+{"id": 890, "text": "What evidence exists for therapeutic effects of IL18 modulation in disease models?"}
+{"id": 891, "text": "What patient populations show altered IL18 expression or activity?"}
+{"id": 892, "text": "In what pathways and cellular functions is IL4 involved?"}
+{"id": 893, "text": "What regulates IL4 expression or activity?"}
+{"id": 894, "text": "What human diseases or phenotypes are associated with IL4 gene variants?"}
+{"id": 895, "text": "Are there existing compounds, inhibitors, or modulators for IL4?"}
+{"id": 896, "text": "In what pathways and cellular functions is IL2 involved?"}
+{"id": 897, "text": "What regulates IL2 expression or activity?"}
+{"id": 898, "text": "Are there existing compounds, inhibitors, or modulators for IL2?"}
+{"id": 899, "text": "In what pathways and cellular functions is IL5 involved?"}
+{"id": 900, "text": "What regulates IL5 expression or activity?"}
+{"id": 901, "text": "What is the tissue and cell-type expression pattern of IL5?"}
+{"id": 902, "text": "Are there existing compounds, inhibitors, or modulators for IL5?"}
+{"id": 903, "text": "What evidence exists for therapeutic effects of IL5 modulation in disease models?"}
+{"id": 904, "text": "In what pathways and cellular functions is IL11 involved?"}
+{"id": 905, "text": "What regulates IL11 expression or activity?"}
+{"id": 906, "text": "In what pathways and cellular functions is IL6R involved?"}
+{"id": 907, "text": "What human diseases or phenotypes are associated with IL6R gene variants?"}
+{"id": 908, "text": "Are there existing compounds, inhibitors, or modulators for IL6R?"}
+{"id": 909, "text": "What evidence exists for therapeutic effects of IL6R modulation in disease models?"}
+{"id": 910, "text": "What toxic or adverse effects are associated with IL6R inhibition?"}
+{"id": 911, "text": "In what pathways and cellular functions is DIO3 involved?"}
+{"id": 912, "text": "In what pathways and cellular functions is IDH1 involved?"}
+{"id": 913, "text": "In what pathways and cellular functions is IDH2 involved?"}
+{"id": 914, "text": "In what pathways and cellular functions is KLK13 involved?"}
+{"id": 915, "text": "What regulates KLK13 expression or activity?"}
+{"id": 916, "text": "In what pathways and cellular functions is KLHL3 involved?"}
+{"id": 917, "text": "What regulates KLHL3 expression or activity?"}
+{"id": 918, "text": "What human diseases or phenotypes are associated with KLHL3 gene variants?"}
+{"id": 919, "text": "What is the tissue and cell-type expression pattern of KLHL3?"}
+{"id": 920, "text": "Are there existing compounds, inhibitors, or modulators for KLHL3?"}
+{"id": 921, "text": "What patient populations show altered KLHL3 expression or activity?"}
+{"id": 922, "text": "What are the known protein-protein interactions and binding partners of KLHL3?"}
+{"id": 923, "text": "What structural and druggability information is available for KLHL3?"}
+{"id": 924, "text": "Are there paralog genes that may compensate for KLHL3 inhibition?"}
+{"id": 925, "text": "In what pathways and cellular functions is KLHL20 involved?"}
+{"id": 926, "text": "In what pathways and cellular functions is KRT10 involved?"}
+{"id": 927, "text": "In what pathways and cellular functions is KIF3A involved?"}
+{"id": 928, "text": "What is the tissue and cell-type expression pattern of KIF3A?"}
+{"id": 929, "text": "What regulates LATS2 expression or activity?"}
+{"id": 930, "text": "What regulates LATS1 expression or activity?"}
+{"id": 931, "text": "What is the tissue and cell-type expression pattern of LATS1?"}
+{"id": 932, "text": "In what pathways and cellular functions is LINC00174 involved?"}
+{"id": 933, "text": "In what pathways and cellular functions is LINC01124 involved?"}
+{"id": 934, "text": "What regulates LINC01124 expression or activity?"}
+{"id": 935, "text": "What is the tissue and cell-type expression pattern of LINC01124?"}
+{"id": 936, "text": "In what pathways and cellular functions is KDM1A involved?"}
+{"id": 937, "text": "In what pathways and cellular functions is KDM6A involved?"}
+{"id": 938, "text": "What human diseases or phenotypes are associated with KDM6A gene variants?"}
+{"id": 939, "text": "What human diseases or phenotypes are associated with KDM2A gene variants?"}
+{"id": 940, "text": "What human diseases or phenotypes are associated with LAMP2 gene variants?"}
+{"id": 941, "text": "In what pathways and cellular functions is LOXL4 involved?"}
+{"id": 942, "text": "What regulates LOXL4 expression or activity?"}
+{"id": 943, "text": "In what pathways and cellular functions is MMP9 involved?"}
+{"id": 944, "text": "What regulates MMP9 expression or activity?"}
+{"id": 945, "text": "What human diseases or phenotypes are associated with MMP9 gene variants?"}
+{"id": 946, "text": "Are there existing compounds, inhibitors, or modulators for MMP9?"}
+{"id": 947, "text": "What patient populations show altered MMP9 expression or activity?"}
+{"id": 948, "text": "In what pathways and cellular functions is MMP2 involved?"}
+{"id": 949, "text": "What regulates MMP2 expression or activity?"}
+{"id": 950, "text": "What human diseases or phenotypes are associated with MMP2 gene variants?"}
+{"id": 951, "text": "Are there existing compounds, inhibitors, or modulators for MMP2?"}
+{"id": 952, "text": "In what pathways and cellular functions is MMP1 involved?"}
+{"id": 953, "text": "What regulates MMP1 expression or activity?"}
+{"id": 954, "text": "What human diseases or phenotypes are associated with MMP3 gene variants?"}
+{"id": 955, "text": "In what pathways and cellular functions is MMP7 involved?"}
+{"id": 956, "text": "What regulates MMP7 expression or activity?"}
+{"id": 957, "text": "What regulates MMP13 expression or activity?"}
+{"id": 958, "text": "Are there existing compounds, inhibitors, or modulators for MMP13?"}
+{"id": 959, "text": "In what pathways and cellular functions is MMP11 involved?"}
+{"id": 960, "text": "What regulates MMP11 expression or activity?"}
+{"id": 961, "text": "What is the tissue and cell-type expression pattern of MMP11?"}
+{"id": 962, "text": "Are there existing compounds, inhibitors, or modulators for MMP11?"}
+{"id": 963, "text": "What patient populations show altered MMP11 expression or activity?"}
+{"id": 964, "text": "What are the known protein-protein interactions and binding partners of MMP11?"}
+{"id": 965, "text": "What are the effects of MMP11 gene knockout or loss-of-function in animal models?"}
+{"id": 966, "text": "What structural and druggability information is available for MMP11?"}
+{"id": 967, "text": "In what pathways and cellular functions is MC4R involved?"}
+{"id": 968, "text": "What regulates MC4R expression or activity?"}
+{"id": 969, "text": "What human diseases or phenotypes are associated with MC4R gene variants?"}
+{"id": 970, "text": "What is the tissue and cell-type expression pattern of MC4R?"}
+{"id": 971, "text": "In what pathways and cellular functions is MC1R involved?"}
+{"id": 972, "text": "What regulates MC1R expression or activity?"}
+{"id": 973, "text": "What human diseases or phenotypes are associated with MC1R gene variants?"}
+{"id": 974, "text": "In what pathways and cellular functions is MEOX1 involved?"}
+{"id": 975, "text": "What regulates MEOX1 expression or activity?"}
+{"id": 976, "text": "What regulates MT1A expression or activity?"}
+{"id": 977, "text": "In what pathways and cellular functions is MFN2 involved?"}
+{"id": 978, "text": "What human diseases or phenotypes are associated with MFN2 gene variants?"}
+{"id": 979, "text": "What evidence exists for therapeutic effects of MFN2 modulation in disease models?"}
+{"id": 980, "text": "What patient populations show altered MFN2 expression or activity?"}
+{"id": 981, "text": "In what pathways and cellular functions is MAPK1 involved?"}
+{"id": 982, "text": "In what pathways and cellular functions is MAPK14 involved?"}
+{"id": 983, "text": "In what pathways and cellular functions is MAPK8 involved?"}
+{"id": 984, "text": "In what pathways and cellular functions is MAP2K1 involved?"}
+{"id": 985, "text": "What human diseases or phenotypes are associated with MAP2K1 gene variants?"}
+{"id": 986, "text": "Are there existing compounds, inhibitors, or modulators for MAP2K1?"}
+{"id": 987, "text": "What evidence exists for therapeutic effects of MAP2K1 modulation in disease models?"}
+{"id": 988, "text": "In what pathways and cellular functions is MAP2K4 involved?"}
+{"id": 989, "text": "In what pathways and cellular functions is MUC1 involved?"}
+{"id": 990, "text": "What regulates MUC1 expression or activity?"}
+{"id": 991, "text": "Are there existing compounds, inhibitors, or modulators for MUC1?"}
+{"id": 992, "text": "What evidence exists for therapeutic effects of MUC1 modulation in disease models?"}
+{"id": 993, "text": "What are the known protein-protein interactions and binding partners of MUC1?"}
+{"id": 994, "text": "What structural and druggability information is available for MUC1?"}
+{"id": 995, "text": "What human diseases or phenotypes are associated with MSH2 gene variants?"}
+{"id": 996, "text": "What human diseases or phenotypes are associated with MSH6 gene variants?"}
+{"id": 997, "text": "In what pathways and cellular functions is MYF5 involved?"}
+{"id": 998, "text": "What human diseases or phenotypes are associated with MYBPC3 gene variants?"}
+{"id": 999, "text": "What regulates MYH9 expression or activity?"}
+{"id": 1000, "text": "What human diseases or phenotypes are associated with MYH7 gene variants?"}
+{"id": 1001, "text": "In what pathways and cellular functions is NRP2 involved?"}
+{"id": 1002, "text": "What regulates NRP2 expression or activity?"}
+{"id": 1003, "text": "In what pathways and cellular functions is NTRK1 involved?"}
+{"id": 1004, "text": "In what pathways and cellular functions is NTRK2 involved?"}
+{"id": 1005, "text": "In what pathways and cellular functions is NMNAT3 involved?"}
+{"id": 1006, "text": "In what pathways and cellular functions is NOS3 involved?"}
+{"id": 1007, "text": "What human diseases or phenotypes are associated with NOS3 gene variants?"}
+{"id": 1008, "text": "What is the tissue and cell-type expression pattern of NOS3?"}
+{"id": 1009, "text": "What regulates NOS2 expression or activity?"}
+{"id": 1010, "text": "What human diseases or phenotypes are associated with NOS2 gene variants?"}
+{"id": 1011, "text": "What is the tissue and cell-type expression pattern of NOS2?"}
+{"id": 1012, "text": "Are there existing compounds, inhibitors, or modulators for NOS2?"}
+{"id": 1013, "text": "In what pathways and cellular functions is NOS1 involved?"}
+{"id": 1014, "text": "What regulates NOS1 expression or activity?"}
+{"id": 1015, "text": "What human diseases or phenotypes are associated with NOS1 gene variants?"}
+{"id": 1016, "text": "In what pathways and cellular functions is NOTCH1 involved?"}
+{"id": 1017, "text": "What human diseases or phenotypes are associated with NOTCH1 gene variants?"}
+{"id": 1018, "text": "Are there existing compounds, inhibitors, or modulators for NOTCH1?"}
+{"id": 1019, "text": "What evidence exists for therapeutic effects of NOTCH1 modulation in disease models?"}
+{"id": 1020, "text": "In what pathways and cellular functions is NOTCH3 involved?"}
+{"id": 1021, "text": "What human diseases or phenotypes are associated with NOTCH3 gene variants?"}
+{"id": 1022, "text": "In what pathways and cellular functions is NOTCH2 involved?"}
+{"id": 1023, "text": "What regulates NOTCH2 expression or activity?"}
+{"id": 1024, "text": "What human diseases or phenotypes are associated with NOTCH2 gene variants?"}
+{"id": 1025, "text": "Are there existing compounds, inhibitors, or modulators for NOTCH2?"}
+{"id": 1026, "text": "In what pathways and cellular functions is NFATC1 involved?"}
+{"id": 1027, "text": "What regulates NFATC1 expression or activity?"}
+{"id": 1028, "text": "In what pathways and cellular functions is NFAT5 involved?"}
+{"id": 1029, "text": "In what pathways and cellular functions is NFATC3 involved?"}
+{"id": 1030, "text": "What is the tissue and cell-type expression pattern of NFATC3?"}
+{"id": 1031, "text": "What evidence exists for therapeutic effects of NFATC3 modulation in disease models?"}
+{"id": 1032, "text": "In what pathways and cellular functions is NR4A1 involved?"}
+{"id": 1033, "text": "What regulates NR4A1 expression or activity?"}
+{"id": 1034, "text": "In what pathways and cellular functions is NR4A2 involved?"}
+{"id": 1035, "text": "What regulates NR4A2 expression or activity?"}
+{"id": 1036, "text": "In what pathways and cellular functions is NR4A3 involved?"}
+{"id": 1037, "text": "In what pathways and cellular functions is NOD2 involved?"}
+{"id": 1038, "text": "What human diseases or phenotypes are associated with NOD2 gene variants?"}
+{"id": 1039, "text": "In what pathways and cellular functions is NOD1 involved?"}
+{"id": 1040, "text": "What is the tissue and cell-type expression pattern of NOD1?"}
+{"id": 1041, "text": "In what pathways and cellular functions is PAK1 involved?"}
+{"id": 1042, "text": "In what pathways and cellular functions is PAK4 involved?"}
+{"id": 1043, "text": "What human diseases or phenotypes are associated with PAX6 gene variants?"}
+{"id": 1044, "text": "What human diseases or phenotypes are associated with PAX3 gene variants?"}
+{"id": 1045, "text": "What regulates PITX3 expression or activity?"}
+{"id": 1046, "text": "What human diseases or phenotypes are associated with PITX3 gene variants?"}
+{"id": 1047, "text": "What is the tissue and cell-type expression pattern of PITX3?"}
+{"id": 1048, "text": "In what pathways and cellular functions is PON1 involved?"}
+{"id": 1049, "text": "What regulates PON1 expression or activity?"}
+{"id": 1050, "text": "What human diseases or phenotypes are associated with PON1 gene variants?"}
+{"id": 1051, "text": "What evidence exists for therapeutic effects of PON1 modulation in disease models?"}
+{"id": 1052, "text": "What patient populations show altered PON1 expression or activity?"}
+{"id": 1053, "text": "In what pathways and cellular functions is PON2 involved?"}
+{"id": 1054, "text": "What regulates PON2 expression or activity?"}
+{"id": 1055, "text": "In what pathways and cellular functions is PIN1 involved?"}
+{"id": 1056, "text": "In what pathways and cellular functions is PIN4 involved?"}
+{"id": 1057, "text": "What human diseases or phenotypes are associated with PER3 gene variants?"}
+{"id": 1058, "text": "What regulates PER2 expression or activity?"}
+{"id": 1059, "text": "What human diseases or phenotypes are associated with PER2 gene variants?"}
+{"id": 1060, "text": "What regulates PER1 expression or activity?"}
+{"id": 1061, "text": "In what pathways and cellular functions is PRDX1 involved?"}
+{"id": 1062, "text": "In what pathways and cellular functions is PRDX2 involved?"}
+{"id": 1063, "text": "In what pathways and cellular functions is PRDX4 involved?"}
+{"id": 1064, "text": "In what pathways and cellular functions is PDE10A involved?"}
+{"id": 1065, "text": "What is the tissue and cell-type expression pattern of PDE10A?"}
+{"id": 1066, "text": "Are there existing compounds, inhibitors, or modulators for PDE10A?"}
+{"id": 1067, "text": "What evidence exists for therapeutic effects of PDE10A modulation in disease models?"}
+{"id": 1068, "text": "What patient populations show altered PDE10A expression or activity?"}
+{"id": 1069, "text": "In what pathways and cellular functions is PDE2A involved?"}
+{"id": 1070, "text": "What human diseases or phenotypes are associated with PDE2A gene variants?"}
+{"id": 1071, "text": "What is the tissue and cell-type expression pattern of PDE2A?"}
+{"id": 1072, "text": "Are there existing compounds, inhibitors, or modulators for PDE2A?"}
+{"id": 1073, "text": "In what pathways and cellular functions is PDE9A involved?"}
+{"id": 1074, "text": "What is the tissue and cell-type expression pattern of PDE9A?"}
+{"id": 1075, "text": "Are there existing compounds, inhibitors, or modulators for PDE9A?"}
+{"id": 1076, "text": "What evidence exists for therapeutic effects of PDE9A modulation in disease models?"}
+{"id": 1077, "text": "In what pathways and cellular functions is PDE4B involved?"}
+{"id": 1078, "text": "In what pathways and cellular functions is PDE1B involved?"}
+{"id": 1079, "text": "What is the tissue and cell-type expression pattern of PDE1B?"}
+{"id": 1080, "text": "Are there existing compounds, inhibitors, or modulators for PDE1B?"}
+{"id": 1081, "text": "In what pathways and cellular functions is PLD1 involved?"}
+{"id": 1082, "text": "What regulates PLD1 expression or activity?"}
+{"id": 1083, "text": "What is the tissue and cell-type expression pattern of PLD1?"}
+{"id": 1084, "text": "What evidence exists for therapeutic effects of PLD1 modulation in disease models?"}
+{"id": 1085, "text": "What patient populations show altered PLD1 expression or activity?"}
+{"id": 1086, "text": "What are the known protein-protein interactions and binding partners of PLD1?"}
+{"id": 1087, "text": "What regulates PLK1 expression or activity?"}
+{"id": 1088, "text": "Are there existing compounds, inhibitors, or modulators for PLK1?"}
+{"id": 1089, "text": "What patient populations show altered PLK1 expression or activity?"}
+{"id": 1090, "text": "In what pathways and cellular functions is PLK2 involved?"}
+{"id": 1091, "text": "In what pathways and cellular functions is PCBP1 involved?"}
+{"id": 1092, "text": "In what pathways and cellular functions is PCBP2 involved?"}
+{"id": 1093, "text": "What regulates PCBP2 expression or activity?"}
+{"id": 1094, "text": "In what pathways and cellular functions is KCNJ2 involved?"}
+{"id": 1095, "text": "In what pathways and cellular functions is KCNQ1 involved?"}
+{"id": 1096, "text": "What human diseases or phenotypes are associated with KCNQ1 gene variants?"}
+{"id": 1097, "text": "In what pathways and cellular functions is KCNQ2 involved?"}
+{"id": 1098, "text": "What human diseases or phenotypes are associated with KCNQ2 gene variants?"}
+{"id": 1099, "text": "Are there existing compounds, inhibitors, or modulators for KCNQ2?"}
+{"id": 1100, "text": "What evidence exists for therapeutic effects of KCNQ2 modulation in disease models?"}
+{"id": 1101, "text": "What patient populations show altered KCNQ2 expression or activity?"}
+{"id": 1102, "text": "What are the effects of KCNQ2 gene knockout or loss-of-function in animal models?"}
+{"id": 1103, "text": "What regulates KCNQ5 expression or activity?"}
+{"id": 1104, "text": "What is the tissue and cell-type expression pattern of KCNQ5?"}
+{"id": 1105, "text": "Are there existing compounds, inhibitors, or modulators for KCNQ5?"}
+{"id": 1106, "text": "What evidence exists for therapeutic effects of KCNQ5 modulation in disease models?"}
+{"id": 1107, "text": "In what pathways and cellular functions is PSEN1 involved?"}
+{"id": 1108, "text": "What regulates PSEN1 expression or activity?"}
+{"id": 1109, "text": "What human diseases or phenotypes are associated with PSEN1 gene variants?"}
+{"id": 1110, "text": "In what pathways and cellular functions is PSEN2 involved?"}
+{"id": 1111, "text": "In what pathways and cellular functions is PFN1 involved?"}
+{"id": 1112, "text": "What human diseases or phenotypes are associated with PFN1 gene variants?"}
+{"id": 1113, "text": "In what pathways and cellular functions is PFN2 involved?"}
+{"id": 1114, "text": "What is the tissue and cell-type expression pattern of PFN2?"}
+{"id": 1115, "text": "What human diseases or phenotypes are associated with PDCD1 gene variants?"}
+{"id": 1116, "text": "Are there existing compounds, inhibitors, or modulators for PDCD1?"}
+{"id": 1117, "text": "What evidence exists for therapeutic effects of PDCD1 modulation in disease models?"}
+{"id": 1118, "text": "What toxic or adverse effects are associated with PDCD1 inhibition?"}
+{"id": 1119, "text": "In what pathways and cellular functions is PDCD4 involved?"}
+{"id": 1120, "text": "What is the tissue and cell-type expression pattern of PDCD4?"}
+{"id": 1121, "text": "In what pathways and cellular functions is PTGER2 involved?"}
+{"id": 1122, "text": "In what pathways and cellular functions is PTGS2 involved?"}
+{"id": 1123, "text": "What regulates PTGS2 expression or activity?"}
+{"id": 1124, "text": "What regulates PTGS1 expression or activity?"}
+{"id": 1125, "text": "In what pathways and cellular functions is PRMT5 involved?"}
+{"id": 1126, "text": "What is the tissue and cell-type expression pattern of PRMT5?"}
+{"id": 1127, "text": "Are there existing compounds, inhibitors, or modulators for PRMT5?"}
+{"id": 1128, "text": "What evidence exists for therapeutic effects of PRMT5 modulation in disease models?"}
+{"id": 1129, "text": "What are the known protein-protein interactions and binding partners of PRMT5?"}
+{"id": 1130, "text": "In what pathways and cellular functions is PRMT6 involved?"}
+{"id": 1131, "text": "In what pathways and cellular functions is PTPN11 involved?"}
+{"id": 1132, "text": "What human diseases or phenotypes are associated with PTPN11 gene variants?"}
+{"id": 1133, "text": "In what pathways and cellular functions is PTPN2 involved?"}
+{"id": 1134, "text": "What regulates PTPN2 expression or activity?"}
+{"id": 1135, "text": "What human diseases or phenotypes are associated with PTPN2 gene variants?"}
+{"id": 1136, "text": "In what pathways and cellular functions is PDK1 involved?"}
+{"id": 1137, "text": "What regulates PDK1 expression or activity?"}
+{"id": 1138, "text": "Are there existing compounds, inhibitors, or modulators for PDK1?"}
+{"id": 1139, "text": "What patient populations show altered PDK1 expression or activity?"}
+{"id": 1140, "text": "What are the known protein-protein interactions and binding partners of PDK1?"}
+{"id": 1141, "text": "What structural and druggability information is available for PDK1?"}
+{"id": 1142, "text": "In what pathways and cellular functions is PDK4 involved?"}
+{"id": 1143, "text": "What regulates PDK4 expression or activity?"}
+{"id": 1144, "text": "What is the tissue and cell-type expression pattern of PDK4?"}
+{"id": 1145, "text": "What evidence exists for therapeutic effects of PDK4 modulation in disease models?"}
+{"id": 1146, "text": "What patient populations show altered PDK4 expression or activity?"}
+{"id": 1147, "text": "What are the effects of PDK4 gene knockout or loss-of-function in animal models?"}
+{"id": 1148, "text": "In what pathways and cellular functions is RIPK1 involved?"}
+{"id": 1149, "text": "What regulates RIPK1 expression or activity?"}
+{"id": 1150, "text": "Are there existing compounds, inhibitors, or modulators for RIPK1?"}
+{"id": 1151, "text": "In what pathways and cellular functions is RIPK3 involved?"}
+{"id": 1152, "text": "In what pathways and cellular functions is RIPK2 involved?"}
+{"id": 1153, "text": "In what pathways and cellular functions is RGS2 involved?"}
+{"id": 1154, "text": "What regulates RGS2 expression or activity?"}
+{"id": 1155, "text": "What is the tissue and cell-type expression pattern of RGS2?"}
+{"id": 1156, "text": "In what pathways and cellular functions is RGS4 involved?"}
+{"id": 1157, "text": "What regulates RGS4 expression or activity?"}
+{"id": 1158, "text": "In what pathways and cellular functions is RGS9 involved?"}
+{"id": 1159, "text": "What is the tissue and cell-type expression pattern of RGS9?"}
+{"id": 1160, "text": "What evidence exists for therapeutic effects of RGS9 modulation in disease models?"}
+{"id": 1161, "text": "What are the known protein-protein interactions and binding partners of RGS9?"}
+{"id": 1162, "text": "What are the effects of RGS9 gene knockout or loss-of-function in animal models?"}
+{"id": 1163, "text": "In what pathways and cellular functions is RGS17 involved?"}
+{"id": 1164, "text": "What regulates RGS17 expression or activity?"}
+{"id": 1165, "text": "In what pathways and cellular functions is RTN4 involved?"}
+{"id": 1166, "text": "In what pathways and cellular functions is RTN3 involved?"}
+{"id": 1167, "text": "In what pathways and cellular functions is RPL3 involved?"}
+{"id": 1168, "text": "In what pathways and cellular functions is RPL7 involved?"}
+{"id": 1169, "text": "What regulates RPL7 expression or activity?"}
+{"id": 1170, "text": "What is the tissue and cell-type expression pattern of RPL7?"}
+{"id": 1171, "text": "In what pathways and cellular functions is RPSA involved?"}
+{"id": 1172, "text": "In what pathways and cellular functions is RPS3A involved?"}
+{"id": 1173, "text": "What human diseases or phenotypes are associated with RNF213 gene variants?"}
+{"id": 1174, "text": "What regulates RNF31 expression or activity?"}
+{"id": 1175, "text": "What is the tissue and cell-type expression pattern of RNF31?"}
+{"id": 1176, "text": "In what pathways and cellular functions is RNF4 involved?"}
+{"id": 1177, "text": "In what pathways and cellular functions is RNF168 involved?"}
+{"id": 1178, "text": "In what pathways and cellular functions is RNF183 involved?"}
+{"id": 1179, "text": "What regulates RNF183 expression or activity?"}
+{"id": 1180, "text": "What is the tissue and cell-type expression pattern of RNF183?"}
+{"id": 1181, "text": "What regulates RYR2 expression or activity?"}
+{"id": 1182, "text": "What human diseases or phenotypes are associated with RYR2 gene variants?"}
+{"id": 1183, "text": "What evidence exists for therapeutic effects of RYR2 modulation in disease models?"}
+{"id": 1184, "text": "What are the known protein-protein interactions and binding partners of RYR2?"}
+{"id": 1185, "text": "In what pathways and cellular functions is RYR3 involved?"}
+{"id": 1186, "text": "In what pathways and cellular functions is SRSF3 involved?"}
+{"id": 1187, "text": "In what pathways and cellular functions is STAT3 involved?"}
+{"id": 1188, "text": "What regulates STAT3 expression or activity?"}
+{"id": 1189, "text": "Are there existing compounds, inhibitors, or modulators for STAT3?"}
+{"id": 1190, "text": "What evidence exists for therapeutic effects of STAT3 modulation in disease models?"}
+{"id": 1191, "text": "What patient populations show altered STAT3 expression or activity?"}
+{"id": 1192, "text": "What structural and druggability information is available for STAT3?"}
+{"id": 1193, "text": "In what pathways and cellular functions is STAT1 involved?"}
+{"id": 1194, "text": "What regulates STAT1 expression or activity?"}
+{"id": 1195, "text": "In what pathways and cellular functions is SIRT1 involved?"}
+{"id": 1196, "text": "What regulates SIRT1 expression or activity?"}
+{"id": 1197, "text": "What human diseases or phenotypes are associated with SIRT1 gene variants?"}
+{"id": 1198, "text": "Are there existing compounds, inhibitors, or modulators for SIRT1?"}
+{"id": 1199, "text": "What evidence exists for therapeutic effects of SIRT1 modulation in disease models?"}
+{"id": 1200, "text": "What are the known protein-protein interactions and binding partners of SIRT1?"}
+{"id": 1201, "text": "What are the effects of SIRT1 gene knockout or loss-of-function in animal models?"}
+{"id": 1202, "text": "In what pathways and cellular functions is SIRT3 involved?"}
+{"id": 1203, "text": "What regulates SIRT3 expression or activity?"}
+{"id": 1204, "text": "In what pathways and cellular functions is SIRT2 involved?"}
+{"id": 1205, "text": "What is the tissue and cell-type expression pattern of SIRT2?"}
+{"id": 1206, "text": "Are there existing compounds, inhibitors, or modulators for SIRT2?"}
+{"id": 1207, "text": "What evidence exists for therapeutic effects of SIRT2 modulation in disease models?"}
+{"id": 1208, "text": "What are the known protein-protein interactions and binding partners of SIRT2?"}
+{"id": 1209, "text": "What are the effects of SIRT2 gene knockout or loss-of-function in animal models?"}
+{"id": 1210, "text": "In what pathways and cellular functions is SIRT5 involved?"}
+{"id": 1211, "text": "In what pathways and cellular functions is SIRT4 involved?"}
+{"id": 1212, "text": "What is the tissue and cell-type expression pattern of SIRT4?"}
+{"id": 1213, "text": "In what pathways and cellular functions is SUMO1 involved?"}
+{"id": 1214, "text": "In what pathways and cellular functions is SUMO2 involved?"}
+{"id": 1215, "text": "In what pathways and cellular functions is SUMO3 involved?"}
+{"id": 1216, "text": "In what pathways and cellular functions is SUMO4 involved?"}
+{"id": 1217, "text": "What is the tissue and cell-type expression pattern of SUMO4?"}
+{"id": 1218, "text": "In what pathways and cellular functions is SNAI2 involved?"}
+{"id": 1219, "text": "In what pathways and cellular functions is SCN5A involved?"}
+{"id": 1220, "text": "What human diseases or phenotypes are associated with SCN5A gene variants?"}
+{"id": 1221, "text": "What human diseases or phenotypes are associated with SCN4A gene variants?"}
+{"id": 1222, "text": "In what pathways and cellular functions is SLC2A1 involved?"}
+{"id": 1223, "text": "What is the tissue and cell-type expression pattern of SLC2A1?"}
+{"id": 1224, "text": "What evidence exists for therapeutic effects of SLC2A1 modulation in disease models?"}
+{"id": 1225, "text": "In what pathways and cellular functions is SLC11A1 involved?"}
+{"id": 1226, "text": "In what pathways and cellular functions is SLC7A11 involved?"}
+{"id": 1227, "text": "What regulates SLC7A11 expression or activity?"}
+{"id": 1228, "text": "In what pathways and cellular functions is SLC39A8 involved?"}
+{"id": 1229, "text": "What human diseases or phenotypes are associated with SLC39A8 gene variants?"}
+{"id": 1230, "text": "In what pathways and cellular functions is SLC22A18 involved?"}
+{"id": 1231, "text": "What human diseases or phenotypes are associated with SLC22A18 gene variants?"}
+{"id": 1232, "text": "What is the tissue and cell-type expression pattern of SLC22A18?"}
+{"id": 1233, "text": "What evidence exists for therapeutic effects of SLC22A18 modulation in disease models?"}
+{"id": 1234, "text": "In what pathways and cellular functions is SLC38A9 involved?"}
+{"id": 1235, "text": "What regulates SLC38A9 expression or activity?"}
+{"id": 1236, "text": "What regulates SSTR5 expression or activity?"}
+{"id": 1237, "text": "Are there existing compounds, inhibitors, or modulators for SSTR5?"}
+{"id": 1238, "text": "In what pathways and cellular functions is SNX17 involved?"}
+{"id": 1239, "text": "In what pathways and cellular functions is SNX11 involved?"}
+{"id": 1240, "text": "In what pathways and cellular functions is SPHK1 involved?"}
+{"id": 1241, "text": "What is the tissue and cell-type expression pattern of SPHK1?"}
+{"id": 1242, "text": "Are there existing compounds, inhibitors, or modulators for SPHK1?"}
+{"id": 1243, "text": "What patient populations show altered SPHK1 expression or activity?"}
+{"id": 1244, "text": "In what pathways and cellular functions is S1PR1 involved?"}
+{"id": 1245, "text": "In what pathways and cellular functions is S1PR2 involved?"}
+{"id": 1246, "text": "In what pathways and cellular functions is SULT1A1 involved?"}
+{"id": 1247, "text": "What regulates SULT1A1 expression or activity?"}
+{"id": 1248, "text": "Are there existing compounds, inhibitors, or modulators for SULT1A1?"}
+{"id": 1249, "text": "In what pathways and cellular functions is SULT1A3 involved?"}
+{"id": 1250, "text": "In what pathways and cellular functions is SOD1 involved?"}
+{"id": 1251, "text": "What human diseases or phenotypes are associated with SOD1 gene variants?"}
+{"id": 1252, "text": "Are there existing compounds, inhibitors, or modulators for SOD1?"}
+{"id": 1253, "text": "In what pathways and cellular functions is SOD2 involved?"}
+{"id": 1254, "text": "What regulates SOD2 expression or activity?"}
+{"id": 1255, "text": "In what pathways and cellular functions is SOCS3 involved?"}
+{"id": 1256, "text": "What regulates SOCS3 expression or activity?"}
+{"id": 1257, "text": "In what pathways and cellular functions is SOCS1 involved?"}
+{"id": 1258, "text": "What regulates SOCS1 expression or activity?"}
+{"id": 1259, "text": "What human diseases or phenotypes are associated with SOCS1 gene variants?"}
+{"id": 1260, "text": "In what pathways and cellular functions is SOCS2 involved?"}
+{"id": 1261, "text": "In what pathways and cellular functions is STX17 involved?"}
+{"id": 1262, "text": "In what pathways and cellular functions is TET2 involved?"}
+{"id": 1263, "text": "What regulates TET2 expression or activity?"}
+{"id": 1264, "text": "In what pathways and cellular functions is TK1 involved?"}
+{"id": 1265, "text": "What is the tissue and cell-type expression pattern of TK1?"}
+{"id": 1266, "text": "What human diseases or phenotypes are associated with TK2 gene variants?"}
+{"id": 1267, "text": "In what pathways and cellular functions is TLR4 involved?"}
+{"id": 1268, "text": "What regulates TLR4 expression or activity?"}
+{"id": 1269, "text": "What human diseases or phenotypes are associated with TLR4 gene variants?"}
+{"id": 1270, "text": "What is the tissue and cell-type expression pattern of TLR4?"}
+{"id": 1271, "text": "Are there existing compounds, inhibitors, or modulators for TLR4?"}
+{"id": 1272, "text": "What evidence exists for therapeutic effects of TLR4 modulation in disease models?"}
+{"id": 1273, "text": "What patient populations show altered TLR4 expression or activity?"}
+{"id": 1274, "text": "In what pathways and cellular functions is TLR2 involved?"}
+{"id": 1275, "text": "What regulates TLR2 expression or activity?"}
+{"id": 1276, "text": "Are there existing compounds, inhibitors, or modulators for TLR2?"}
+{"id": 1277, "text": "What evidence exists for therapeutic effects of TLR2 modulation in disease models?"}
+{"id": 1278, "text": "In what pathways and cellular functions is TLR9 involved?"}
+{"id": 1279, "text": "What regulates TLR9 expression or activity?"}
+{"id": 1280, "text": "What is the tissue and cell-type expression pattern of TLR9?"}
+{"id": 1281, "text": "Are there existing compounds, inhibitors, or modulators for TLR9?"}
+{"id": 1282, "text": "What evidence exists for therapeutic effects of TLR9 modulation in disease models?"}
+{"id": 1283, "text": "In what pathways and cellular functions is TLR3 involved?"}
+{"id": 1284, "text": "What is the tissue and cell-type expression pattern of TLR3?"}
+{"id": 1285, "text": "In what pathways and cellular functions is TLR7 involved?"}
+{"id": 1286, "text": "What regulates TLR7 expression or activity?"}
+{"id": 1287, "text": "What human diseases or phenotypes are associated with TLR7 gene variants?"}
+{"id": 1288, "text": "What is the tissue and cell-type expression pattern of TLR7?"}
+{"id": 1289, "text": "Are there existing compounds, inhibitors, or modulators for TLR7?"}
+{"id": 1290, "text": "What evidence exists for therapeutic effects of TLR7 modulation in disease models?"}
+{"id": 1291, "text": "What patient populations show altered TLR7 expression or activity?"}
+{"id": 1292, "text": "What are the effects of TLR7 gene knockout or loss-of-function in animal models?"}
+{"id": 1293, "text": "In what pathways and cellular functions is TLR5 involved?"}
+{"id": 1294, "text": "What regulates TLR5 expression or activity?"}
+{"id": 1295, "text": "What regulates TLR8 expression or activity?"}
+{"id": 1296, "text": "In what pathways and cellular functions is TGFB1 involved?"}
+{"id": 1297, "text": "What human diseases or phenotypes are associated with TGFB1 gene variants?"}
+{"id": 1298, "text": "What is the tissue and cell-type expression pattern of TGFB1?"}
+{"id": 1299, "text": "Are there existing compounds, inhibitors, or modulators for TGFB1?"}
+{"id": 1300, "text": "What evidence exists for therapeutic effects of TGFB1 modulation in disease models?"}
+{"id": 1301, "text": "In what pathways and cellular functions is TGFBR2 involved?"}
+{"id": 1302, "text": "What human diseases or phenotypes are associated with TGFBR2 gene variants?"}
+{"id": 1303, "text": "What evidence exists for therapeutic effects of TGFBR2 modulation in disease models?"}
+{"id": 1304, "text": "What patient populations show altered TGFBR2 expression or activity?"}
+{"id": 1305, "text": "What are the effects of TGFBR2 gene knockout or loss-of-function in animal models?"}
+{"id": 1306, "text": "In what pathways and cellular functions is TGFBR1 involved?"}
+{"id": 1307, "text": "What human diseases or phenotypes are associated with TGFBR1 gene variants?"}
+{"id": 1308, "text": "Are there existing compounds, inhibitors, or modulators for TGFBR1?"}
+{"id": 1309, "text": "In what pathways and cellular functions is TRPC3 involved?"}
+{"id": 1310, "text": "What regulates TRPC3 expression or activity?"}
+{"id": 1311, "text": "What is the tissue and cell-type expression pattern of TRPC3?"}
+{"id": 1312, "text": "Are there existing compounds, inhibitors, or modulators for TRPC3?"}
+{"id": 1313, "text": "In what pathways and cellular functions is TRPC5 involved?"}
+{"id": 1314, "text": "What regulates TRPC5 expression or activity?"}
+{"id": 1315, "text": "In what pathways and cellular functions is TRPM7 involved?"}
+{"id": 1316, "text": "In what pathways and cellular functions is TRPM8 involved?"}
+{"id": 1317, "text": "What is the tissue and cell-type expression pattern of TRPM8?"}
+{"id": 1318, "text": "Are there existing compounds, inhibitors, or modulators for TRPM8?"}
+{"id": 1319, "text": "In what pathways and cellular functions is TRPM2 involved?"}
+{"id": 1320, "text": "What regulates TRPM2 expression or activity?"}
+{"id": 1321, "text": "What human diseases or phenotypes are associated with TRPM2 gene variants?"}
+{"id": 1322, "text": "What is the tissue and cell-type expression pattern of TRPM2?"}
+{"id": 1323, "text": "Are there existing compounds, inhibitors, or modulators for TRPM2?"}
+{"id": 1324, "text": "In what pathways and cellular functions is TRPM4 involved?"}
+{"id": 1325, "text": "In what pathways and cellular functions is TRPV1 involved?"}
+{"id": 1326, "text": "What regulates TRPV1 expression or activity?"}
+{"id": 1327, "text": "What is the tissue and cell-type expression pattern of TRPV1?"}
+{"id": 1328, "text": "Are there existing compounds, inhibitors, or modulators for TRPV1?"}
+{"id": 1329, "text": "What evidence exists for therapeutic effects of TRPV1 modulation in disease models?"}
+{"id": 1330, "text": "What toxic or adverse effects are associated with TRPV1 inhibition?"}
+{"id": 1331, "text": "What patient populations show altered TRPV1 expression or activity?"}
+{"id": 1332, "text": "What are the effects of TRPV1 gene knockout or loss-of-function in animal models?"}
+{"id": 1333, "text": "In what pathways and cellular functions is TRPV2 involved?"}
+{"id": 1334, "text": "What regulates TRPV2 expression or activity?"}
+{"id": 1335, "text": "What is the tissue and cell-type expression pattern of TRPV2?"}
+{"id": 1336, "text": "In what pathways and cellular functions is TMEM163 involved?"}
+{"id": 1337, "text": "What human diseases or phenotypes are associated with TMEM163 gene variants?"}
+{"id": 1338, "text": "What is the tissue and cell-type expression pattern of TMEM163?"}
+{"id": 1339, "text": "What human diseases or phenotypes are associated with TMEM175 gene variants?"}
+{"id": 1340, "text": "What regulates TMPRSS2 expression or activity?"}
+{"id": 1341, "text": "Are there existing compounds, inhibitors, or modulators for TMPRSS2?"}
+{"id": 1342, "text": "What regulates TFF1 expression or activity?"}
+{"id": 1343, "text": "In what pathways and cellular functions is TFF2 involved?"}
+{"id": 1344, "text": "In what pathways and cellular functions is TRIM28 involved?"}
+{"id": 1345, "text": "In what pathways and cellular functions is TRIM21 involved?"}
+{"id": 1346, "text": "What regulates TRIM21 expression or activity?"}
+{"id": 1347, "text": "In what pathways and cellular functions is TRIM25 involved?"}
+{"id": 1348, "text": "What regulates TRIM25 expression or activity?"}
+{"id": 1349, "text": "In what pathways and cellular functions is TRIM3 involved?"}
+{"id": 1350, "text": "What regulates TRIM3 expression or activity?"}
+{"id": 1351, "text": "What is the tissue and cell-type expression pattern of TRIM3?"}
+{"id": 1352, "text": "What evidence exists for therapeutic effects of TRIM3 modulation in disease models?"}
+{"id": 1353, "text": "What patient populations show altered TRIM3 expression or activity?"}
+{"id": 1354, "text": "In what pathways and cellular functions is TRIM7 involved?"}
+{"id": 1355, "text": "What regulates TRIM7 expression or activity?"}
+{"id": 1356, "text": "What is the tissue and cell-type expression pattern of TRIM7?"}
+{"id": 1357, "text": "In what pathways and cellular functions is TRIM36 involved?"}
+{"id": 1358, "text": "What regulates TRIM36 expression or activity?"}
+{"id": 1359, "text": "What regulates TPH2 expression or activity?"}
+{"id": 1360, "text": "What human diseases or phenotypes are associated with TPH2 gene variants?"}
+{"id": 1361, "text": "What is the tissue and cell-type expression pattern of TPH2?"}
+{"id": 1362, "text": "What human diseases or phenotypes are associated with TPH1 gene variants?"}
+{"id": 1363, "text": "In what pathways and cellular functions is TP53 involved?"}
+{"id": 1364, "text": "What regulates TP53 expression or activity?"}
+{"id": 1365, "text": "What human diseases or phenotypes are associated with TP53 gene variants?"}
+{"id": 1366, "text": "Are there existing compounds, inhibitors, or modulators for TP53?"}
+{"id": 1367, "text": "What human diseases or phenotypes are associated with TP63 gene variants?"}
+{"id": 1368, "text": "In what pathways and cellular functions is TP73 involved?"}
+{"id": 1369, "text": "What regulates TP73 expression or activity?"}
+{"id": 1370, "text": "In what pathways and cellular functions is TP53INP2 involved?"}
+{"id": 1371, "text": "In what pathways and cellular functions is TWIST1 involved?"}
+{"id": 1372, "text": "In what pathways and cellular functions is TWIST2 involved?"}
+{"id": 1373, "text": "In what pathways and cellular functions is USP7 involved?"}
+{"id": 1374, "text": "What regulates USP7 expression or activity?"}
+{"id": 1375, "text": "Are there existing compounds, inhibitors, or modulators for USP7?"}
+{"id": 1376, "text": "What patient populations show altered USP7 expression or activity?"}
+{"id": 1377, "text": "In what pathways and cellular functions is USP18 involved?"}
+{"id": 1378, "text": "In what pathways and cellular functions is USP39 involved?"}
+{"id": 1379, "text": "What regulates USP39 expression or activity?"}
+{"id": 1380, "text": "What is the tissue and cell-type expression pattern of USP39?"}
+{"id": 1381, "text": "In what pathways and cellular functions is USP12 involved?"}
+{"id": 1382, "text": "What regulates USP12 expression or activity?"}
+{"id": 1383, "text": "In what pathways and cellular functions is USP49 involved?"}
+{"id": 1384, "text": "What regulates USP49 expression or activity?"}
+{"id": 1385, "text": "In what pathways and cellular functions is UCP2 involved?"}
+{"id": 1386, "text": "What regulates UCP2 expression or activity?"}
+{"id": 1387, "text": "What human diseases or phenotypes are associated with UCP2 gene variants?"}
+{"id": 1388, "text": "What is the tissue and cell-type expression pattern of UCP2?"}
+{"id": 1389, "text": "Are there existing compounds, inhibitors, or modulators for UCP2?"}
+{"id": 1390, "text": "What human diseases or phenotypes are associated with UCP1 gene variants?"}
+{"id": 1391, "text": "In what pathways and cellular functions is UCN2 involved?"}
+{"id": 1392, "text": "What regulates UCN2 expression or activity?"}
+{"id": 1393, "text": "What is the tissue and cell-type expression pattern of UCN2?"}
+{"id": 1394, "text": "In what pathways and cellular functions is VDAC2 involved?"}
+{"id": 1395, "text": "In what pathways and cellular functions is ZEB2 involved?"}
+{"id": 1396, "text": "In what pathways and cellular functions is ZNF143 involved?"}
+{"id": 1397, "text": "In what pathways and cellular functions is ZNF384 involved?"}
+{"id": 1398, "text": "What human diseases or phenotypes are associated with ZNF384 gene variants?"}
+{"id": 1399, "text": "In what pathways and cellular functions is ZNF131 involved?"}
+{"id": 1400, "text": "What regulates ZNF131 expression or activity?"}
+{"id": 1401, "text": "In what pathways and cellular functions is ZNF580 involved?"}
+{"id": 1402, "text": "What regulates ZNF580 expression or activity?"}

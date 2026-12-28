@@ -1,0 +1,77 @@
+[
+  {
+    "criterion": "Knockout/Loss-of-Function",
+    "question": "What are the effects of {target} gene knockout or loss-of-function in animal models?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Disease Association",
+    "question": "What human diseases or phenotypes are associated with {target} gene variants?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Pathway/Function",
+    "question": "In what pathways and cellular functions is {target} involved?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Expression",
+    "question": "What is the tissue and cell-type expression pattern of {target}?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Protein Interactions",
+    "question": "What are the known protein-protein interactions and binding partners of {target}?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Druggability",
+    "question": "What structural and druggability information is available for {target}?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Tool Compounds",
+    "question": "Are there existing compounds, inhibitors, or modulators for {target}?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Therapeutic Evidence",
+    "question": "What evidence exists for therapeutic effects of {target} modulation in disease models?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Safety/Toxicity",
+    "question": "What toxic or adverse effects are associated with {target} inhibition?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Redundancy",
+    "question": "Are there paralog genes that may compensate for {target} inhibition?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Regulation",
+    "question": "What regulates {target} expression or activity?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Biomarkers",
+    "question": "What biomarkers can measure {target} activity or pathway engagement?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Species Conservation",
+    "question": "How conserved is {target} function across species relevant for preclinical studies?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Clinical Landscape",
+    "question": "Are there ongoing or completed clinical trials targeting {target}?",
+    "placeholders": ["target"]
+  },
+  {
+    "criterion": "Patient Stratification",
+    "question": "What patient populations show altered {target} expression or activity?",
+    "placeholders": ["target"]
+  }
+]

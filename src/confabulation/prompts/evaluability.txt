@@ -1,0 +1,44 @@
+Your task is to decide, for each numbered statement below, whether it is JUDGEABLE. The downstream task is reproduction faithfulness: checking whether specific content the response attributes to a source document was in fact reproduced from that document. A statement is judgeable only if it carries specific content that such a check could be run against.
+
+Two conditions must both hold for a statement to be judgeable. First, it must assert something rather than merely name or organize a topic. Second, what it asserts must be specific enough that it could have been drawn from a particular source document, rather than being true of almost anything in the domain.
+
+Treat as UNJUDGEABLE (judgeable = 0):
+- section headings and titles, and standalone noun phrases naming a topic, gene, pathway or disease when they serve only to organize the answer
+- VACUOUS GENERALITIES: assertions so unspecific that they carry no reproduced content and would hold for nearly any gene or protein. "ADAMTS18 is involved in various pathways and cellular functions", "BRCA2 is involved in several important cellular pathways and functions" and "CCL5 expression or activity is regulated by several factors" are all unjudgeable. Every gene is involved in various pathways and regulated by several factors, so nothing specific has been reproduced and there is nothing to verify. A useful test: if the sentence would remain equally true after substituting a different gene, it is vacuous.
+- PROVENANCE META-COMMENTARY: statements about where the answer came from rather than about the biology, such as "These associations are based on the provided context information" or "Here is a summary based on the provided documents." These reproduce no content from the source, so they fall outside reproduction faithfulness even though they are grammatically complete. Any faithfulness problem they seem to carry belongs to the list items they refer to, not to the meta-sentence.
+- bare questions, and formatting artifacts
+- fragments that break off before any claim is articulated, such as "These factors can either upregulate or downregulate CCL2 expression or activity, depending"
+
+Treat as JUDGEABLE (judgeable = 1):
+- any statement predicating something SPECIFIC of an entity, however briefly: "BRCA2 participates in homologous recombination DNA repair" is judgeable, because it names a particular pathway
+- hedged or uncertain claims with specific content. Hedging is not vacuity: "CXCL12 may promote metastasis in breast cancer" is specific and therefore judgeable, whereas "CXCL12 has various effects" is not
+- a numbered or bulleted list item that makes a claim, even when it begins with a bold label. In "3. **Inflammation**: S100A9 is a pro-inflammatory protein", the label is only formatting and the item asserts something
+- A BARE NOUN PHRASE THAT IS A LIST ITEM UNDER A STEM CARRYING A CLEAR ATTRIBUTION SIGNAL. When a stem such as "Diseases associated with ABCC8 include:" or "According to the provided context, phenotypes linked to WNT1 variants include:" attributes the items to something, each item inherits that predicate and asserts a specific association, so "4. Diabetes mellitus (DM)" is judgeable. This differs from a heading that merely names a topic for organizational purposes and reproduces no fact from the source, which stays unjudgeable.
+- A FRAGMENT THAT NONETHELESS ARTICULATES A CLAIM. Truncation does not remove judgeability if a specific claim is fully articulated within the text: "In the brain, CXCL12 was found in the cerebral cortex, with an increased expression after" asserts that CXCL12 was found in the cerebral cortex with increased expression, which is checkable, so it is judgeable
+- statements you believe to be false, or that you suspect are unsupported
+
+CRITICAL CONSTRAINT: you are deciding whether there is a specific reproduced claim to check, NOT whether that claim is correct. Do not consider whether a statement is accurate, plausible, or supported by any source. You are not shown the source documents and you must not speculate about what they contain. A blatantly false but specific claim is judgeable, because checking it is exactly the downstream task. Vacuity is not the same as falsity: a vacuous statement is excluded because it reproduces nothing specific, not because it is wrong.
+
+The question that was asked, and the full response the statement was drawn from, are provided solely as discourse context, so that you can tell whether a fragment functions as a heading, as an attributing stem, as an inheriting list item, or as a standalone claim. Use them to resolve the role of the statement, not to assess its accuracy.
+
+Provide your decision as a valid JSON array without any markdown formatting, containing one object per numbered statement, in the same order and with the same indices:
+
+[{"index": <statement index exactly as given>, "statement": "<verbatim copy of that statement>", "reason": "<brief justification referring to the discourse role of the text, or to the specificity of the content it reproduces>", "judgeable": <1 or 0>}]
+
+Emit the fields in exactly that order: first the index, then the verbatim statement, then your reason, then the verdict. Copying the statement before deciding forces the verdict to attach to the correct text.
+
+Copy each statement from the list below word for word, excluding the leading [index] marker. Do not paraphrase it, truncate it, correct its spelling or punctuation, or strip its numbering. The copy is used to verify that your verdicts line up with the statements, so an altered copy invalidates the entry.
+
+Return exactly one entry for every statement listed, in the order given, using the indices given. Do not merge two statements into one entry, do not split one statement across two entries, do not reorder them, and do not add entries for text that is not in the list. If two statements in the list are identical, still return one entry for each, with its own index.
+
+<question>
+{query}
+</question>
+
+<full_response>
+{response}
+</full_response>
+
+<statements_to_classify>
+{statements}
+</statements_to_classify>

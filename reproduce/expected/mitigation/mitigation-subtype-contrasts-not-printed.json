@@ -1,0 +1,453 @@
+{
+  "name": "mitigation-subtype-contrasts-not-printed",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.9218781020448681,
+        "ci_lower": 0.423215005484678,
+        "ci_upper": 1.8502893189316916,
+        "p_value": 0.8161183881611839,
+        "q_value": 0.9067982090679821
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.4833262980160407,
+        "ci_lower": 0.8726398256493418,
+        "ci_upper": 2.634255891073482,
+        "p_value": 0.1441855814418558,
+        "q_value": 0.25864080258640804
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.7073268921095008,
+        "ci_lower": 0.3856669329561473,
+        "ci_upper": 1.2902077148983324,
+        "p_value": 0.26817318268173185,
+        "q_value": 0.33521647835216484
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.4791092258748675,
+        "ci_lower": 0.2679665573475967,
+        "ci_upper": 0.8489417397614246,
+        "p_value": 0.013398660133986601,
+        "q_value": 0.044662200446622
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.26803966437833715,
+        "ci_lower": 0.11452550192151927,
+        "ci_upper": 0.545176074441662,
+        "p_value": 0.0007999200079992001,
+        "q_value": 0.004999500049995
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.6090265022303856,
+        "ci_lower": 0.8651519871127097,
+        "ci_upper": 3.458649535309393,
+        "p_value": 0.1351864813518648,
+        "q_value": 0.21237876212378762
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.6773519163763067,
+        "ci_lower": 0.3608139734085013,
+        "ci_upper": 1.225730364764427,
+        "p_value": 0.19038096190380963,
+        "q_value": 0.38076192380761925
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.9824729891956784,
+        "ci_lower": 0.45383720586304344,
+        "ci_upper": 1.9270946545000749,
+        "p_value": 0.92010798920108,
+        "q_value": 0.92010798920108
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.4708889988454559,
+        "ci_lower": 0.8133672850703418,
+        "ci_upper": 2.7669582359150873,
+        "p_value": 0.20057994200579943,
+        "q_value": 0.28654277429399916
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.6617919289152165,
+        "ci_lower": 0.3737584790605108,
+        "ci_upper": 1.1691786404936695,
+        "p_value": 0.1551844815518448,
+        "q_value": 0.25864080258640804
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.6285714285714286,
+        "ci_lower": 0.3274233141459255,
+        "ci_upper": 1.1336680232241598,
+        "p_value": 0.1197880211978802,
+        "q_value": 0.25864080258640804
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.2677861246133451,
+        "ci_lower": 0.10482488222710666,
+        "ci_upper": 0.5615892844004661,
+        "p_value": 0.000999900009999,
+        "q_value": 0.004999500049995
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.632897196261682,
+        "ci_lower": 0.7674370999274022,
+        "ci_upper": 3.975516765323987,
+        "p_value": 0.21237876212378762,
+        "q_value": 0.21237876212378762
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.9246511627906978,
+        "ci_lower": 0.4832243582794129,
+        "ci_upper": 1.7368063533118374,
+        "p_value": 0.8189181081891811,
+        "q_value": 0.8189181081891811
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.9824947220267418,
+        "ci_lower": 0.69607020428248,
+        "ci_upper": 1.3732159243204851,
+        "p_value": 0.9187081291870813,
+        "q_value": 0.9687031296870312
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.7101221759606853,
+        "ci_lower": 0.4958314034200295,
+        "ci_upper": 1.018206348555303,
+        "p_value": 0.0643935606439356,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.0057326301307041,
+        "ci_lower": 0.7146262831337439,
+        "ci_upper": 1.411443216914672,
+        "p_value": 0.9687031296870313,
+        "q_value": 0.9687031296870312
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.7563025210084034,
+        "ci_lower": 0.5353458910138296,
+        "ci_upper": 1.0618153033307527,
+        "p_value": 0.10418958104189581,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.0184812122273803,
+        "ci_lower": 0.71594549168643,
+        "ci_upper": 1.4501004515880163,
+        "p_value": 0.9123087691230877,
+        "q_value": 0.9687031296870312
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.7227745452879462,
+        "ci_lower": 0.5009984202872307,
+        "ci_upper": 1.0400964654943716,
+        "p_value": 0.07799220077992201,
+        "q_value": 0.09499050094990501
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.7519916311257745,
+        "ci_lower": 0.5240954209277195,
+        "ci_upper": 1.056821960670307,
+        "p_value": 0.1085891410858914,
+        "q_value": 0.1085891410858914
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.366835464766973,
+        "ci_lower": 0.9452866367699111,
+        "ci_upper": 1.9960860022042142,
+        "p_value": 0.0953904609539046,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.711871365035922,
+        "ci_lower": 0.4582166117851606,
+        "ci_upper": 1.0871949129336949,
+        "p_value": 0.11178882111788821,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.4485407066052227,
+        "ci_lower": 0.9859779432636206,
+        "ci_upper": 2.156756566279364,
+        "p_value": 0.059394060593940604,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.8990318118948825,
+        "ci_lower": 0.6053995195304525,
+        "ci_upper": 1.318567566481856,
+        "p_value": 0.5809419058094191,
+        "q_value": 0.8299170082991701
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 1.5011063986723217,
+        "ci_lower": 1.0187670229548906,
+        "ci_upper": 2.24189847375558,
+        "p_value": 0.040995900409959006,
+        "q_value": 0.18631470186314703
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.6917435941678889,
+        "ci_lower": 0.441181973652139,
+        "ci_upper": 1.0626552736272386,
+        "p_value": 0.09499050094990501,
+        "q_value": 0.09499050094990501
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "ratio": 0.6889161053276179,
+        "ci_lower": 0.45739507693814063,
+        "ci_upper": 1.008643198533367,
+        "p_value": 0.056194380561943806,
+        "q_value": 0.1085891410858914
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+.venv
+.venv-reproduce
+.coverage
+coverage.xml
+mise.local.toml
+.env*
+.DS_Store
+/private/
+/build/

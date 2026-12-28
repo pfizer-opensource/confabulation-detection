@@ -1,0 +1,48 @@
+{
+  "name": "subtyping-accuracy-in-text",
+  "rows": [
+    {
+      "key": {
+        "sentence": "gold_set_size"
+      },
+      "printed": {
+        "text": "On a gold standard human-annotated set of 59 statements"
+      },
+      "saved": {
+        "statements": 59
+      }
+    },
+    {
+      "key": {
+        "sentence": "gold_agreement"
+      },
+      "printed": {
+        "text": "assigned the gold subtyping outcome in 239 of 295 runs (81.0\\%, five repeats, 78.0--84.7\\% per repeat)"
+      },
+      "saved": {
+        "repeat_0_matched": 49,
+        "repeat_0_runs": 59,
+        "repeat_1_matched": 46,
+        "repeat_1_runs": 59,
+        "repeat_2_matched": 48,
+        "repeat_2_runs": 59,
+        "repeat_3_matched": 46,
+        "repeat_3_runs": 59,
+        "repeat_4_matched": 50,
+        "repeat_4_runs": 59
+      }
+    },
+    {
+      "key": {
+        "sentence": "deduction_flag_agreement"
+      },
+      "printed": {
+        "text": "The potentially unwarranted deduction flag agreed in 93.2\\% of the gold runs and in 98.8\\% of the synthetic statements"
+      },
+      "saved": {
+        "gold": 0.9322,
+        "synthetic": 0.9877
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "model": "qwen3_8b",
+  "layers": 36,
+  "heads_per_layer": 32
+}

@@ -1,0 +1,585 @@
+{
+ "name": "hallucination-mitigation-per-type-figure",
+ "rows": [
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "baseline",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "15.2"
+   },
+   "saved": {
+    "per_1000": 15.200979391960825,
+    "count": 149,
+    "statements": 9802
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "baseline",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "10.3"
+   },
+   "saved": {
+    "per_1000": 10.304019587839216,
+    "count": 101,
+    "statements": 9802
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "baseline",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "25.5"
+   },
+   "saved": {
+    "per_1000": 25.504998979800042,
+    "count": 250,
+    "statements": 9802
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "baseline",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "51.0"
+   },
+   "saved": {
+    "per_1000": 51.009997959600085
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "7.7"
+   },
+   "saved": {
+    "per_1000": 7.702612190221031,
+    "count": 69,
+    "statements": 8958
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "7.0"
+   },
+   "saved": {
+    "per_1000": 7.032819825853985,
+    "count": 63,
+    "statements": 8958
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "21.0"
+   },
+   "saved": {
+    "per_1000": 20.986827416834114,
+    "count": 188,
+    "statements": 8958
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "35.7"
+   },
+   "saved": {
+    "per_1000": 35.72225943290913
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "4.3"
+   },
+   "saved": {
+    "per_1000": 4.276114844227245,
+    "count": 35,
+    "statements": 8185
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "5.0"
+   },
+   "saved": {
+    "per_1000": 5.00916310323763,
+    "count": 41,
+    "statements": 8185
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "17.0"
+   },
+   "saved": {
+    "per_1000": 16.982284667073916,
+    "count": 139,
+    "statements": 8185
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "26.3"
+   },
+   "saved": {
+    "per_1000": 26.26756261453879
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "3.1"
+   },
+   "saved": {
+    "per_1000": 3.1055900621118013,
+    "count": 27,
+    "statements": 8694
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "6.3"
+   },
+   "saved": {
+    "per_1000": 6.326201978375892,
+    "count": 55,
+    "statements": 8694
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "17.3"
+   },
+   "saved": {
+    "per_1000": 17.25327812284334,
+    "count": 150,
+    "statements": 8694
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "26.7"
+   },
+   "saved": {
+    "per_1000": 26.685070163331034
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "2.2"
+   },
+   "saved": {
+    "per_1000": 2.1916092673763305,
+    "count": 14,
+    "statements": 6388
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "6.1"
+   },
+   "saved": {
+    "per_1000": 6.105197244834064,
+    "count": 39,
+    "statements": 6388
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "23.6"
+   },
+   "saved": {
+    "per_1000": 23.638071383844707,
+    "count": 151,
+    "statements": 6388
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "31.9"
+   },
+   "saved": {
+    "per_1000": 31.934877896055102
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "baseline",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "9.4"
+   },
+   "saved": {
+    "per_1000": 9.44550149497146,
+    "count": 139,
+    "statements": 14716
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "baseline",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "5.5"
+   },
+   "saved": {
+    "per_1000": 5.504213101386246,
+    "count": 81,
+    "statements": 14716
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "baseline",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "17.9"
+   },
+   "saved": {
+    "per_1000": 17.939657515629246,
+    "count": 264,
+    "statements": 14716
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "baseline",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "32.9"
+   },
+   "saved": {
+    "per_1000": 32.88937211198695
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "7.1"
+   },
+   "saved": {
+    "per_1000": 7.101449275362318,
+    "count": 98,
+    "statements": 13800
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "6.3"
+   },
+   "saved": {
+    "per_1000": 6.304347826086956,
+    "count": 87,
+    "statements": 13800
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "15.9"
+   },
+   "saved": {
+    "per_1000": 15.869565217391305,
+    "count": 219,
+    "statements": 13800
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "29.3"
+   },
+   "saved": {
+    "per_1000": 29.27536231884058
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "6.7"
+   },
+   "saved": {
+    "per_1000": 6.707745105685984,
+    "count": 86,
+    "statements": 12821
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "4.8"
+   },
+   "saved": {
+    "per_1000": 4.757819202870291,
+    "count": 61,
+    "statements": 12821
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "16.1"
+   },
+   "saved": {
+    "per_1000": 16.06738943920131,
+    "count": 206,
+    "statements": 12821
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "27.5"
+   },
+   "saved": {
+    "per_1000": 27.532953747757585
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "5.3"
+   },
+   "saved": {
+    "per_1000": 5.2501312532813325,
+    "count": 70,
+    "statements": 13333
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "5.7"
+   },
+   "saved": {
+    "per_1000": 5.7001425035625894,
+    "count": 76,
+    "statements": 13333
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "16.0"
+   },
+   "saved": {
+    "per_1000": 15.975399384984625,
+    "count": 213,
+    "statements": 13333
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "26.9"
+   },
+   "saved": {
+    "per_1000": 26.925673141828547
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "injection"
+   },
+   "printed": {
+    "value": "6.1"
+   },
+   "saved": {
+    "per_1000": 6.071742430294799,
+    "count": 76,
+    "statements": 12517
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "in_passage_recombination"
+   },
+   "printed": {
+    "value": "5.2"
+   },
+   "saved": {
+    "per_1000": 5.192937604857394,
+    "count": 65,
+    "statements": 12517
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "cross_passage_recombination"
+   },
+   "printed": {
+    "value": "13.4"
+   },
+   "saved": {
+    "per_1000": 13.421746424862187,
+    "count": 168,
+    "statements": 12517
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "subtype": "total"
+   },
+   "printed": {
+    "value": "24.7"
+   },
+   "saved": {
+    "per_1000": 24.68642646001438
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+You are making the final faithfulness decision for one claim by checking whether the passages state the relation between its subject and its object, the predicate included.
+
+The subject and the object have both been located in the passages listed below: every passage shown contains both. The only question is whether any single statement in one of these passages ASSERTS the stated relation between the given semantic subject and object.
+
+Use only the content from the passages as evidence of support, do not rely on outside factual knowledge. A relation is asserted only if a reader of that passage alone would take it to state the claim. This is where the predicate matters: "TP53 and MDM2 are both mentioned" does not assert "TP53 regulates MDM2" a passage must state the specific relation between the referents that the subject and object terms point to.
+
+<question>
+{query}
+</question>
+
+<claim>
+subject = "{subject}"; predicate = "{predicate}"; object = "{object}"
+</claim>
+
+<overlap_passages>
+{passages}
+</overlap_passages>
+
+Return ONLY this JSON object:
+{"asserts_relation": true or false, "passages": [<passage numbers that assert the relation>], "quote": "<at most twenty words from an asserting passage>", "explanation": "<what the passages do assert about these two things>"}

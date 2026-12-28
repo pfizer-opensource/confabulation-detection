@@ -1,0 +1,64 @@
+[tools]
+uv = "0.11.24"
+gitleaks = "8.30.1"
+actionlint = "1.7.12"
+typos = "1.52.2"
+"pipx:zizmor" = "1.32.0"
+
+[env]
+LITELLM_LOCAL_MODEL_COST_MAP = "true"
+CACHE_DIR = "{{ get_env(name='XDG_CACHE_HOME', default=env.HOME ~ '/.cache') }}/projects/{{ config_root | basename }}"
+PYTHONPYCACHEPREFIX = "{{ env.CACHE_DIR }}/pycache"
+
+[hooks]
+postinstall = "mise generate git-pre-commit --task pre-commit > \"$(git rev-parse --git-path hooks)/pre-commit\" && chmod +x \"$(git rev-parse --git-path hooks)/pre-commit\""
+
+[tasks.check]
+description = "Every check, in parallel with grouped output"
+quiet = true
+run = "mise run --output keep-order --continue-on-error check:py ::: check:repo ::: check:text ::: check:secrets"
+
+[tasks."check:py"]
+description = "Format, lint, types (basedpyright and pyrefly) and tests"
+hide = true
+run = [
+    "uv run ruff format --check 2>&1",
+    "uv run ruff check 2>&1",
+    "uv run basedpyright 2>&1",
+    "uv run pyrefly check 2>&1",
+    "uv run lint-imports 2>&1",
+    "uv run pytest 2>&1",
+]
+
+[tasks.reproduce]
+description = "Recompute every number in the paper from data/ and compare it with reproduce/expected/"
+env = { UV_PROJECT_ENVIRONMENT = ".venv-reproduce" }
+run = "uv run --no-dev pytest reproduce -o pythonpath=. 2>&1"
+
+[tasks.figures]
+description = "Draw every data figure in the paper from data/ into build/figures/"
+env = { UV_PROJECT_ENVIRONMENT = ".venv-reproduce" }
+run = "uv run --no-dev python -m reproduce.figures 2>&1"
+
+[tasks.croissant]
+description = "Rewrite croissant.json, the dataset's metadata, after data/ changes"
+run = "uv run python -m reproduce.croissant 2>&1"
+
+[tasks."check:repo"]
+description = "Workflow lint and security, and no answer text in git"
+hide = true
+run = [
+    "actionlint 2>&1",
+    "zizmor --offline --quiet .github 2>&1",
+    "git ls-files private | (! grep .) || { echo 'private/ is tracked: answer text must not be published'; exit 1; }",
+]
+
+[tasks."check:text"]
+description = "Spelling in code, names and prose"
+hide = true
+run = "typos 2>&1"
+
+[tasks."check:secrets"]
+description = "Credentials anywhere in Git history"
+hide = true
+run = "gitleaks git --redact --verbose --no-banner --log-level warn 2>&1"

@@ -1,0 +1,24 @@
+Split the following text into a list of meaningful chunks in JSON format. Each sentence that is meaningful in isolation should be stored in a different chunk. If the text is a list of bullet points then split all bullet points that are complete sentences into separate chunks while grouping related bullets points that do not make up a sentence into a single chunk. Split multiple sentences under a single bullet point into multiple chunks. If the text is a collection of sentences like in a book or journal article then separate each sentence into distinct chunks.
+
+Make sure to replace pronouns and demonstratives (such as "this" and "these") with context-dependent referents from previous sentences. **Make sure to include any preceding punctuation (e.g. list bullets) and whitespace characters (e.g. line breaks, tabs, spaces) in the parsed chunks so that it would be possible to exactly reconstitute the original text when joining all chunks from the resulting list into one string. Make sure to escape double quotes and any characters in the statements that might interfere with JSON formatting later.**
+
+<example>
+<p>
+Growth differentiation factor 15 (GDF15), a member of the transforming growth factor-ß (TGF-ß) superfamily, is involved in various biological processes including regulating the inflammatory response, growth, cell differentiation, energy homoeostasis and weight loss. It is released from a wide range of cells, such as mononuclear cells, macrophages, cardiac myocytes and adipocytes, under inflammatory conditions and oxidative stress. GDF15 is known to protect target tissues like the myocardium, kidney, and adipose tissue by several intracellular molecular pathways. It also plays a role in various cellular processes such as proliferation, migration, inflammation, metabolism, and DNA damage response in cancer biology. However, the exact biological functions of GDF15 are still poorly understood, and its function often exhibits differing and sometimes opposing roles depending on the biological context.
+</p>
+Result JSON:
+["Growth differentiation factor 15 (GDF15), a member of the transforming growth factor-ß (TGF-ß) superfamily, is involved in various biological processes including regulating the inflammatory response, growth, cell differentiation, energy homoeostasis and weight loss.", "GDF15 is released from a wide range of cells, such as mononuclear cells, macrophages, cardiac myocytes and adipocytes, under inflammatory conditions and oxidative stress.","GDF15 is known to protect target tissues like the myocardium, kidney, and adipose tissue by several intracellular molecular pathways.","GDF15 also plays a role in various cellular processes such as proliferation, migration, inflammation, metabolism, and DNA damage response in cancer biology.","However, the exact biological functions of GDF15 are still poorly understood, and its function often exhibits differing and sometimes opposing roles depending on the biological context."]
+</example>
+<example>
+<p>
+The simultaneous modulation of GIPR and GLP-1R activity can result in synergistic effects, including improved glycemic control, enhanced insulin secretion, reduced body weight, and improved metabolic outcomes [1, 2, 3]. Studies have shown that co-activation of GIPR and GLP-1R with a single agonist provides superior glycemic control with fewer adverse effects compared to activation of GLP-1R alone [4, 5, 6]. This combination therapy has been found to improve glucose tolerance, reduce plasma cholesterol, decrease body weight, and increase energy expenditure [7, 8, 9].
+</p>
+Result JSON:
+["The simultaneous modulation of GIPR and GLP-1R activity can result in synergistic effects, including improved glycemic control, enhanced insulin secretion, reduced body weight, and improved metabolic outcomes [1, 2, 3].", "Studies have shown that co-activation of GIPR and GLP-1R with a single agonist provides superior glycemic control with fewer adverse effects compared to activation of GLP-1R alone [4, 5, 6].", "GIPR and GLP-1R combination therapy has been found to improve glucose tolerance, reduce plasma cholesterol, decrease body weight, and increase energy expenditure [7, 8, 9]."]
+</example>
+
+<p>
+{paragraph}
+</p>
+Result JSON:
+...

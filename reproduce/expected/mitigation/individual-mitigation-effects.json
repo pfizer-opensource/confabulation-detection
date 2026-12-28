@@ -1,0 +1,245 @@
+{
+  "name": "individual-mitigation-effects",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.73 (0.59--0.90)",
+        "p": "0.003",
+        "q": "\\textbf{0.005}"
+      },
+      "saved": {
+        "ratio": 0.7329139768968725,
+        "ci_lower": 0.5903407278840983,
+        "ci_upper": 0.9035634023404042,
+        "p_value": 0.0031996800319968005,
+        "q_value": 0.0047995200479952005
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.74 (0.60--0.90)",
+        "p": "0.002",
+        "q": "\\textbf{0.005}"
+      },
+      "saved": {
+        "ratio": 0.7364175769972872,
+        "ci_lower": 0.5961816178077773,
+        "ci_upper": 0.8997922515160679,
+        "p_value": 0.0023997600239976003,
+        "q_value": 0.0047995200479952005
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.91 (0.72--1.15)",
+        "p": "0.432",
+        "q": "0.432"
+      },
+      "saved": {
+        "ratio": 0.9138220875853938,
+        "ci_lower": 0.7224256094382873,
+        "ci_upper": 1.1463033952839117,
+        "p_value": 0.43175682431756823,
+        "q_value": 0.43175682431756823
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.91 (0.88--0.95)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.9137084170573788,
+        "ci_lower": 0.8772081953361855,
+        "ci_upper": 0.9508260465045875,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.97 (0.93--1.01)",
+        "p": "0.154",
+        "q": "0.154"
+      },
+      "saved": {
+        "ratio": 0.97052913596785,
+        "ci_lower": 0.931689036624873,
+        "ci_upper": 1.0110572041069616,
+        "p_value": 0.15398460153984603,
+        "q_value": 0.15398460153984603
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.71 (0.67--0.76)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.7131056039294486,
+        "ci_lower": 0.6687869251796537,
+        "ci_upper": 0.7618998362638912,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.94 (0.82--1.07)",
+        "p": "0.336",
+        "q": "0.336"
+      },
+      "saved": {
+        "ratio": 0.937558533359674,
+        "ci_lower": 0.820506334586564,
+        "ci_upper": 1.0693192126205457,
+        "p_value": 0.33556644335566443,
+        "q_value": 0.33556644335566443
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.92 (0.81--1.05)",
+        "p": "0.210",
+        "q": "0.315"
+      },
+      "saved": {
+        "ratio": 0.9217018746636549,
+        "ci_lower": 0.8136348935557409,
+        "ci_upper": 1.0452673879700538,
+        "p_value": 0.20977902209779023,
+        "q_value": 0.31466853314668536
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.84 (0.73--0.96)",
+        "p": "0.013",
+        "q": "\\textbf{0.038}"
+      },
+      "saved": {
+        "ratio": 0.8369347614251916,
+        "ci_lower": 0.7269716907757161,
+        "ci_upper": 0.9631976833348788,
+        "p_value": 0.012798720127987202,
+        "q_value": 0.038396160383961604
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.93 (0.91--0.95)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.9290579710144926,
+        "ci_lower": 0.9102763492493098,
+        "ci_upper": 0.9480632704887787,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.97 (0.95--0.98)",
+        "p": "$6.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{6.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.966159420289855,
+        "ci_lower": 0.9475587310288284,
+        "ci_upper": 0.9846270870546909,
+        "p_value": 0.0005999400059994001,
+        "q_value": 0.0005999400059994001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.91 (0.89--0.92)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.9070289855072463,
+        "ci_lower": 0.8883672920663831,
+        "ci_upper": 0.9249838636507318,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    }
+  ]
+}

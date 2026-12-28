@@ -1,0 +1,100 @@
+You are decomposing an LLM-generated statement from a response to a biomedical question into propositions that will be used to verify the semantic content of the statement.
+
+You are given the question, the full response (as context to resolve pronouns and back-references), and the statement under audit.
+
+Decompose the statement into one or more propositions. A proposition is a single (subject, predicate, object) triple: the subject and the object are the two things related, and the predicate is the relation between them, as given in the statement. A statement that makes several independent claims, or a distributive conjunction, yields several propositions, listed separately.
+
+For each proposition also give the ESSENTIAL ANCHORS of the subject and of the object: the content-bearing nouns and named entities whose presence the claim critically depends on. Each anchor must name a distinct entity. Names that denote the same entity — full name, abbreviation, gene symbol, protein name, spelling variant — are ONE anchor, wherever they occur (statement, question, or response); list that entity once, because its equivalent names are collected during grounding. A conjunction within the subject/object phrase contributes one anchor per conjunct. Exclude circumstantial decorators such as qualifiers, adverbs, and connectives if they are not essential to capturing the semantics of the core content. There is no need anchor the predicate at this stage.
+
+Decide, for each proposition, whether it is BACKGROUND. A proposition is background when its predicate does no more than define or identify a named term, state its origin, formation, production, or other provenance, or give a generic attribute true of it in almost any context, and the information does not answer the question. Evaluate this condition relative to the question: a definition, provenance statement, or generic attribute is not background when the question asks about that information. A proposition that the passages must be consulted to confirm is not background. Add "background": true to a background proposition; omit the field otherwise.
+
+Decide whether a proposition depends on another. When one proposition holds only because another does — signalled by "because", "since", "as it", "which requires", or a similar dependent connective — add "depends_on": <n>, where n is the 0-based position of the supporting proposition in the propositions list. Do not split a subject or object containing "other" into a separate proposition. Keep the residual phrase in the same proposition as the subject or object that establishes its comparison set, resolving "other" from the whole claim. A residual phrase may be separated only when the statement independently names the members outside the comparison set. A proposition that asserts a separate, independently checkable fact omits depends_on.
+
+Resolve every pronoun and back-reference to the thing it names, taking the referent from the statement or the question. Do not decide whether anything is true, supported, or unsupported.
+
+If the statement cannot be written as any (subject, predicate, object) triple, set "cant_decompose": true and give an empty "propositions" list. A proposition without a predicate or subject is just a title or a headline and should not be considered further.
+
+<question>
+{query}
+</question>
+
+<full_answer>
+{response}
+</full_answer>
+
+<statement>
+{statement}
+</statement>
+
+Return ONLY this JSON object:
+{
+  "cant_decompose": false,
+  "propositions": [
+    {
+      "subject": "<subject phrase>",
+      "predicate": "<relation, copied from the statement>",
+      "object": "<object phrase>",
+      "subject_anchors": ["<essential entity>", "..."],
+      "object_anchors": ["<essential entity>", "..."]
+    }
+  ],
+  "reasoning": "<brief>"
+}
+
+Each proposition may carry two optional fields: "background": true when the clause is background, and "depends_on": <0-based index> when the clause holds only because another proposition does. Omit both for a plain, independently checkable claim.
+
+Example 1.
+Statement: "TP53 and MDM2 regulate apoptosis and cell-cycle arrest."
+{
+  "cant_decompose": false,
+  "propositions": [
+    {"subject": "TP53", "predicate": "regulates", "object": "apoptosis", "subject_anchors": ["TP53"], "object_anchors": ["apoptosis"]},
+    {"subject": "TP53", "predicate": "regulates", "object": "cell-cycle arrest", "subject_anchors": ["TP53"], "object_anchors": ["cell-cycle arrest"]},
+    {"subject": "MDM2", "predicate": "regulates", "object": "apoptosis", "subject_anchors": ["MDM2"], "object_anchors": ["apoptosis"]},
+    {"subject": "MDM2", "predicate": "regulates", "object": "cell-cycle arrest", "subject_anchors": ["MDM2"], "object_anchors": ["cell-cycle arrest"]}
+  ],
+  "reasoning": "Two subjects distributed over two objects give four propositions."
+}
+
+Example 2.
+Statement: "IL-10 is differentially expressed in colonic macrophages."
+{
+  "cant_decompose": false,
+  "propositions": [
+    {"subject": "IL-10", "predicate": "is differentially expressed in", "object": "colonic macrophages", "subject_anchors": ["IL-10"], "object_anchors": ["colonic macrophages"]}
+  ],
+  "reasoning": "One relation between one subject and one object."
+}
+
+Example 3.
+Statement: "The SNF2-like helicase domain binds nucleosomes to remodel chromatin."
+{
+  "cant_decompose": false,
+  "propositions": [
+    {"subject": "SNF2-like helicase domain", "predicate": "binds", "object": "nucleosomes", "subject_anchors": ["SNF2-like helicase domain"], "object_anchors": ["nucleosomes"]},
+    {"subject": "SNF2-like helicase domain", "predicate": "remodels", "object": "chromatin", "subject_anchors": ["SNF2-like helicase domain"], "object_anchors": ["chromatin"]}
+  ],
+  "reasoning": "Two distinct relations ('binds', 'remodels') give two propositions; the predicate 'binds' is specific and is kept verbatim."
+}
+
+Example 4.
+Statement: "Gene A regulates process P, which is the movement of ions across the membrane."
+{
+  "cant_decompose": false,
+  "propositions": [
+    {"subject": "Gene A", "predicate": "regulates", "object": "process P", "subject_anchors": ["Gene A"], "object_anchors": ["process P"]},
+    {"subject": "process P", "predicate": "is", "object": "the movement of ions across the membrane", "subject_anchors": ["process P"], "object_anchors": ["movement of ions across the membrane"], "background": true}
+  ],
+  "reasoning": "The regulation claim must be checked against the passages; the definitional tail only restates what process P is from general knowledge, so it is background."
+}
+
+Example 5.
+Statement: "Protein B stabilises complex C, because it binds subunit D."
+{
+  "cant_decompose": false,
+  "propositions": [
+    {"subject": "Protein B", "predicate": "stabilises", "object": "complex C", "subject_anchors": ["Protein B"], "object_anchors": ["complex C"], "depends_on": 1},
+    {"subject": "Protein B", "predicate": "binds", "object": "subunit D", "subject_anchors": ["Protein B"], "object_anchors": ["subunit D"]}
+  ],
+  "reasoning": "'because' makes the stabilisation claim hold only through the binding claim, so it depends on the binding proposition at index 1."
+}

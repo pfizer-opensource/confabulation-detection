@@ -1,0 +1,173 @@
+{
+  "name": "head-enrichment-summary",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "correction",
+        "ablations": "all"
+      },
+      "printed": {
+        "Faithfulness changes": "1{,}165",
+        "Ablations": "230{,}400",
+        "Pooled outcome rate": "0.51\\%",
+        "Significant heads": "9",
+        "Minimum q": "\\textbf{0.003}"
+      },
+      "saved": {
+        "events": 1165,
+        "ablations": 230400,
+        "rate": 0.005056423611111111,
+        "significant_heads": 9,
+        "minimum_q": 0.0028083703523733273
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "introduction",
+        "ablations": "all"
+      },
+      "printed": {
+        "Faithfulness changes": "14{,}108",
+        "Ablations": "150{,}445",
+        "Pooled outcome rate": "9.38\\%",
+        "Significant heads": "68",
+        "Minimum q": "$\\boldsymbol{1.5\\times10^{-13}}$"
+      },
+      "saved": {
+        "events": 14108,
+        "ablations": 150445,
+        "rate": 0.09377513376981621,
+        "significant_heads": 68,
+        "minimum_q": 1.4834570948633656e-13
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "correction",
+        "ablations": "all"
+      },
+      "printed": {
+        "Faithfulness changes": "1{,}824",
+        "Ablations": "288{,}000",
+        "Pooled outcome rate": "0.63\\%",
+        "Significant heads": "1",
+        "Minimum q": "\\textbf{0.043}"
+      },
+      "saved": {
+        "events": 1824,
+        "ablations": 288000,
+        "rate": 0.006333333333333333,
+        "significant_heads": 1,
+        "minimum_q": 0.04314181203549129
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "introduction",
+        "ablations": "all"
+      },
+      "printed": {
+        "Faithfulness changes": "24{,}456",
+        "Ablations": "152{,}064",
+        "Pooled outcome rate": "16.08\\%",
+        "Significant heads": "9",
+        "Minimum q": "$\\boldsymbol{9.8\\times10^{-4}}$"
+      },
+      "saved": {
+        "events": 24456,
+        "ablations": 152064,
+        "rate": 0.1608270202020202,
+        "significant_heads": 9,
+        "minimum_q": 0.0009764467592682254
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "correction",
+        "ablations": "text_changing"
+      },
+      "printed": {
+        "Faithfulness changes": "1{,}165",
+        "Ablations": "25{,}009",
+        "Pooled outcome rate": "4.66\\%",
+        "Significant heads": "0",
+        "Minimum q": "1.000"
+      },
+      "saved": {
+        "events": 1165,
+        "ablations": 25009,
+        "rate": 0.04658323003718661,
+        "significant_heads": 0,
+        "minimum_q": 1.0
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "introduction",
+        "ablations": "text_changing"
+      },
+      "printed": {
+        "Faithfulness changes": "14{,}108",
+        "Ablations": "32{,}991",
+        "Pooled outcome rate": "42.76\\%",
+        "Significant heads": "0",
+        "Minimum q": "0.972"
+      },
+      "saved": {
+        "events": 14108,
+        "ablations": 32991,
+        "rate": 0.4276317783637962,
+        "significant_heads": 0,
+        "minimum_q": 0.9722815587732451
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "correction",
+        "ablations": "text_changing"
+      },
+      "printed": {
+        "Faithfulness changes": "1{,}824",
+        "Ablations": "65{,}465",
+        "Pooled outcome rate": "2.79\\%",
+        "Significant heads": "0",
+        "Minimum q": "1.000"
+      },
+      "saved": {
+        "events": 1824,
+        "ablations": 65465,
+        "rate": 0.02786221645153899,
+        "significant_heads": 0,
+        "minimum_q": 1.0
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "introduction",
+        "ablations": "text_changing"
+      },
+      "printed": {
+        "Faithfulness changes": "24{,}456",
+        "Ablations": "58{,}088",
+        "Pooled outcome rate": "42.10\\%",
+        "Significant heads": "0",
+        "Minimum q": "0.939"
+      },
+      "saved": {
+        "events": 24456,
+        "ablations": 58088,
+        "rate": 0.42101638892714505,
+        "significant_heads": 0,
+        "minimum_q": 0.9386517658736236
+      }
+    }
+  ]
+}

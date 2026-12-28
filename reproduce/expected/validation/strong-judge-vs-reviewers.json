@@ -1,0 +1,73 @@
+{
+  "name": "strong-judge-vs-reviewers",
+  "rows": [
+    {
+      "key": {
+        "sample": "five_passage"
+      },
+      "printed": {
+        "Agreed binary label": "86",
+        "Agreement with faithfulness adjudication (95% CI)": "76 (88.4\\%, 79.9--93.6\\%)",
+        "Unfaithful verdict, agreed faithful": "2 of 64 (3.1\\%)",
+        "Faithful verdict, agreed unfaithful": "8 of 22 (36.4\\%)"
+      },
+      "saved": {
+        "accuracy_successes": 76,
+        "accuracy_total": 86,
+        "accuracy_estimate": 0.8837209302325582,
+        "accuracy_ci_lower": 0.7990278882092989,
+        "accuracy_ci_upper": 0.9355995417807128,
+        "false_positive_successes": 2,
+        "false_positive_total": 64,
+        "false_positive_estimate": 0.03125,
+        "false_positive_ci_lower": 0.008612138346171874,
+        "false_positive_ci_upper": 0.10697291770958313,
+        "false_negative_successes": 8,
+        "false_negative_total": 22,
+        "false_negative_estimate": 0.36363636363636365,
+        "false_negative_ci_lower": 0.19733204670366125,
+        "false_negative_ci_upper": 0.5704829190986899
+      }
+    },
+    {
+      "key": {
+        "sample": "forty_passage"
+      },
+      "printed": {
+        "Agreed binary label": "54",
+        "Agreement with faithfulness adjudication (95% CI)": "41 (75.9\\%, 63.1--85.4\\%)",
+        "Unfaithful verdict, agreed faithful": "8 of 21 (38.1\\%)",
+        "Faithful verdict, agreed unfaithful": "5 of 33 (15.2\\%)"
+      },
+      "saved": {
+        "accuracy_successes": 41,
+        "accuracy_total": 54,
+        "accuracy_estimate": 0.7592592592592593,
+        "accuracy_ci_lower": 0.6305247581649721,
+        "accuracy_ci_upper": 0.8535570850471558,
+        "false_positive_successes": 8,
+        "false_positive_total": 21,
+        "false_positive_estimate": 0.38095238095238093,
+        "false_positive_ci_lower": 0.20751011368564493,
+        "false_positive_ci_upper": 0.5912134622488425,
+        "false_negative_successes": 5,
+        "false_negative_total": 33,
+        "false_negative_estimate": 0.15151515151515152,
+        "false_negative_ci_lower": 0.06650457281607568,
+        "false_negative_ci_upper": 0.3091987588044212
+      }
+    },
+    {
+      "key": {
+        "sample": "both"
+      },
+      "printed": {
+        "Agreed binary label": "140",
+        "Agreement with faithfulness adjudication (95% CI)": "117 (83.6\\%)",
+        "Unfaithful verdict, agreed faithful": "10 of 85 (11.8\\%)",
+        "Faithful verdict, agreed unfaithful": "13 of 55 (23.6\\%)"
+      },
+      "saved": {}
+    }
+  ]
+}

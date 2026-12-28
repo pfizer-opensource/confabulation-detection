@@ -1,0 +1,56 @@
+{
+  "name": "evaluability-all-statements",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b"
+      },
+      "printed": {
+        "Empty entries": "11",
+        "Nonempty statements": "9{,}791",
+        "Not evaluable": "546",
+        "Evaluable": "9{,}245",
+        "Rejected share (95% CI)": "5.6\\% (5.0--6.2\\%)"
+      },
+      "saved": {
+        "estimate": 0.05576549892758656,
+        "ci_lower": 0.04987547781240835,
+        "ci_upper": 0.062300283249707995
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b"
+      },
+      "printed": {
+        "Empty entries": "38",
+        "Nonempty statements": "14{,}678",
+        "Not evaluable": "1{,}211",
+        "Evaluable": "13{,}467",
+        "Rejected share (95% CI)": "8.3\\% (7.8--8.7\\%)"
+      },
+      "saved": {
+        "estimate": 0.08250442839623927,
+        "ci_lower": 0.07790170460661969,
+        "ci_upper": 0.08730659877433004
+      }
+    },
+    {
+      "key": {
+        "model": "gemini_3_5_flash"
+      },
+      "printed": {
+        "Empty entries": "14",
+        "Nonempty statements": "13{,}685",
+        "Not evaluable": "2{,}642",
+        "Evaluable": "11{,}043",
+        "Rejected share (95% CI)": "19.3\\% (18.8--19.9\\%)"
+      },
+      "saved": {
+        "estimate": 0.19305809280233832,
+        "ci_lower": 0.18753193472530016,
+        "ci_upper": 0.19859930057177502
+      }
+    }
+  ]
+}

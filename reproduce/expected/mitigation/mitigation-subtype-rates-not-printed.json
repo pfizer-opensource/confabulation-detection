@@ -1,0 +1,1525 @@
+{
+  "name": "mitigation-subtype-rates-not-printed",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 37,
+        "reference_count": 69,
+        "ratio": 0.6194152440220896,
+        "ci_lower": 0.2934531467896643,
+        "ci_upper": 1.1760164867022131,
+        "p_value": 0.15158484151584842,
+        "q_value": 0.21654977359406916
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 146,
+        "reference_count": 251,
+        "ratio": 0.6719058003960945,
+        "ci_lower": 0.5294524893274832,
+        "ci_upper": 0.850295599307102,
+        "p_value": 0.0013998600139986002,
+        "q_value": 0.009332400093324
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 84,
+        "reference_count": 69,
+        "ratio": 1.1096246748420662,
+        "ci_lower": 0.6922047318914518,
+        "ci_upper": 1.8739158365986217,
+        "p_value": 0.6493350664933507,
+        "q_value": 0.7639236076392361
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 206,
+        "reference_count": 251,
+        "ratio": 0.7480651265511823,
+        "ci_lower": 0.6070044542869439,
+        "ci_upper": 0.926836463083714,
+        "p_value": 0.009999000099990002,
+        "q_value": 0.028568571714257147
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 35,
+        "reference_count": 69,
+        "ratio": 0.5551512576027197,
+        "ci_lower": 0.3146262155297709,
+        "ci_upper": 0.9718342701590031,
+        "p_value": 0.040995900409959006,
+        "q_value": 0.08199180081991801
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 180,
+        "reference_count": 251,
+        "ratio": 0.7848581240097642,
+        "ci_lower": 0.6220599747324587,
+        "ci_upper": 0.9811197762065027,
+        "p_value": 0.0347965203479652,
+        "q_value": 0.07732560077325601
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 27,
+        "reference_count": 69,
+        "ratio": 0.40318660545503643,
+        "ci_lower": 0.230845031453771,
+        "ci_upper": 0.7055020944672425,
+        "p_value": 0.0013998600139986002,
+        "q_value": 0.009332400093324
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 205,
+        "reference_count": 251,
+        "ratio": 0.8415337958036728,
+        "ci_lower": 0.6767342550245976,
+        "ci_upper": 1.038059622416046,
+        "p_value": 0.11278872112788721,
+        "q_value": 0.18798120187981202
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 14,
+        "reference_count": 69,
+        "ratio": 0.28452805532111836,
+        "ci_lower": 0.1262344678783465,
+        "ci_upper": 0.5604974033677093,
+        "p_value": 0.0007999200079992001,
+        "q_value": 0.009332400093324
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 190,
+        "reference_count": 251,
+        "ratio": 1.061514742532687,
+        "ci_lower": 0.8474699895989266,
+        "ci_upper": 1.3201886276862704,
+        "p_value": 0.6063393660633937,
+        "q_value": 0.7579242075792421
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 84,
+        "reference_count": 37,
+        "ratio": 1.7914067914067915,
+        "ci_lower": 1.0035277915723502,
+        "ci_upper": 3.7378807240468648,
+        "p_value": 0.04839516048395161,
+        "q_value": 0.19358064193580643
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 206,
+        "reference_count": 146,
+        "ratio": 1.1133482195126032,
+        "ci_lower": 0.8690474466877085,
+        "ci_upper": 1.4433014129525064,
+        "p_value": 0.385961403859614,
+        "q_value": 0.514615205146152
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 27,
+        "reference_count": 35,
+        "ratio": 0.7262644188110027,
+        "ci_lower": 0.40568184853303546,
+        "ci_upper": 1.2682470572903441,
+        "p_value": 0.24817518248175183,
+        "q_value": 0.6053394660533946
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 205,
+        "reference_count": 180,
+        "ratio": 1.0722113590471078,
+        "ci_lower": 0.8541323236391413,
+        "ci_upper": 1.3549643235974858,
+        "p_value": 0.5515448455154485,
+        "q_value": 0.6053394660533946
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 49,
+        "reference_count": 102,
+        "ratio": 0.4803921568627451,
+        "ci_lower": 0.3043478260869566,
+        "ci_upper": 0.7076966286989734,
+        "p_value": 0.00039996000399960006,
+        "q_value": 0.0006399360063993601
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 203,
+        "reference_count": 240,
+        "ratio": 0.8458333333333333,
+        "ci_lower": 0.7107070448937145,
+        "ci_upper": 1.0,
+        "p_value": 0.050794920507949204,
+        "q_value": 0.055412640554126404
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 20,
+        "reference_count": 73,
+        "ratio": 0.273972602739726,
+        "ci_lower": 0.15188913278566318,
+        "ci_upper": 0.45000000000000007,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 118,
+        "reference_count": 168,
+        "ratio": 0.7023809523809523,
+        "ci_lower": 0.547486033519553,
+        "ci_upper": 0.8901793483446651,
+        "p_value": 0.0051994800519948,
+        "q_value": 0.00623937606239376
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 56,
+        "reference_count": 91,
+        "ratio": 0.6153846153846153,
+        "ci_lower": 0.41935483870967744,
+        "ci_upper": 0.8823529411764706,
+        "p_value": 0.008599140085991401,
+        "q_value": 0.00982758866970446
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 132,
+        "reference_count": 212,
+        "ratio": 0.6226415094339622,
+        "ci_lower": 0.49504826726639456,
+        "ci_upper": 0.7860793664395618,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 28,
+        "reference_count": 81,
+        "ratio": 0.345679012345679,
+        "ci_lower": 0.21250000000000002,
+        "ci_upper": 0.537037037037037,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 133,
+        "reference_count": 190,
+        "ratio": 0.7000000000000001,
+        "ci_lower": 0.5691403937524969,
+        "ci_upper": 0.853338383255586,
+        "p_value": 0.0005999400059994001,
+        "q_value": 0.0008999100089991002
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 22,
+        "reference_count": 83,
+        "ratio": 0.26506024096385544,
+        "ci_lower": 0.15053763440860216,
+        "ci_upper": 0.4146341463414634,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 137,
+        "reference_count": 204,
+        "ratio": 0.6715686274509804,
+        "ci_lower": 0.5483835592607692,
+        "ci_upper": 0.8186280859398019,
+        "p_value": 0.00039996000399960006,
+        "q_value": 0.0006399360063993601
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 11,
+        "reference_count": 59,
+        "ratio": 0.1864406779661017,
+        "ci_lower": 0.07407407407407407,
+        "ci_upper": 0.36,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 140,
+        "reference_count": 131,
+        "ratio": 1.0687022900763359,
+        "ci_lower": 0.8607439973937427,
+        "ci_upper": 1.346774193548387,
+        "p_value": 0.5823417658234177,
+        "q_value": 0.5823417658234177
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 31,
+        "reference_count": 35,
+        "ratio": 0.8857142857142858,
+        "ci_lower": 0.43243243243243246,
+        "ci_upper": 1.6333333333333333,
+        "p_value": 0.7061293870612939,
+        "q_value": 0.7845882078458821
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 119,
+        "reference_count": 132,
+        "ratio": 0.9015151515151515,
+        "ci_lower": 0.7045374502116156,
+        "ci_upper": 1.153225806451613,
+        "p_value": 0.42015798420157985,
+        "q_value": 0.5602106456021064
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 49,
+        "reference_count": 47,
+        "ratio": 1.0425531914893618,
+        "ci_lower": 0.6140350877192983,
+        "ci_upper": 1.8334458112776137,
+        "p_value": 0.8695130486951305,
+        "q_value": 0.8747125287471252
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 129,
+        "reference_count": 182,
+        "ratio": 0.7087912087912087,
+        "ci_lower": 0.5612244897959184,
+        "ci_upper": 0.8889059241025721,
+        "p_value": 0.0037996200379962005,
+        "q_value": 0.015198480151984804
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 25,
+        "reference_count": 37,
+        "ratio": 0.6756756756756757,
+        "ci_lower": 0.4,
+        "ci_upper": 1.1304347826086956,
+        "p_value": 0.14758524147585242,
+        "q_value": 0.21654977359406916
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 146,
+        "reference_count": 143,
+        "ratio": 1.0209790209790208,
+        "ci_lower": 0.8238901200613292,
+        "ci_upper": 1.2578255182056204,
+        "p_value": 0.8747125287471252,
+        "q_value": 0.8747125287471252
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 22,
+        "reference_count": 42,
+        "ratio": 0.5238095238095238,
+        "ci_lower": 0.2857142857142857,
+        "ci_upper": 0.896551724137931,
+        "p_value": 0.023797620237976203,
+        "q_value": 0.059494050594940506
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 140,
+        "reference_count": 168,
+        "ratio": 0.8333333333333334,
+        "ci_lower": 0.6747454883532962,
+        "ci_upper": 1.0227305192795468,
+        "p_value": 0.08819118088191182,
+        "q_value": 0.16034760160347603
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 12,
+        "reference_count": 31,
+        "ratio": 0.3870967741935484,
+        "ci_lower": 0.1627906976744186,
+        "ci_upper": 0.7407407407407407,
+        "p_value": 0.007399260073992601,
+        "q_value": 0.024664200246642
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 146,
+        "reference_count": 101,
+        "ratio": 1.4455445544554455,
+        "ci_lower": 1.1304259442164155,
+        "ci_upper": 1.8658536585365855,
+        "p_value": 0.0031996800319968005,
+        "q_value": 0.015198480151984804
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 39,
+        "reference_count": 25,
+        "ratio": 1.56,
+        "ci_lower": 0.7857142857142857,
+        "ci_upper": 3.5,
+        "p_value": 0.21777822217778223,
+        "q_value": 0.43555644435556445
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 107,
+        "reference_count": 112,
+        "ratio": 0.9553571428571428,
+        "ci_lower": 0.6991150442477876,
+        "ci_upper": 1.3061270450973665,
+        "p_value": 0.7947205279472053,
+        "q_value": 0.7947205279472053
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 21,
+        "reference_count": 25,
+        "ratio": 0.84,
+        "ci_lower": 0.4615384615384615,
+        "ci_upper": 1.5,
+        "p_value": 0.6053394660533946,
+        "q_value": 0.6053394660533946
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 129,
+        "reference_count": 142,
+        "ratio": 0.9084507042253521,
+        "ci_lower": 0.736196319018405,
+        "ci_upper": 1.114510073148163,
+        "p_value": 0.3711628837116288,
+        "q_value": 0.6053394660533946
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 73,
+        "reference_count": 98,
+        "ratio": 0.7902515249642292,
+        "ci_lower": 0.5868197875934185,
+        "ci_upper": 1.0502019344906524,
+        "p_value": 0.104989501049895,
+        "q_value": 0.20997900209978998
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 232,
+        "reference_count": 306,
+        "ratio": 0.8043315727274921,
+        "ci_lower": 0.6802462354331434,
+        "ci_upper": 0.9498269607973377,
+        "p_value": 0.005599440055994401,
+        "q_value": 0.018664800186648
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 68,
+        "reference_count": 98,
+        "ratio": 0.5846568692197847,
+        "ci_lower": 0.42228692549370217,
+        "ci_upper": 0.8041914447422699,
+        "p_value": 0.0005999400059994001,
+        "q_value": 0.003999600039996
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 299,
+        "reference_count": 306,
+        "ratio": 0.8233187034735742,
+        "ci_lower": 0.6979687517064641,
+        "ci_upper": 0.9694585940185108,
+        "p_value": 0.0197980201979802,
+        "q_value": 0.056565771994229144
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 86,
+        "reference_count": 98,
+        "ratio": 0.9445600250863936,
+        "ci_lower": 0.7031313244845904,
+        "ci_upper": 1.2627078159187686,
+        "p_value": 0.7105289471052895,
+        "q_value": 0.7593240675932407
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 267,
+        "reference_count": 306,
+        "ratio": 0.9391760760149939,
+        "ci_lower": 0.8034748485087136,
+        "ci_upper": 1.092699979347248,
+        "p_value": 0.42595740425957407,
+        "q_value": 0.5199480051994801
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 70,
+        "reference_count": 98,
+        "ratio": 0.7393041968906366,
+        "ci_lower": 0.5450177231131587,
+        "ci_upper": 0.9904321795506333,
+        "p_value": 0.0443955604439556,
+        "q_value": 0.098656800986568
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 289,
+        "reference_count": 306,
+        "ratio": 0.9775244381109529,
+        "ci_lower": 0.8442100614257607,
+        "ci_upper": 1.1348024184508192,
+        "p_value": 0.7593240675932407,
+        "q_value": 0.7593240675932407
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 76,
+        "reference_count": 98,
+        "ratio": 0.8550004646741655,
+        "ci_lower": 0.6307817238930372,
+        "ci_upper": 1.1541795646789181,
+        "p_value": 0.30416958304169583,
+        "q_value": 0.43452797577385116
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 233,
+        "reference_count": 306,
+        "ratio": 0.8394857503599027,
+        "ci_lower": 0.7091419421152615,
+        "ci_upper": 0.9919932343002498,
+        "p_value": 0.0395960403959604,
+        "q_value": 0.098656800986568
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 68,
+        "reference_count": 73,
+        "ratio": 0.7398364327689834,
+        "ci_lower": 0.5368725483540825,
+        "ci_upper": 1.0179375375196946,
+        "p_value": 0.060993900609939006,
+        "q_value": 0.08132520081325201
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 299,
+        "reference_count": 232,
+        "ratio": 1.0236060990142368,
+        "ci_lower": 0.8630498266822849,
+        "ci_upper": 1.2128742524737546,
+        "p_value": 0.7951204879512048,
+        "q_value": 0.7951204879512048
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 70,
+        "reference_count": 86,
+        "ratio": 0.7826968930037206,
+        "ci_lower": 0.5700799823035224,
+        "ci_upper": 1.0597570978481765,
+        "p_value": 0.11098890110988902,
+        "q_value": 0.22197780221977803
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 289,
+        "reference_count": 267,
+        "ratio": 1.0408319196743963,
+        "ci_lower": 0.8943250824141199,
+        "ci_upper": 1.217991830394892,
+        "p_value": 0.6109389061093891,
+        "q_value": 0.8015198480151985
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 80,
+        "reference_count": 90,
+        "ratio": 0.8888888888888888,
+        "ci_lower": 0.6590770453127001,
+        "ci_upper": 1.1973684210526316,
+        "p_value": 0.45715428457154283,
+        "q_value": 0.5211842452118425
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 280,
+        "reference_count": 248,
+        "ratio": 1.1290322580645162,
+        "ci_lower": 0.9599969133867339,
+        "ci_upper": 1.3307336186791832,
+        "p_value": 0.1431856814318568,
+        "q_value": 0.24546116816889738
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 67,
+        "reference_count": 80,
+        "ratio": 0.8375,
+        "ci_lower": 0.6136287860544012,
+        "ci_upper": 1.1379310344827587,
+        "p_value": 0.27377262273772623,
+        "q_value": 0.3865025262179665
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 204,
+        "reference_count": 226,
+        "ratio": 0.9026548672566371,
+        "ci_lower": 0.7606807509415061,
+        "ci_upper": 1.0765642237152264,
+        "p_value": 0.258974102589741,
+        "q_value": 0.3865025262179665
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 45,
+        "reference_count": 107,
+        "ratio": 0.4205607476635514,
+        "ci_lower": 0.2966101694915254,
+        "ci_upper": 0.5777777777777777,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0011998800119988001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 223,
+        "reference_count": 296,
+        "ratio": 0.7533783783783784,
+        "ci_lower": 0.6366663987116273,
+        "ci_upper": 0.8808685747645539,
+        "p_value": 0.000999900009999,
+        "q_value": 0.003999600039996
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 75,
+        "reference_count": 82,
+        "ratio": 0.9146341463414634,
+        "ci_lower": 0.674698795180723,
+        "ci_upper": 1.2428667939052742,
+        "p_value": 0.5887411258874112,
+        "q_value": 0.6143385661433856
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 235,
+        "reference_count": 230,
+        "ratio": 1.0217391304347825,
+        "ci_lower": 0.86561098741586,
+        "ci_upper": 1.2034916603530519,
+        "p_value": 0.8051194880511949,
+        "q_value": 0.8051194880511949
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 60,
+        "reference_count": 90,
+        "ratio": 0.6666666666666667,
+        "ci_lower": 0.4811320754716982,
+        "ci_upper": 0.9041095890410958,
+        "p_value": 0.009799020097990201,
+        "q_value": 0.0213796802137968
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 259,
+        "reference_count": 241,
+        "ratio": 1.0746887966804979,
+        "ci_lower": 0.9115384615384615,
+        "ci_upper": 1.2598066207734644,
+        "p_value": 0.394960503949605,
+        "q_value": 0.47395260473952605
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 68,
+        "reference_count": 84,
+        "ratio": 0.8095238095238095,
+        "ci_lower": 0.5824175824175825,
+        "ci_upper": 1.1286038779037328,
+        "p_value": 0.22777722227777222,
+        "q_value": 0.3644435556444356
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 204,
+        "reference_count": 223,
+        "ratio": 0.9147982062780269,
+        "ci_lower": 0.7740549387241469,
+        "ci_upper": 1.0785340314136125,
+        "p_value": 0.31016898310168983,
+        "q_value": 0.40644356616969884
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 65,
+        "reference_count": 61,
+        "ratio": 1.0655737704918034,
+        "ci_lower": 0.7735786153549022,
+        "ci_upper": 1.4761904761904763,
+        "p_value": 0.7263273672632736,
+        "q_value": 0.7593240675932407
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 191,
+        "reference_count": 245,
+        "ratio": 0.7795918367346939,
+        "ci_lower": 0.6550218340611353,
+        "ci_upper": 0.9269430888266745,
+        "p_value": 0.0045995400459954,
+        "q_value": 0.0183981601839816
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 36,
+        "reference_count": 79,
+        "ratio": 0.45569620253164556,
+        "ci_lower": 0.3010752688172043,
+        "ci_upper": 0.6551865401302648,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.001999800019998
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 185,
+        "reference_count": 289,
+        "ratio": 0.6401384083044983,
+        "ci_lower": 0.532506734714315,
+        "ci_upper": 0.7642592341001333,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.001999800019998
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 69,
+        "reference_count": 54,
+        "ratio": 1.2777777777777777,
+        "ci_lower": 0.9074074074074073,
+        "ci_upper": 1.813953488372093,
+        "p_value": 0.17098290170982902,
+        "q_value": 0.284971502849715
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_recombination",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 217,
+        "reference_count": 246,
+        "ratio": 0.8821138211382115,
+        "ci_lower": 0.7433953915328937,
+        "ci_upper": 1.0387960383462844,
+        "p_value": 0.1377862213778622,
+        "q_value": 0.250520402505204
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 55,
+        "reference_count": 66,
+        "ratio": 0.8333333333333334,
+        "ci_lower": 0.5857142857142857,
+        "ci_upper": 1.1642412288430535,
+        "p_value": 0.29757024297570245,
+        "q_value": 0.43452797577385116
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 241,
+        "reference_count": 260,
+        "ratio": 0.926923076923077,
+        "ci_lower": 0.7869976366186135,
+        "ci_upper": 1.089077876154167,
+        "p_value": 0.3551644835516448,
+        "q_value": 0.4735526447355264
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 67,
+        "reference_count": 58,
+        "ratio": 1.1551724137931034,
+        "ci_lower": 0.8157894736842105,
+        "ci_upper": 1.6379402044280407,
+        "p_value": 0.44195580441955806,
+        "q_value": 0.5199480051994801
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 187,
+        "reference_count": 243,
+        "ratio": 0.7695473251028806,
+        "ci_lower": 0.6475401984614315,
+        "ci_upper": 0.9112178304936144,
+        "p_value": 0.0031996800319968005,
+        "q_value": 0.015998400159984
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 38,
+        "reference_count": 67,
+        "ratio": 0.5671641791044777,
+        "ci_lower": 0.375,
+        "ci_upper": 0.8333954320665137,
+        "p_value": 0.0053994600539946005,
+        "q_value": 0.021597840215978402
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 173,
+        "reference_count": 211,
+        "ratio": 0.8199052132701421,
+        "ci_lower": 0.6782571371251663,
+        "ci_upper": 0.9863082642068096,
+        "p_value": 0.039396060393960604,
+        "q_value": 0.07879212078792121
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "injection",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 50,
+        "reference_count": 71,
+        "ratio": 0.704225352112676,
+        "ci_lower": 0.4927536231884058,
+        "ci_upper": 0.982142857142857,
+        "p_value": 0.040995900409959006,
+        "q_value": 0.16398360163983602
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_injection",
+        "reference": "generic_recombination"
+      },
+      "printed": {},
+      "saved": {
+        "condition_count": 230,
+        "reference_count": 225,
+        "ratio": 1.0222222222222224,
+        "ci_lower": 0.8704434697068676,
+        "ci_upper": 1.2,
+        "p_value": 0.8015198480151985,
+        "q_value": 0.8015198480151985
+      }
+    }
+  ]
+}

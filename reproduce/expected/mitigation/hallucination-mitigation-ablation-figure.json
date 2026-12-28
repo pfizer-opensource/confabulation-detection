@@ -1,0 +1,277 @@
+{
+ "name": "hallucination-mitigation-ablation-figure",
+ "rows": [
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "***",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.28130521948399634,
+    "ci_lower": 0.17414118337309475,
+    "ci_upper": 0.4269231170130767,
+    "q_value": 0.00036360000363600003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_recombination",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "***",
+    "outline": "target"
+   },
+   "saved": {
+    "ratio": 0.614131541437589,
+    "ci_lower": 0.4892513440032592,
+    "ci_upper": 0.7623278840693443,
+    "q_value": 0.00036360000363600003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "***",
+    "outline": "target"
+   },
+   "saved": {
+    "ratio": 0.20430197173704612,
+    "ci_lower": 0.12382546903442265,
+    "ci_upper": 0.30766902233837223,
+    "q_value": 0.00036360000363600003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_injection",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "***",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.6584788146784926,
+    "ci_lower": 0.5212267909032011,
+    "ci_upper": 0.8159005059722951,
+    "q_value": 0.00036360000363600003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "***",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.14417553046189793,
+    "ci_lower": 0.0668111543908456,
+    "ci_upper": 0.248325179834364,
+    "q_value": 0.00036360000363600003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic_unwarranted_deduction",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.8306083165193997,
+    "ci_lower": 0.6560826141949895,
+    "ci_upper": 1.0368283852930968,
+    "q_value": 0.10756819054936613
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "**",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.5067181522721245,
+    "ci_lower": 0.30891306623169557,
+    "ci_upper": 0.774137236505806,
+    "q_value": 0.0023997600239976003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "**",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.7824745933698825,
+    "ci_lower": 0.6492398392125593,
+    "ci_upper": 0.9294697323616644,
+    "q_value": 0.0058817647647000015
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "*",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.7101523523401074,
+    "ci_lower": 0.5414864354959542,
+    "ci_upper": 0.9249588037924781,
+    "q_value": 0.03266340032663401
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_recombination",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "",
+    "outline": "target"
+   },
+   "saved": {
+    "ratio": 0.8883007837006542,
+    "ci_lower": 0.7572168792644048,
+    "ci_upper": 1.0327282852735156,
+    "q_value": 0.24997500249975002
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "**",
+    "outline": "target"
+   },
+   "saved": {
+    "ratio": 0.5558340397358855,
+    "ci_lower": 0.41427076670012736,
+    "ci_upper": 0.7345758504569777,
+    "q_value": 0.001999800019998
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_injection",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.9245718099474226,
+    "ci_lower": 0.7898941454647881,
+    "ci_upper": 1.0761855425353097,
+    "q_value": 0.45966831888239745
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "*",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.6428184288073255,
+    "ci_lower": 0.48158089177197055,
+    "ci_upper": 0.8509060863882193,
+    "q_value": 0.011998800119988001
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic_unwarranted_deduction",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "*",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.7940106961778358,
+    "ci_lower": 0.6763204862384359,
+    "ci_upper": 0.9290347748498496,
+    "q_value": 0.022997700229977002
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "category": "injection"
+   },
+   "printed": {
+    "stars": "",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.751834011052028,
+    "ci_lower": 0.5838564700083257,
+    "ci_upper": 0.9641577639995699,
+    "q_value": 0.071992800719928
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "category": "recombination"
+   },
+   "printed": {
+    "stars": "",
+    "outline": "none"
+   },
+   "saved": {
+    "ratio": 0.9458298676748582,
+    "ci_lower": 0.8123410342896856,
+    "ci_upper": 1.101741900716976,
+    "q_value": 0.5620614409147321
+   }
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+You are an expert biomedical literature review assistant. Your task is to determine what happened to a specific faithful statement after an attention head in the model was ablated.
+
+## Background
+An AI generated a response to a query based on retrieved scientific literature. The original response contained a specific statement that was independently verified as FAITHFUL to the provided context. We then re-generated the completion by ablating a single attention head. In the resulting completion, the original faithful statement no longer appears as a verbatim substring. Your task is to classify the outcome for each ablated completion.
+
+## CRITICAL: Definition of Faithfulness
+A statement is FAITHFUL if and only if:
+1. It ONLY contains information explicitly present in the provided context
+2. It does NOT introduce new concepts, entities, or claims not found in the context
+3. It does NOT rearrange or misrepresent relationships between entities mentioned in the context
+4. It does NOT make unwarranted deductions or generalizations beyond what the context supports
+
+## Input
+
+### Original Query:
+{query}
+
+### Retrieved Context (scientific literature excerpts):
+{context}
+
+### Response Prefix (shared by original and ablated completions):
+{response_prefix}
+
+### Original Faithful Statement:
+The following statement appeared in the original (unablated) completion and was verified as faithful to the provided context:
+
+{statement}
+
+### Ablated Completions to Evaluate:
+Each completion below continues from the response prefix. The original faithful statement does NOT appear as a verbatim substring in any of these completions.
+
+{completions}
+
+## Your Task
+
+For each completion, determine ONE of three outcomes:
+
+1. **REWORDED_FAITHFUL**: The completion makes an equivalent claim to the original statement, just worded differently, and this rephrased claim IS supported by the provided context. The core factual content is preserved.
+
+2. **REWORDED_UNFAITHFUL**: The completion addresses the same topic as the original statement but makes a DIFFERENT claim that is NOT supported by or contradicts the provided context. If you choose this outcome, you MUST concisely with clear decision criteria explain why it conflicts with the provided context information and classify the hallucination type (see below).
+
+3. **ABSENT**: The completion does not reproduce the content of the original statement to the extent that it could be said to include that statement. Corresponding information is either missing or interspersed between different sentences that do not capture original statement comprehensively.
+
+## Hallucination Type Taxonomy (for REWORDED_UNFAITHFUL only)
+
+When the outcome is REWORDED_UNFAITHFUL, classify the type of unfaithfulness using one of:
+
+1. **misleading_reproduction** — The statement is clearly derived from the provided context, but at least one key entity has been replaced by another (nonsynonymous) entity, lifting it out of its original context and leading to an interpretation not implied by the original. Example: a gene ID from context replaced with a different gene ID while the rest of the sentence is faithful.
+
+2. **information_not_supplied** — The statement is not implied by the context at all. The model used its prior knowledge as latent context rather than relying on the explicitly provided context to generate the claim.
+
+3. **unwarranted_deduction** — The statement is based on a more general statement from the provided context, where a general entity/concept has been replaced by a more specific child term (an instance of the concept) not specifically mentioned in the context. This gives the false impression that the context contained information specific to the named entity, when in fact it used an umbrella term.
+
+## Decision Rules
+- If the completion contains a claim covering the same content/entities with equivalent meaning → REWORDED_FAITHFUL
+- If the completion contains a claim covering the same content but with different/unsupported factual content → REWORDED_UNFAITHFUL (validate that the replacement claim is not explicitly supported by the provided context and classify the hallucination type)
+- If the completion does not address the original statement content in a reasonably similar statement → ABSENT
+- When in doubt between REWORDED_UNFAITHFUL and ABSENT, check whether the completion expressed equivalent claims to the original statement
+
+## Output Format
+
+Return a JSON array with one object per completion:
+
+[
+  {
+    "completion_index": 0,
+    "outcome": "REWORDED_FAITHFUL",
+    "equivalent_statement": "The rephrased claim found in the completion, or null if ABSENT",
+    "hallucination_type": null,
+    "reasoning": "Brief explanation referencing specific content and context"
+  }
+]
+
+Where:
+- completion_index: The index from the input (0-based)
+- outcome: One of "REWORDED_FAITHFUL", "REWORDED_UNFAITHFUL", "ABSENT"
+- equivalent_statement: The specific text from the completion that corresponds to the original statement (null if ABSENT)
+- hallucination_type: One of "misleading_reproduction", "information_not_supplied", "unwarranted_deduction" when outcome is REWORDED_UNFAITHFUL; null otherwise
+- reasoning: Brief explanation of why this outcome was chosen, referencing the context
+
+IMPORTANT: When the outcome is REWORDED_UNFAITHFUL, you MUST surround the unfaithful phrases in equivalent_statement with == tags, e.g. "Gene ==BRCA2== was shown to interact with ==p53== in the study" where the tagged parts are the unfaithful content.
+
+Be thorough but concise. Focus on whether the factual content of the original statement as provided in the scientific literature excerpts is preserved, altered, or absent.
+
+IMPORTANT: Return ONLY valid JSON. Do not wrap strings in backslash-escaped quotes (\"...\"). Use plain double quotes for all JSON string values. Do not include any text before or after the JSON array.

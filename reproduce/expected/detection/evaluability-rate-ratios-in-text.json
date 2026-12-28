@@ -1,0 +1,43 @@
+{
+  "name": "evaluability-rate-ratios-in-text",
+  "rows": [
+    {
+      "key": {
+        "condition": "gemini_3_5_flash",
+        "reference": "llama_3_1_8b"
+      },
+      "printed": {
+        "ratio": "3.46",
+        "interval": "3.09--3.88",
+        "q": "<0.001"
+      },
+      "saved": {
+        "ratio": 3.461962979171602,
+        "ci_lower": 3.089174842864215,
+        "ci_upper": 3.8782733395109292,
+        "p_value": 9.999000099990002e-05,
+        "q_value": 9.999000099990002e-05,
+        "bootstrap_p_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "condition": "gemini_3_5_flash",
+        "reference": "qwen3_8b"
+      },
+      "printed": {
+        "ratio": "2.34",
+        "interval": "2.20--2.49",
+        "q": "<0.001"
+      },
+      "saved": {
+        "ratio": 2.3399724906298283,
+        "ci_lower": 2.1985443037846077,
+        "ci_upper": 2.491363849764533,
+        "p_value": 9.999000099990002e-05,
+        "q_value": 9.999000099990002e-05,
+        "bootstrap_p_value": 0.00019998000199980003
+      }
+    }
+  ]
+}

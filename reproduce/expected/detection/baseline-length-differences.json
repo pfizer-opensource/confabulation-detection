@@ -1,0 +1,71 @@
+{
+  "name": "baseline-length-differences",
+  "rows": [
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "reference": "llama_3_1_8b"
+      },
+      "printed": {
+        "Characters per response": "572",
+        "Statements per response": "3.48"
+      },
+      "saved": {
+        "characters_mean": 572.3784746970776,
+        "characters_ci_lower": 538.6237526728439,
+        "characters_ci_upper": 605.2376692801141,
+        "characters_p_value": 9.999000099990002e-05,
+        "characters_q_value": 9.999000099990002e-05,
+        "statements_mean": 3.4832501781895937,
+        "statements_ci_lower": 3.1988595866001424,
+        "statements_ci_upper": 3.766215253029223,
+        "statements_p_value": 9.999000099990002e-05,
+        "statements_q_value": 9.999000099990002e-05
+      }
+    },
+    {
+      "key": {
+        "model": "gemini_3_5_flash",
+        "reference": "llama_3_1_8b"
+      },
+      "printed": {
+        "Characters per response": "400",
+        "Statements per response": "2.78"
+      },
+      "saved": {
+        "characters_mean": 400.39415538132573,
+        "characters_ci_lower": 368.60550605844617,
+        "characters_ci_upper": 432.31102993585176,
+        "characters_p_value": 9.999000099990002e-05,
+        "characters_q_value": 9.999000099990002e-05,
+        "statements_mean": 2.7754811119030647,
+        "statements_ci_lower": 2.471846044191019,
+        "statements_ci_upper": 3.076282965074839,
+        "statements_p_value": 9.999000099990002e-05,
+        "statements_q_value": 9.999000099990002e-05
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "reference": "gemini_3_5_flash"
+      },
+      "printed": {
+        "Characters per response": "172",
+        "Statements per response": "0.71"
+      },
+      "saved": {
+        "characters_mean": 171.98431931575195,
+        "characters_ci_lower": 138.72606913756238,
+        "characters_ci_upper": 204.38727726300783,
+        "characters_p_value": 9.999000099990002e-05,
+        "characters_q_value": 9.999000099990002e-05,
+        "statements_mean": 0.7077690662865289,
+        "statements_ci_lower": 0.42052744119743407,
+        "statements_ci_upper": 0.9957234497505346,
+        "statements_p_value": 9.999000099990002e-05,
+        "statements_q_value": 9.999000099990002e-05
+      }
+    }
+  ]
+}

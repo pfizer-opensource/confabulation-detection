@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper in preferred-citation.
+title: confabulation-detection
+abstract: >-
+  Code and labels for a study of confabulations in retrieval-augmented answers to 1,403 gene
+  questions: detection, structural subtypes, mitigation prompts and attention-head ablation.
+  One command rebuilds every table, figure and quoted number in the paper from the labels.
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: https://github.com/pfizer-opensource/confabulation-detection
+authors:
+  - given-names: Adi
+    family-names: Simhi
+  - given-names: Tal
+    family-names: Haklay
+  - given-names: Vineet
+    family-names: Verma
+  - given-names: Dakota
+    family-names: Robarts
+  - given-names: Karin
+    family-names: Noy
+  - given-names: Mayur
+    family-names: Khanna
+  - given-names: Pei-Yun Sabrina
+    family-names: Hsueh
+  - given-names: Yonatan
+    family-names: Belinkov
+  - given-names: Hendrik
+    family-names: Luuk
+keywords:
+  - confabulation
+  - hallucination
+  - retrieval-augmented generation
+  - faithfulness
+  - biomedical
+preferred-citation:
+  type: article
+  title: Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries
+  year: 2026
+  authors:
+    - given-names: Adi
+      family-names: Simhi
+    - given-names: Tal
+      family-names: Haklay
+    - given-names: Vineet
+      family-names: Verma
+    - given-names: Dakota
+      family-names: Robarts
+    - given-names: Karin
+      family-names: Noy
+    - given-names: Mayur
+      family-names: Khanna
+    - given-names: Pei-Yun Sabrina
+      family-names: Hsueh
+    - given-names: Yonatan
+      family-names: Belinkov
+    - given-names: Hendrik
+      family-names: Luuk

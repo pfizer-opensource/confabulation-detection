@@ -1,0 +1,485 @@
+{
+  "name": "mitigation-subtype-ratios",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.65 (0.38--1.05)",
+        "p": "0.075",
+        "q": "0.100"
+      },
+      "saved": {
+        "ratio": 0.6475841600042781,
+        "ci_lower": 0.38172583306571023,
+        "ci_upper": 1.045803292065234,
+        "p_value": 0.074992500749925,
+        "q_value": 0.0999900009999
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.60 (0.28--1.11)",
+        "p": "0.100",
+        "q": "0.120"
+      },
+      "saved": {
+        "ratio": 0.5969936563390641,
+        "ci_lower": 0.2817768406817925,
+        "ci_upper": 1.1051842074398328,
+        "p_value": 0.10038996100389962,
+        "q_value": 0.12046795320467954
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.96 (0.64--1.42)",
+        "p": "0.846",
+        "q": "0.922"
+      },
+      "saved": {
+        "ratio": 0.9605786147129731,
+        "ci_lower": 0.641017411028536,
+        "ci_upper": 1.4210103627732866,
+        "p_value": 0.8455154484551545,
+        "q_value": 0.9223804892238049
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.46 (0.27--0.73)",
+        "p": "0.002",
+        "q": "\\textbf{0.003}"
+      },
+      "saved": {
+        "ratio": 0.45805369127516776,
+        "ci_lower": 0.2730394917345628,
+        "ci_upper": 0.7297906843063215,
+        "p_value": 0.0015998400159984002,
+        "q_value": 0.0031996800319968005
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.31 (0.18--0.49)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{8.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.310263545588476,
+        "ci_lower": 0.1825042818754105,
+        "ci_upper": 0.4921879761970415,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0007999200079992001
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.17 (0.08--0.31)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{8.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.17357824090427407,
+        "ci_lower": 0.08005116791757408,
+        "ci_upper": 0.3123125704396158,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0007999200079992001
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.57 (0.34--0.88)",
+        "p": "0.011",
+        "q": "\\textbf{0.016}"
+      },
+      "saved": {
+        "ratio": 0.5679513184584178,
+        "ci_lower": 0.3440470439260062,
+        "ci_upper": 0.8846756376012974,
+        "p_value": 0.0105989401059894,
+        "q_value": 0.015898410158984102
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.39 (0.21--0.68)",
+        "p": "$1.0\\times10^{-3}$",
+        "q": "\\textbf{0.002}"
+      },
+      "saved": {
+        "ratio": 0.3900626886463896,
+        "ci_lower": 0.20806415235932937,
+        "ci_upper": 0.6772499118070823,
+        "p_value": 0.000999900009999,
+        "q_value": 0.0023997600239976003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.99 (0.62--1.55)",
+        "p": "0.958",
+        "q": "0.958"
+      },
+      "saved": {
+        "ratio": 0.9883449883449883,
+        "ci_lower": 0.6245608521171626,
+        "ci_upper": 1.5537976581405784,
+        "p_value": 0.9575042495750425,
+        "q_value": 0.9575042495750425
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.49 (0.29--0.80)",
+        "p": "0.004",
+        "q": "\\textbf{0.007}"
+      },
+      "saved": {
+        "ratio": 0.49382716049382713,
+        "ci_lower": 0.289985153977462,
+        "ci_upper": 0.7964632574071644,
+        "p_value": 0.0037996200379962005,
+        "q_value": 0.00651363435085063
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.39 (0.22--0.64)",
+        "p": "$4.0\\times10^{-4}$",
+        "q": "\\textbf{0.001}"
+      },
+      "saved": {
+        "ratio": 0.3946882420191716,
+        "ci_lower": 0.21642354131141323,
+        "ci_upper": 0.6421550171558074,
+        "p_value": 0.00039996000399960006,
+        "q_value": 0.0011998800119988001
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.17 (0.07--0.35)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{8.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.17445520581113802,
+        "ci_lower": 0.0685040894521949,
+        "ci_upper": 0.35497491863161773,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0007999200079992001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.79 (0.58--1.07)",
+        "p": "0.127",
+        "q": "0.254"
+      },
+      "saved": {
+        "ratio": 0.7948934969671321,
+        "ci_lower": 0.5848251899876489,
+        "ci_upper": 1.0708309988235745,
+        "p_value": 0.1267873212678732,
+        "q_value": 0.2535746425357464
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.78 (0.57--1.06)",
+        "p": "0.109",
+        "q": "0.254"
+      },
+      "saved": {
+        "ratio": 0.7809786653435872,
+        "ci_lower": 0.5674422944950562,
+        "ci_upper": 1.0555669776130316,
+        "p_value": 0.10878912108789121,
+        "q_value": 0.2535746425357464
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.56 (0.41--0.77)",
+        "p": "$4.0\\times10^{-4}$",
+        "q": "\\textbf{0.005}"
+      },
+      "saved": {
+        "ratio": 0.5644714997232982,
+        "ci_lower": 0.40591336349835844,
+        "ci_upper": 0.7741444797191386,
+        "p_value": 0.00039996000399960006,
+        "q_value": 0.0047995200479952005
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.80 (0.58--1.09)",
+        "p": "0.156",
+        "q": "0.263"
+      },
+      "saved": {
+        "ratio": 0.7994503273785466,
+        "ci_lower": 0.5801527073003613,
+        "ci_upper": 1.0924817725126366,
+        "p_value": 0.1563843615638436,
+        "q_value": 0.26344032263440326
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.60 (0.43--0.83)",
+        "p": "0.002",
+        "q": "\\textbf{0.009}"
+      },
+      "saved": {
+        "ratio": 0.6011799556894276,
+        "ci_lower": 0.42727389109381403,
+        "ci_upper": 0.8276005055058102,
+        "p_value": 0.001999800019998,
+        "q_value": 0.008799120087991202
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "all_statements",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.81 (0.58--1.11)",
+        "p": "0.198",
+        "q": "0.263"
+      },
+      "saved": {
+        "ratio": 0.8095840923827461,
+        "ci_lower": 0.5828950650751238,
+        "ci_upper": 1.1106359229335099,
+        "p_value": 0.19758024197580243,
+        "q_value": 0.26344032263440326
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.79 (0.55--1.12)",
+        "p": "0.176",
+        "q": "0.263"
+      },
+      "saved": {
+        "ratio": 0.7873015873015873,
+        "ci_lower": 0.553198408683308,
+        "ci_upper": 1.117345241402305,
+        "p_value": 0.17598240175982402,
+        "q_value": 0.26344032263440326
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.93 (0.65--1.31)",
+        "p": "0.679",
+        "q": "0.679"
+      },
+      "saved": {
+        "ratio": 0.9278186274509804,
+        "ci_lower": 0.6485828360457436,
+        "ci_upper": 1.314364109548838,
+        "p_value": 0.6787321267873213,
+        "q_value": 0.6787321267873213
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.56 (0.38--0.80)",
+        "p": "0.002",
+        "q": "\\textbf{0.009}"
+      },
+      "saved": {
+        "ratio": 0.5582331000377184,
+        "ci_lower": 0.3822000009777396,
+        "ci_upper": 0.7977454205957779,
+        "p_value": 0.0021997800219978004,
+        "q_value": 0.008799120087991202
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_recombination",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.90 (0.63--1.30)",
+        "p": "0.560",
+        "q": "0.611"
+      },
+      "saved": {
+        "ratio": 0.8951738453554748,
+        "ci_lower": 0.6265034856529766,
+        "ci_upper": 1.295413198914723,
+        "p_value": 0.5601439856014399,
+        "q_value": 0.6110661661106617
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_injection",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.62 (0.42--0.89)",
+        "p": "0.009",
+        "q": "\\textbf{0.026}"
+      },
+      "saved": {
+        "ratio": 0.6203346203346204,
+        "ci_lower": 0.42496539968080677,
+        "ci_upper": 0.8877703288095375,
+        "p_value": 0.008599140085991401,
+        "q_value": 0.025797420257974206
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "design": "equal_response_lengths",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Ratio (95% CI)": "0.88 (0.61--1.30)",
+        "p": "0.520",
+        "q": "0.611"
+      },
+      "saved": {
+        "ratio": 0.8849206349206349,
+        "ci_lower": 0.6091885346882974,
+        "ci_upper": 1.2954373030514605,
+        "p_value": 0.5195480451954805,
+        "q_value": 0.6110661661106617
+      }
+    }
+  ]
+}

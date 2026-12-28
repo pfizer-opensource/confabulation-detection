@@ -1,0 +1,105 @@
+{
+  "name": "subtype-distribution",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "injection"
+      },
+      "printed": {
+        "Count (share)": "149 (29.8\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count (share)": "\\textbf{351 (70.2\\%)}"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "in_passage_recombination"
+      },
+      "printed": {
+        "Count (share)": "101 (20.2\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "cross_passage_recombination"
+      },
+      "printed": {
+        "Count (share)": "250 (50.0\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "total"
+      },
+      "printed": {
+        "Count (share)": "\\textbf{500}"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "injection"
+      },
+      "printed": {
+        "Count (share)": "139 (28.7\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count (share)": "\\textbf{345 (71.3\\%)}"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "in_passage_recombination"
+      },
+      "printed": {
+        "Count (share)": "81 (16.7\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "cross_passage_recombination"
+      },
+      "printed": {
+        "Count (share)": "264 (54.5\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "total"
+      },
+      "printed": {
+        "Count (share)": "\\textbf{484}"
+      },
+      "saved": {}
+    }
+  ]
+}

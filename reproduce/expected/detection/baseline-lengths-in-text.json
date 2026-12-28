@@ -1,0 +1,56 @@
+{
+  "name": "baseline-lengths-in-text",
+  "rows": [
+    {
+      "key": {
+        "sentence": "statements_per_response"
+      },
+      "printed": {
+        "text": "Qwen3 produced an average of 10.5 extracted statements per response (14{,}678 overall), Llama 3.1 an average of 7.0 (9{,}791 overall), and Gemini 3.5 Flash an average of 9.8 (13{,}685 overall)"
+      },
+      "saved": {
+        "qwen3_8b_statements_per_response": 10.461867426942266,
+        "llama_3_1_8b_statements_per_response": 6.9786172487526725,
+        "gemini_3_5_flash_statements_per_response": 9.754098360655737
+      }
+    },
+    {
+      "key": {
+        "sentence": "response_lengths"
+      },
+      "printed": {
+        "text": "Mean response lengths were 1{,}549 characters for Qwen3, 977 for Llama 3.1, and 1{,}377 for Gemini 3.5 Flash, with mean lengths of 149, 140, and 142 characters per extracted statement"
+      },
+      "saved": {
+        "qwen3_8b_response_chars": 1549.016393442623,
+        "llama_3_1_8b_response_chars": 976.6379187455452,
+        "gemini_3_5_flash_response_chars": 1377.032074126871,
+        "qwen3_8b_statement_chars": 148.87798065131489,
+        "llama_3_1_8b_statement_chars": 139.98294351955877,
+        "gemini_3_5_flash_statement_chars": 142.25392765801973
+      }
+    },
+    {
+      "key": {
+        "sentence": "length_q"
+      },
+      "printed": {
+        "text": "adjusted $q<0.001$"
+      },
+      "saved": {
+        "largest_q_value": 9.999000099990002e-05
+      }
+    },
+    {
+      "key": {
+        "sentence": "permutation_floor"
+      },
+      "printed": {
+        "text": "(1/10001)"
+      },
+      "saved": {
+        "largest_p_value": 9.999000099990002e-05
+      }
+    }
+  ]
+}

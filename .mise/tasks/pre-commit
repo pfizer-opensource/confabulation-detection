@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+#MISE description="Check exactly what is staged, in a clean clone of the index"
+#MISE hide=true
+#MISE quiet=true
+set -euo pipefail
+
+root=$(git rev-parse --show-toplevel)
+temporary=$(mktemp -d)
+snapshot="$temporary/precommit-$$"
+trap 'rm -rf "$temporary"' EXIT
+
+cp "$(git rev-parse --git-path index)" "$temporary/index"
+tree=$(GIT_INDEX_FILE="$temporary/index" git write-tree)
+while IFS= read -r name; do
+    unset "$name"
+done < <(git rev-parse --local-env-vars)
+unset VIRTUAL_ENV
+
+git clone --quiet --no-hardlinks --no-checkout "$root" "$snapshot"
+git -C "$snapshot" read-tree "$tree"
+git -C "$snapshot" checkout-index --all
+cd "$snapshot"
+mise trust --quiet
+mise exec -- gitleaks git --pre-commit --staged --redact --verbose --no-banner --log-level warn
+mise run --output keep-order --continue-on-error check:py ::: check:repo ::: check:text

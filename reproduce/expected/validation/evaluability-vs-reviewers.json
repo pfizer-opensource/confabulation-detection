@@ -1,0 +1,25 @@
+{
+  "name": "evaluability-vs-reviewers",
+  "rows": [
+    {
+      "key": {
+        "judge": "rejected"
+      },
+      "printed": {
+        "Both reviewers: not evaluable": "20",
+        "Both reviewers: same binary label": "0"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "judge": "accepted"
+      },
+      "printed": {
+        "Both reviewers: not evaluable": "3",
+        "Both reviewers: same binary label": "140"
+      },
+      "saved": {}
+    }
+  ]
+}

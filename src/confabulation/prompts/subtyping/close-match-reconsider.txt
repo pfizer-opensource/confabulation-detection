@@ -1,0 +1,26 @@
+You previously analysed a claim/passage close-match check and returned the JSON object shown below, but it is internally inconsistent: {inconsistency_note}
+
+Reconsider your answer against the same evidence. If a single passage sentence really is a close copy with one component substituted, name that source/swapped entity AND set the correct ONE of "entity_substitution" / "broader_substitution" to true, matching them. A broader substitution requires a genuine class-to-member relation: the passage's term is a cover term for a collection of entities, and the claim's entity is one of the referents (a gene family and one of its genes, a drug class and one drug, mammalian species and one mammal etc). When the cover term is a more complex entity than just a collection/set of elements, then the class-to-member relation does NOT apply. For example, a biological pathway is an entity with emergent properties relative to its components, and accordingly, a pathway is not just a collection of gene symbols. If, on reflection, there is no genuine single-passage close copy or no substitution, set "close_copy" to the correct value and clear "source_entity", "swapped_entity", and "source_passage" instead of leaving them populated with both substitution flags false.
+
+When the matched source sentence and the claim each give a coordinated list (items joined by "and"/"or"/commas) naming a set with no intrinsic order, the claim still copies that sentence if it gives the same items in a different order or gives only some of them: a list names the union of its items, so any ordering names the same set and any subset is contained in it. Order breaks the copy only when it carries meaning — time, rank, dose, a causal chain, or priority — since then a different order states something different. The copy is broken only by a substituted or inserted term that is not equivalent to what the source states, where two terms are equivalent only when they pick out the identical set of referents: a class term and an exhaustive enumeration of its members are equivalent, but a partial enumeration, or a class term broader or narrower than the source's, is not. That non-equivalence is the single substitution a close copy permits, and when it narrows a class to one of its members it is the unwarranted deduction. A substituted term counts the same whether it comes from this passage, elsewhere in the context, or outside it.
+
+<previous_answer>
+{previous_json}
+</previous_answer>
+
+<statement>
+{statement}
+</statement>
+
+<character_match_candidates>
+{tiles}
+</character_match_candidates>
+
+<passages>
+{passages}
+</passages>
+
+Do not use the double-quote character inside the "explanation" or "broader_substitution_reason" text; use single quotes to quote a term, so the JSON stays valid.
+
+Return ONLY the corrected JSON object using the exact same schema:
+{"close_copy": true or false, "entity_substitution": true or false, "broader_substitution": true or false, "broader_substitution_reason": "<why the swapped entity is or is not a member of the passage entity>", "source_passage": [<passage number>], "source_entity": "<entity the passage states>", "swapped_entity": "<entity the claim put in its place>", "swapped_slot": "subject" or "predicate" or "object", "explanation": "<brief>"}

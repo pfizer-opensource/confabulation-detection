@@ -1,0 +1,111 @@
+{
+ "name": "ablation-in-text",
+ "rows": [
+  {
+   "key": {
+    "sentence": "direction"
+   },
+   "printed": {
+    "text": "mean proportion of faithfulness-breaking changes per statement (38\\% in Llama 3.1 and 37\\% in Qwen3) than of fixing changes (4\\% in both models)"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "direction_p"
+   },
+   "printed": {
+    "text": "($p<0.001$ for each within-model comparison)"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "pooled_rates"
+   },
+   "printed": {
+    "text": "confabulation was corrected in 0.51\\% of ablations of initially unfaithful statements for Llama 3.1 and 0.63\\% for Qwen3, and introduced in 9.4\\% and 16.1\\% of ablations of initially faithful statements"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "subtype_fractions"
+   },
+   "printed": {
+    "text": "(5.57\\% versus 0.77\\% in Llama 3.1 and 3.61\\% versus 1.06\\% in Qwen3)"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "subtype_p"
+   },
+   "printed": {
+    "text": "($p=0.293$ and $p=0.308$, respectively, with $p=0.131$ in the model-stratified combined comparison"
+   },
+   "saved": {
+    "combined_difference": 0.03181093334418446,
+    "combined_p_value": 0.13084345782710866,
+    "combined_q_value": 0.3076846157692115
+   }
+  },
+  {
+   "key": {
+    "sentence": "combined_q"
+   },
+   "printed": {
+    "text": "combined $q=0.308$"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "ablations_per_head"
+   },
+   "printed": {
+    "text": "Correction comparisons averaged 24.4 text-changing ablations per head across 1{,}024 Llama 3.1 heads and 56.8 across 1{,}152"
+   },
+   "saved": {}
+  },
+  {
+   "key": {
+    "sentence": "pattern_counts"
+   },
+   "printed": {
+    "text": "Seven heads exhibited an induction pattern and five a duplicate-token pattern, while no head exhibited a previous-token pattern. The remaining 18 heads"
+   },
+   "saved": {
+    "induction": 7,
+    "duplicate_token": 5,
+    "previous_token": 0,
+    "none": 18
+   }
+  },
+  {
+   "key": {
+    "sentence": "pattern_p"
+   },
+   "printed": {
+    "text": "($p=0.045$, Fisher exact test)"
+   },
+   "saved": {
+    "p_value": 0.04504011730398537
+   }
+  },
+  {
+   "key": {
+    "sentence": "pattern_shares"
+   },
+   "printed": {
+    "text": "(70\\%, 7 of 10) than among those selected for preferential correction of recombination (25\\%, 5 of 20)"
+   },
+   "saved": {
+    "injection_clear": 7,
+    "injection_unclear": 3,
+    "recombination_clear": 5,
+    "recombination_unclear": 15
+   }
+  }
+ ]
+}

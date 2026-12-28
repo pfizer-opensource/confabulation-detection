@@ -1,0 +1,15 @@
+{"head": [13, 3], "induction": 8.8, "duplicate_token": 61.6, "previous_token": 0.6}
+{"head": [16, 19], "induction": 71.6, "duplicate_token": 9.4, "previous_token": 0.0}
+{"head": [18, 11], "induction": 0.4, "duplicate_token": 0.0, "previous_token": 20.3}
+{"head": [30, 15], "induction": 65.2, "duplicate_token": 2.8, "previous_token": 0.1}
+{"head": [13, 1], "induction": 16.4, "duplicate_token": 68.3, "previous_token": 0.0}
+{"head": [12, 6], "induction": 0.0, "duplicate_token": 0.1, "previous_token": 28.6}
+{"head": [18, 4], "induction": 25.5, "duplicate_token": 58.7, "previous_token": 0.0}
+{"head": [6, 20], "induction": 0.5, "duplicate_token": 1.7, "previous_token": 14.7}
+{"head": [7, 4], "induction": 0.0, "duplicate_token": 0.0, "previous_token": 34.8}
+{"head": [8, 6], "induction": 0.0, "duplicate_token": 0.0, "previous_token": 33.9}
+{"head": [14, 30], "induction": 43.6, "duplicate_token": 5.2, "previous_token": 0.0}
+{"head": [20, 12], "induction": 0.1, "duplicate_token": 0.4, "previous_token": 11.9}
+{"head": [30, 14], "induction": 52.9, "duplicate_token": 3.3, "previous_token": 0.0}
+{"head": [13, 4], "induction": 26.6, "duplicate_token": 0.3, "previous_token": 0.0}
+{"head": [11, 5], "induction": 46.3, "duplicate_token": 13.4, "previous_token": 0.3}

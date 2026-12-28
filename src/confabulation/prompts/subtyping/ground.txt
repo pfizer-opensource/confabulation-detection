@@ -1,0 +1,26 @@
+You are presented with a claim from an LLM generated summary that is based on a set of passages from biomedical research papers. Your task is to locate phrases or terms that are semantically equivalent to an "anchor phrase" that corresponds to one of the claim's subject or object entities. Repeat the process for each anchor based on the decision rules below. Make sure to copy eligible phrases verbatim, and list them in "attested_forms".
+
+{shared_rules}
+
+<question>
+{query}
+</question>
+
+<anchors>
+{anchors}
+</anchors>
+
+<flagged_claim_content>
+{flagged_content}
+</flagged_claim_content>
+
+<passages>
+{passages}
+</passages>
+
+In text values, use ==double equals signs== instead of single or double quotes, because quotes in strings mess up the JSON. The JSON syntax itself still requires double quotes around keys and string values.
+
+Return a correctly formatted JSON array with exactly one object per anchor, in the order given:
+[
+  {"anchor": "<copied verbatim from the anchor list>", "attested_forms": ["<verbatim contiguous span>", "..."], "attested_selectors": [["<first required span>", "<second required span>"], "..."], "reasoning": "<why these forms denote the same referent, and any form you considered but rejected>"}
+]

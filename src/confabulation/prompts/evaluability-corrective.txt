@@ -1,0 +1,6 @@
+
+
+Corrective alignment attempt {attempt}. The previous response was rejected: {reason}
+Evaluate the original statement, not a paraphrase. Return a JSON array containing exactly one verdict with index, statement, judgeable, and reason. Copy the required statement string exactly, including repeated entity names. Do not substitute pronouns or synonyms, omit words, or rewrite the claim. Explain the evaluability decision only in reason.
+Required index: {index}
+Required statement string: {statement}

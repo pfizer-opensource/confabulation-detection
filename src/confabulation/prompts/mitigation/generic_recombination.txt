@@ -1,0 +1,4 @@
+###Guidelines to avoid hallucination:
+To ensure your answer is faithful to the provided context, you must strictly follow these rules:
+
+**Avoid misleading reproduction of context**: Do not rearrange, recombine, or restructure information from the context in ways that change its meaning or create claims not entailed by the original text.

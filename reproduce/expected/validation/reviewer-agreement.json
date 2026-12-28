@@ -1,0 +1,95 @@
+{
+  "name": "reviewer-agreement",
+  "rows": [
+    {
+      "key": {
+        "sample": "five_passage"
+      },
+      "printed": {
+        "Statements": "130",
+        "Both assigned faithfulness": "106",
+        "Same faithfulness label (95% CI)": "86 (81.1\\%, 72.6--87.4\\%)",
+        "Expected by chance": "57.8\\%",
+        "Scott's pi (95% CI)": "0.55 (0.36--0.72)"
+      },
+      "saved": {
+        "statements": 130,
+        "binary_pairs": 106,
+        "same_label_successes": 86,
+        "same_label_total": 106,
+        "same_label_estimate": 0.8113207547169812,
+        "same_label_ci_lower": 0.7264590172606393,
+        "same_label_ci_upper": 0.8744070009860667,
+        "four_label_successes": 98,
+        "four_label_total": 130,
+        "four_label_estimate": 0.7538461538461538,
+        "four_label_ci_lower": 0.6732186696595588,
+        "four_label_ci_upper": 0.819902076195576,
+        "chance": 0.578497686009256,
+        "scott_pi": 0.5523648648648649,
+        "scott_pi_ci_lower": 0.3616871517149361,
+        "scott_pi_ci_upper": 0.7151813703537842
+      }
+    },
+    {
+      "key": {
+        "sample": "forty_passage"
+      },
+      "printed": {
+        "Statements": "91",
+        "Both assigned faithfulness": "71",
+        "Same faithfulness label (95% CI)": "54 (76.1\\%, 65.0--84.5\\%)",
+        "Expected by chance": "51.4\\%",
+        "Scott's pi (95% CI)": "0.51 (0.29--0.70)"
+      },
+      "saved": {
+        "statements": 91,
+        "binary_pairs": 71,
+        "same_label_successes": 54,
+        "same_label_total": 71,
+        "same_label_estimate": 0.7605633802816901,
+        "same_label_ci_lower": 0.6495877914390639,
+        "same_label_ci_upper": 0.8447905996695989,
+        "four_label_successes": 65,
+        "four_label_total": 91,
+        "four_label_estimate": 0.7142857142857143,
+        "four_label_ci_lower": 0.6142747145052153,
+        "four_label_ci_upper": 0.7969378552395504,
+        "chance": 0.5142828803808768,
+        "scott_pi": 0.5070451296712273,
+        "scott_pi_ci_lower": 0.29070929070929075,
+        "scott_pi_ci_upper": 0.6965811965811965
+      }
+    },
+    {
+      "key": {
+        "sample": "both"
+      },
+      "printed": {
+        "Statements": "221",
+        "Both assigned faithfulness": "177",
+        "Same faithfulness label (95% CI)": "140 (79.1\\%, 72.5--84.4\\%)",
+        "Expected by chance": "51.4\\%",
+        "Scott's pi (95% CI)": "0.57 (0.44--0.69)"
+      },
+      "saved": {
+        "statements": 221,
+        "binary_pairs": 177,
+        "same_label_successes": 140,
+        "same_label_total": 177,
+        "same_label_estimate": 0.7909604519774012,
+        "same_label_ci_lower": 0.725194449627461,
+        "same_label_ci_upper": 0.8443652114794834,
+        "four_label_successes": 163,
+        "four_label_total": 221,
+        "four_label_estimate": 0.7375565610859729,
+        "four_label_ci_lower": 0.675847192172072,
+        "four_label_ci_upper": 0.7911485325075792,
+        "chance": 0.5143636885952313,
+        "scott_pi": 0.5695553583752342,
+        "scott_pi_ci_lower": 0.438095238095238,
+        "scott_pi_ci_upper": 0.6901456005198552
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Your task is to answer the question given at the end of this prompt based on context information obtained from the documents below. Respond with "I was not able to find relevant information from the current knowledge base." if the documents do not contain information relevant to the question.
+
+<context>
+{context}
+</context>
+
+###Question:
+{query}
+

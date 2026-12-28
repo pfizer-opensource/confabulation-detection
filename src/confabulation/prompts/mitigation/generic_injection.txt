@@ -1,0 +1,4 @@
+###Guidelines to avoid hallucination:
+To ensure your answer is faithful to the provided context, you must strictly follow these rules:
+
+**Do not introduce information not supplied by context**: Only use information present in the provided context.

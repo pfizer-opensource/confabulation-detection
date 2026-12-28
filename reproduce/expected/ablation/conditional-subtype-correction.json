@@ -1,0 +1,93 @@
+{
+  "name": "conditional-subtype-correction",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "injection"
+      },
+      "printed": {
+        "Statements": "54",
+        "Corrected / text-changing": "37 / 4{,}798",
+        "Fraction": "0.77\\%",
+        "Permutation p": "0.293",
+        "FDR q": "0.308"
+      },
+      "saved": {
+        "statements": 54,
+        "corrected": 37,
+        "text_changing": 4798,
+        "fraction": 0.0077115464776990415,
+        "difference": 0.047977797291114926,
+        "p_value": 0.2929353532323384,
+        "q_value": 0.3076846157692115
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "category": "recombination"
+      },
+      "printed": {
+        "Statements": "164",
+        "Corrected / text-changing": "1{,}110 / 19{,}932",
+        "Fraction": "5.57\\%",
+        "Permutation p": "0.293",
+        "FDR q": "0.308"
+      },
+      "saved": {
+        "statements": 164,
+        "corrected": 1110,
+        "text_changing": 19932,
+        "fraction": 0.055689343768813966,
+        "difference": 0.047977797291114926,
+        "p_value": 0.2929353532323384,
+        "q_value": 0.3076846157692115
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "injection"
+      },
+      "printed": {
+        "Statements": "70",
+        "Corrected / text-changing": "186 / 17{,}466",
+        "Fraction": "1.06\\%",
+        "Permutation p": "0.308",
+        "FDR q": "0.308"
+      },
+      "saved": {
+        "statements": 70,
+        "corrected": 186,
+        "text_changing": 17466,
+        "fraction": 0.010649261422191686,
+        "difference": 0.025438905016255245,
+        "p_value": 0.3076846157692115,
+        "q_value": 0.3076846157692115
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "category": "recombination"
+      },
+      "printed": {
+        "Statements": "173",
+        "Corrected / text-changing": "1{,}634 / 45{,}278",
+        "Fraction": "3.61\\%",
+        "Permutation p": "0.308",
+        "FDR q": "0.308"
+      },
+      "saved": {
+        "statements": 173,
+        "corrected": 1634,
+        "text_changing": 45278,
+        "fraction": 0.03608816643844693,
+        "difference": 0.025438905016255245,
+        "p_value": 0.3076846157692115,
+        "q_value": 0.3076846157692115
+      }
+    }
+  ]
+}

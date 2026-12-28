@@ -1,0 +1,27 @@
+name: Number doesn't match the paper
+description: A table, figure or sentence reproduces to a different value.
+labels: [reproduction]
+body:
+  - type: input
+    id: label
+    attributes:
+      label: Table, figure or sentence
+      description: As the paper labels it, or the sentence as printed.
+      placeholder: Supplementary Table 4
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and reproduced
+      description: The value in the paper and the value `mise run reproduce` gives.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, and the output of `mise --version` and `uv --version`.
+      render: text
+    validations:
+      required: true

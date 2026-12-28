@@ -1,0 +1,733 @@
+{
+  "name": "mitigation-subtype-baseline",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "baseline",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "149",
+        "Generated statements": "9{,}802",
+        "Rate per 1,000 (95% CI)": "15.2 (11.9--18.9)",
+        "Rate ratio to baseline (95% CI)": "Reference",
+        "p": "--",
+        "q": "--"
+      },
+      "saved": {
+        "rate_per_1000": 15.200979391960825,
+        "rate_ci_lower": 11.854520154412425,
+        "rate_ci_upper": 18.933007944315513
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "baseline",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "351",
+        "Generated statements": "9{,}802",
+        "Rate per 1,000 (95% CI)": "35.8 (30.2--41.9)",
+        "Rate ratio to baseline (95% CI)": "Reference",
+        "p": "--",
+        "q": "--"
+      },
+      "saved": {
+        "rate_per_1000": 35.80901856763926,
+        "rate_ci_lower": 30.24868970291258,
+        "rate_ci_upper": 41.85870248936704
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "69",
+        "Generated statements": "8{,}958",
+        "Rate per 1,000 (95% CI)": "7.7 (4.7--11.3)",
+        "Rate ratio to baseline (95% CI)": "0.51 (0.31--0.77)",
+        "p": "0.002",
+        "q": "\\textbf{0.002}"
+      },
+      "saved": {
+        "rate_per_1000": 7.702612190221031,
+        "rate_ci_lower": 4.737270459347073,
+        "rate_ci_upper": 11.343438448091755,
+        "condition_count": 69,
+        "reference_count": 149,
+        "ratio": 0.5067181522721245,
+        "ci_lower": 0.30891306623169557,
+        "ci_upper": 0.774137236505806,
+        "p_value": 0.0017998200179982,
+        "q_value": 0.0023997600239976003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "251",
+        "Generated statements": "8{,}958",
+        "Rate per 1,000 (95% CI)": "28.0 (23.4--33.1)",
+        "Rate ratio to baseline (95% CI)": "0.78 (0.65--0.93)",
+        "p": "0.005",
+        "q": "\\textbf{0.006}"
+      },
+      "saved": {
+        "rate_per_1000": 28.0196472426881,
+        "rate_ci_lower": 23.407140636182557,
+        "rate_ci_upper": 33.0892451732221,
+        "condition_count": 251,
+        "reference_count": 351,
+        "ratio": 0.7824745933698825,
+        "ci_lower": 0.6492398392125593,
+        "ci_upper": 0.9294697323616644,
+        "p_value": 0.004999500049995001,
+        "q_value": 0.00623937606239376
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "taxonomy_aligned",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "37",
+        "Generated statements": "7{,}755",
+        "Rate per 1,000 (95% CI)": "4.8 (2.4--7.8)",
+        "Rate ratio to baseline (95% CI)": "0.31 (0.15--0.54)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 4.771115409413282,
+        "rate_ci_lower": 2.3881485779174696,
+        "rate_ci_upper": 7.835472615785325,
+        "condition_count": 37,
+        "reference_count": 149,
+        "ratio": 0.3138689479400603,
+        "ci_lower": 0.15472815208730542,
+        "ci_upper": 0.5423041418710124,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "taxonomy_aligned",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "146",
+        "Generated statements": "7{,}755",
+        "Rate per 1,000 (95% CI)": "18.8 (15.1--22.9)",
+        "Rate ratio to baseline (95% CI)": "0.53 (0.41--0.66)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 18.826563507414573,
+        "rate_ci_lower": 15.113341703811084,
+        "rate_ci_upper": 22.88690691048871,
+        "condition_count": 146,
+        "reference_count": 351,
+        "ratio": 0.5257492179477994,
+        "ci_lower": 0.41197638176410495,
+        "ci_upper": 0.6623502578582809,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "verbose_taxonomy_aligned",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "84",
+        "Generated statements": "9{,}828",
+        "Rate per 1,000 (95% CI)": "8.5 (6.5--10.8)",
+        "Rate ratio to baseline (95% CI)": "0.56 (0.40--0.78)",
+        "p": "$8.0\\times10^{-4}$",
+        "q": "\\textbf{0.001}"
+      },
+      "saved": {
+        "rate_per_1000": 8.547008547008547,
+        "rate_ci_lower": 6.491543751743423,
+        "rate_ci_upper": 10.843132240617738,
+        "condition_count": 84,
+        "reference_count": 149,
+        "ratio": 0.5622669649515287,
+        "ci_lower": 0.4014133796989499,
+        "ci_upper": 0.7836536177557293,
+        "p_value": 0.0007999200079992001,
+        "q_value": 0.0011292988348224002
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "verbose_taxonomy_aligned",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "206",
+        "Generated statements": "9{,}828",
+        "Rate per 1,000 (95% CI)": "21.0 (17.5--24.6)",
+        "Rate ratio to baseline (95% CI)": "0.59 (0.47--0.72)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 20.96052096052096,
+        "rate_ci_lower": 17.46628564772442,
+        "rate_ci_upper": 24.563658302415217,
+        "condition_count": 206,
+        "reference_count": 351,
+        "ratio": 0.5853419557123261,
+        "ci_lower": 0.47234601463742043,
+        "ci_upper": 0.7216564967460964,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_recombination",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "35",
+        "Generated statements": "8{,}185",
+        "Rate per 1,000 (95% CI)": "4.3 (2.7--6.0)",
+        "Rate ratio to baseline (95% CI)": "0.28 (0.17--0.43)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 4.276114844227245,
+        "rate_ci_lower": 2.7070259628399165,
+        "rate_ci_upper": 5.985210197771111,
+        "condition_count": 35,
+        "reference_count": 149,
+        "ratio": 0.28130521948399634,
+        "ci_lower": 0.17414118337309475,
+        "ci_upper": 0.4269231170130767,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_recombination",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "180",
+        "Generated statements": "8{,}185",
+        "Rate per 1,000 (95% CI)": "22.0 (17.8--26.5)",
+        "Rate ratio to baseline (95% CI)": "0.61 (0.49--0.76)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 21.991447770311545,
+        "rate_ci_lower": 17.77990155389553,
+        "rate_ci_upper": 26.46621214147974,
+        "condition_count": 180,
+        "reference_count": 351,
+        "ratio": 0.614131541437589,
+        "ci_lower": 0.4892513440032592,
+        "ci_upper": 0.7623278840693443,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_injection",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "27",
+        "Generated statements": "8{,}694",
+        "Rate per 1,000 (95% CI)": "3.1 (1.9--4.4)",
+        "Rate ratio to baseline (95% CI)": "0.20 (0.12--0.31)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 3.1055900621118013,
+        "rate_ci_lower": 1.9271809323294335,
+        "rate_ci_upper": 4.389917053732603,
+        "condition_count": 27,
+        "reference_count": 149,
+        "ratio": 0.20430197173704612,
+        "ci_lower": 0.12382546903442265,
+        "ci_upper": 0.30766902233837223,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_injection",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "205",
+        "Generated statements": "8{,}694",
+        "Rate per 1,000 (95% CI)": "23.6 (19.0--28.4)",
+        "Rate ratio to baseline (95% CI)": "0.66 (0.52--0.82)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 23.579480101219232,
+        "rate_ci_lower": 18.98133385806465,
+        "rate_ci_upper": 28.443640846302646,
+        "condition_count": 205,
+        "reference_count": 351,
+        "ratio": 0.6584788146784926,
+        "ci_lower": 0.5212267909032011,
+        "ci_upper": 0.8159005059722951,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_unwarranted_deduction",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "14",
+        "Generated statements": "6{,}388",
+        "Rate per 1,000 (95% CI)": "2.2 (1.1--3.5)",
+        "Rate ratio to baseline (95% CI)": "0.14 (0.07--0.25)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.7\\times10^{-4}}$"
+      },
+      "saved": {
+        "rate_per_1000": 2.1916092673763305,
+        "rate_ci_lower": 1.0714586598788505,
+        "rate_ci_upper": 3.494774934862144,
+        "condition_count": 14,
+        "reference_count": 149,
+        "ratio": 0.14417553046189793,
+        "ci_lower": 0.0668111543908456,
+        "ci_upper": 0.248325179834364,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00036919384984578465
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "condition": "generic_unwarranted_deduction",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "190",
+        "Generated statements": "6{,}388",
+        "Rate per 1,000 (95% CI)": "29.7 (24.1--35.7)",
+        "Rate ratio to baseline (95% CI)": "0.83 (0.66--1.04)",
+        "p": "0.102",
+        "q": "0.107"
+      },
+      "saved": {
+        "rate_per_1000": 29.743268628678774,
+        "rate_ci_lower": 24.070247136390005,
+        "rate_ci_upper": 35.662601414512196,
+        "condition_count": 190,
+        "reference_count": 351,
+        "ratio": 0.8306083165193997,
+        "ci_lower": 0.6560826141949895,
+        "ci_upper": 1.0368283852930968,
+        "p_value": 0.10218978102189781,
+        "q_value": 0.10663281497937163
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "baseline",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "139",
+        "Generated statements": "14{,}716",
+        "Rate per 1,000 (95% CI)": "9.4 (7.8--11.1)",
+        "Rate ratio to baseline (95% CI)": "Reference",
+        "p": "--",
+        "q": "--"
+      },
+      "saved": {
+        "rate_per_1000": 9.44550149497146,
+        "rate_ci_lower": 7.788533459091446,
+        "rate_ci_upper": 11.107410050457306
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "baseline",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "345",
+        "Generated statements": "14{,}716",
+        "Rate per 1,000 (95% CI)": "23.4 (20.5--26.4)",
+        "Rate ratio to baseline (95% CI)": "Reference",
+        "p": "--",
+        "q": "--"
+      },
+      "saved": {
+        "rate_per_1000": 23.44387061701549,
+        "rate_ci_lower": 20.47691355116311,
+        "rate_ci_upper": 26.430859063100932
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "98",
+        "Generated statements": "13{,}800",
+        "Rate per 1,000 (95% CI)": "7.1 (5.6--8.8)",
+        "Rate ratio to baseline (95% CI)": "0.75 (0.58--0.96)",
+        "p": "0.025",
+        "q": "0.050"
+      },
+      "saved": {
+        "rate_per_1000": 7.101449275362318,
+        "rate_ci_lower": 5.568041033451782,
+        "rate_ci_upper": 8.777049414319341,
+        "condition_count": 98,
+        "reference_count": 139,
+        "ratio": 0.751834011052028,
+        "ci_lower": 0.5838564700083257,
+        "ci_upper": 0.9641577639995699,
+        "p_value": 0.025197480251974803,
+        "q_value": 0.050394960503949614
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "306",
+        "Generated statements": "13{,}800",
+        "Rate per 1,000 (95% CI)": "22.2 (19.2--25.4)",
+        "Rate ratio to baseline (95% CI)": "0.95 (0.81--1.10)",
+        "p": "0.478",
+        "q": "0.521"
+      },
+      "saved": {
+        "rate_per_1000": 22.17391304347826,
+        "rate_ci_lower": 19.215537999008603,
+        "rate_ci_upper": 25.392419741249917,
+        "condition_count": 306,
+        "reference_count": 345,
+        "ratio": 0.9458298676748582,
+        "ci_lower": 0.8123410342896856,
+        "ci_upper": 1.101741900716976,
+        "p_value": 0.47775222477752227,
+        "q_value": 0.5211842452118425
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "taxonomy_aligned",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "73",
+        "Generated statements": "13{,}008",
+        "Rate per 1,000 (95% CI)": "5.6 (4.3--7.0)",
+        "Rate ratio to baseline (95% CI)": "0.59 (0.45--0.77)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "\\textbf{0.001}"
+      },
+      "saved": {
+        "rate_per_1000": 5.611931119311193,
+        "rate_ci_lower": 4.288846143395833,
+        "rate_ci_upper": 7.001182926024345,
+        "condition_count": 73,
+        "reference_count": 139,
+        "ratio": 0.5941379737538383,
+        "ci_lower": 0.4473797622112461,
+        "ci_upper": 0.7692755152497632,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0011998800119988001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "taxonomy_aligned",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "232",
+        "Generated statements": "13{,}008",
+        "Rate per 1,000 (95% CI)": "17.8 (15.2--20.7)",
+        "Rate ratio to baseline (95% CI)": "0.76 (0.64--0.90)",
+        "p": "$8.0\\times10^{-4}$",
+        "q": "\\textbf{0.004}"
+      },
+      "saved": {
+        "rate_per_1000": 17.83517835178352,
+        "rate_ci_lower": 15.197223705249023,
+        "rate_ci_upper": 20.688195939784297,
+        "condition_count": 232,
+        "reference_count": 345,
+        "ratio": 0.7607608249995544,
+        "ci_lower": 0.6435087302473236,
+        "ci_upper": 0.8962352271984037,
+        "p_value": 0.0007999200079992001,
+        "q_value": 0.0038396160383961605
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "verbose_taxonomy_aligned",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "68",
+        "Generated statements": "16{,}378",
+        "Rate per 1,000 (95% CI)": "4.2 (3.2--5.2)",
+        "Rate ratio to baseline (95% CI)": "0.44 (0.33--0.58)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "\\textbf{0.001}"
+      },
+      "saved": {
+        "rate_per_1000": 4.1519111002564415,
+        "rate_ci_lower": 3.181191817771926,
+        "rate_ci_upper": 5.192425167990226,
+        "condition_count": 68,
+        "reference_count": 139,
+        "ratio": 0.4395649190746316,
+        "ci_lower": 0.3278421183403011,
+        "ci_upper": 0.5777874785447108,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0011998800119988001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "verbose_taxonomy_aligned",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "299",
+        "Generated statements": "16{,}378",
+        "Rate per 1,000 (95% CI)": "18.3 (15.7--20.9)",
+        "Rate ratio to baseline (95% CI)": "0.78 (0.67--0.91)",
+        "p": "0.002",
+        "q": "\\textbf{0.005}"
+      },
+      "saved": {
+        "rate_per_1000": 18.256197337892296,
+        "rate_ci_lower": 15.70201020360448,
+        "rate_ci_upper": 20.927967006553562,
+        "condition_count": 299,
+        "reference_count": 345,
+        "ratio": 0.7787194203606465,
+        "ci_lower": 0.6677050451735952,
+        "ci_upper": 0.9050275104768644,
+        "p_value": 0.0015998400159984002,
+        "q_value": 0.0053994600539946005
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_recombination",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "86",
+        "Generated statements": "12{,}821",
+        "Rate per 1,000 (95% CI)": "6.7 (5.3--8.3)",
+        "Rate ratio to baseline (95% CI)": "0.71 (0.54--0.92)",
+        "p": "0.009",
+        "q": "\\textbf{0.021}"
+      },
+      "saved": {
+        "rate_per_1000": 6.707745105685984,
+        "rate_ci_lower": 5.271436761629432,
+        "rate_ci_upper": 8.268964163711642,
+        "condition_count": 86,
+        "reference_count": 139,
+        "ratio": 0.7101523523401074,
+        "ci_lower": 0.5414864354959542,
+        "ci_upper": 0.9249588037924781,
+        "p_value": 0.008999100089991,
+        "q_value": 0.0213796802137968
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_recombination",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "267",
+        "Generated statements": "12{,}821",
+        "Rate per 1,000 (95% CI)": "20.8 (17.8--23.9)",
+        "Rate ratio to baseline (95% CI)": "0.89 (0.76--1.03)",
+        "p": "0.125",
+        "q": "0.231"
+      },
+      "saved": {
+        "rate_per_1000": 20.8252086420716,
+        "rate_ci_lower": 17.81623748290872,
+        "rate_ci_upper": 23.949448714707582,
+        "condition_count": 267,
+        "reference_count": 345,
+        "ratio": 0.8883007837006542,
+        "ci_lower": 0.7572168792644048,
+        "ci_upper": 1.0327282852735156,
+        "p_value": 0.12498750124987501,
+        "q_value": 0.2307461561536154
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_injection",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "70",
+        "Generated statements": "13{,}333",
+        "Rate per 1,000 (95% CI)": "5.3 (4.0--6.6)",
+        "Rate ratio to baseline (95% CI)": "0.56 (0.41--0.73)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "\\textbf{0.001}"
+      },
+      "saved": {
+        "rate_per_1000": 5.2501312532813325,
+        "rate_ci_lower": 3.998408247959248,
+        "rate_ci_upper": 6.586438522943419,
+        "condition_count": 70,
+        "reference_count": 139,
+        "ratio": 0.5558340397358855,
+        "ci_lower": 0.41427076670012736,
+        "ci_upper": 0.7345758504569777,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.0011998800119988001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_injection",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "289",
+        "Generated statements": "13{,}333",
+        "Rate per 1,000 (95% CI)": "21.7 (18.8--24.7)",
+        "Rate ratio to baseline (95% CI)": "0.92 (0.79--1.08)",
+        "p": "0.322",
+        "q": "0.406"
+      },
+      "saved": {
+        "rate_per_1000": 21.675541888547215,
+        "rate_ci_lower": 18.79578677801897,
+        "rate_ci_upper": 24.719473361966113,
+        "condition_count": 289,
+        "reference_count": 345,
+        "ratio": 0.9245718099474226,
+        "ci_lower": 0.7898941454647881,
+        "ci_upper": 1.0761855425353097,
+        "p_value": 0.3217678232176782,
+        "q_value": 0.40644356616969884
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_unwarranted_deduction",
+        "category": "injection"
+      },
+      "printed": {
+        "Count": "76",
+        "Generated statements": "12{,}517",
+        "Rate per 1,000 (95% CI)": "6.1 (4.7--7.5)",
+        "Rate ratio to baseline (95% CI)": "0.64 (0.48--0.85)",
+        "p": "0.002",
+        "q": "\\textbf{0.005}"
+      },
+      "saved": {
+        "rate_per_1000": 6.071742430294799,
+        "rate_ci_lower": 4.705118844812201,
+        "rate_ci_upper": 7.518222881190759,
+        "condition_count": 76,
+        "reference_count": 139,
+        "ratio": 0.6428184288073255,
+        "ci_lower": 0.48158089177197055,
+        "ci_upper": 0.8509060863882193,
+        "p_value": 0.0017998200179982,
+        "q_value": 0.0053994600539946005
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "condition": "generic_unwarranted_deduction",
+        "category": "recombination"
+      },
+      "printed": {
+        "Count": "233",
+        "Generated statements": "12{,}517",
+        "Rate per 1,000 (95% CI)": "18.6 (15.9--21.6)",
+        "Rate ratio to baseline (95% CI)": "0.79 (0.68--0.93)",
+        "p": "0.005",
+        "q": "\\textbf{0.012}"
+      },
+      "saved": {
+        "rate_per_1000": 18.61468402971958,
+        "rate_ci_lower": 15.854134717719147,
+        "rate_ci_upper": 21.598805993879264,
+        "condition_count": 233,
+        "reference_count": 345,
+        "ratio": 0.7940106961778358,
+        "ci_lower": 0.6763204862384359,
+        "ci_upper": 0.9290347748498496,
+        "p_value": 0.0045995400459954,
+        "q_value": 0.0122654401226544
+      }
+    }
+  ]
+}

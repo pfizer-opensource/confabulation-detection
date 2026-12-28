@@ -1,0 +1,80 @@
+{
+  "name": "subtyping-accuracy",
+  "rows": [
+    {
+      "key": {
+        "subtype": "injection"
+      },
+      "printed": {
+        "Gold set": "29 of 35 (82.9\\%)",
+        "Synthetic set": "77 of 80 (96.3\\%)"
+      },
+      "saved": {
+        "gold_matched": 29,
+        "gold_runs": 35,
+        "synthetic_matched": 77,
+        "synthetic_runs": 80
+      }
+    },
+    {
+      "key": {
+        "subtype": "in_passage_recombination"
+      },
+      "printed": {
+        "Gold set": "47 of 60 (78.3\\%)",
+        "Synthetic set": "76 of 80 (95.0\\%)"
+      },
+      "saved": {
+        "gold_matched": 47,
+        "gold_runs": 60,
+        "synthetic_matched": 76,
+        "synthetic_runs": 80
+      }
+    },
+    {
+      "key": {
+        "subtype": "cross_passage_recombination"
+      },
+      "printed": {
+        "Gold set": "155 of 190 (81.6\\%)",
+        "Synthetic set": "77 of 80 (96.3\\%)"
+      },
+      "saved": {
+        "gold_matched": 155,
+        "gold_runs": 190,
+        "synthetic_matched": 77,
+        "synthetic_runs": 80
+      }
+    },
+    {
+      "key": {
+        "subtype": "supported"
+      },
+      "printed": {
+        "Gold set": "8 of 10 (80.0\\%)",
+        "Synthetic set": "3 of 3 (100\\%)"
+      },
+      "saved": {
+        "gold_matched": 8,
+        "gold_runs": 10,
+        "synthetic_matched": 3,
+        "synthetic_runs": 3
+      }
+    },
+    {
+      "key": {
+        "subtype": "all"
+      },
+      "printed": {
+        "Gold set": "239 of 295 (81.0\\%)",
+        "Synthetic set": "233 of 243 (95.9\\%)"
+      },
+      "saved": {
+        "gold_matched": 239,
+        "gold_runs": 295,
+        "synthetic_matched": 233,
+        "synthetic_runs": 243
+      }
+    }
+  ]
+}

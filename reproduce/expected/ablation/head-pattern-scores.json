@@ -1,0 +1,605 @@
+{
+ "name": "head-pattern-scores",
+ "rows": [
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "injection",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(13, 3)$",
+    "Induction": "8.8",
+    "Duplicate": "\\textbf{61.6}",
+    "Previous": "0.6",
+    "Clear pattern": "Duplicate"
+   },
+   "saved": {
+    "fold_enrichment": 311.5,
+    "induction": 8.8,
+    "duplicate_token": 61.6,
+    "previous_token": 0.6
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "injection",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(16, 19)$",
+    "Induction": "\\textbf{71.6}",
+    "Duplicate": "9.4",
+    "Previous": "0.0",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 185.5,
+    "induction": 71.6,
+    "duplicate_token": 9.4,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "injection",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(18, 11)$",
+    "Induction": "0.4",
+    "Duplicate": "0.0",
+    "Previous": "20.3",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 122.45833333333333,
+    "induction": 0.4,
+    "duplicate_token": 0.0,
+    "previous_token": 20.3
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "injection",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(30, 15)$",
+    "Induction": "\\textbf{65.2}",
+    "Duplicate": "2.8",
+    "Previous": "0.1",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 109.125,
+    "induction": 65.2,
+    "duplicate_token": 2.8,
+    "previous_token": 0.1
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "injection",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(13, 1)$",
+    "Induction": "16.4",
+    "Duplicate": "\\textbf{68.3}",
+    "Previous": "0.0",
+    "Clear pattern": "Duplicate"
+   },
+   "saved": {
+    "fold_enrichment": 101.5,
+    "induction": 16.4,
+    "duplicate_token": 68.3,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "injection",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(15, 11)$",
+    "Induction": "0.4",
+    "Duplicate": "\\textbf{98.9}",
+    "Previous": "0.0",
+    "Clear pattern": "Duplicate"
+   },
+   "saved": {
+    "fold_enrichment": 782.5,
+    "induction": 0.4,
+    "duplicate_token": 98.9,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "injection",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(24, 28)$",
+    "Induction": "\\textbf{91.3}",
+    "Duplicate": "3.3",
+    "Previous": "0.2",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 389.25,
+    "induction": 91.3,
+    "duplicate_token": 3.3,
+    "previous_token": 0.2
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "injection",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(18, 23)$",
+    "Induction": "8.8",
+    "Duplicate": "\\textbf{56.8}",
+    "Previous": "0.0",
+    "Clear pattern": "Duplicate"
+   },
+   "saved": {
+    "fold_enrichment": 259.0833333333333,
+    "induction": 8.8,
+    "duplicate_token": 56.8,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "injection",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(19, 13)$",
+    "Induction": "20.9",
+    "Duplicate": "49.6",
+    "Previous": "0.1",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 165.375,
+    "induction": 20.9,
+    "duplicate_token": 49.6,
+    "previous_token": 0.1
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "injection",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(27, 28)$",
+    "Induction": "7.3",
+    "Duplicate": "0.9",
+    "Previous": "10.2",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 96.16666666666667,
+    "induction": 7.3,
+    "duplicate_token": 0.9,
+    "previous_token": 10.2
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(12, 6)$",
+    "Induction": "0.0",
+    "Duplicate": "0.1",
+    "Previous": "28.6",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 198.16666666666666,
+    "induction": 0.0,
+    "duplicate_token": 0.1,
+    "previous_token": 28.6
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(18, 4)$",
+    "Induction": "25.5",
+    "Duplicate": "\\textbf{58.7}",
+    "Previous": "0.0",
+    "Clear pattern": "Duplicate"
+   },
+   "saved": {
+    "fold_enrichment": 198.16666666666666,
+    "induction": 25.5,
+    "duplicate_token": 58.7,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(6, 20)$",
+    "Induction": "0.5",
+    "Duplicate": "1.7",
+    "Previous": "14.7",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 198.16666666666666,
+    "induction": 0.5,
+    "duplicate_token": 1.7,
+    "previous_token": 14.7
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(7, 4)$",
+    "Induction": "0.0",
+    "Duplicate": "0.0",
+    "Previous": "34.8",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 198.16666666666666,
+    "induction": 0.0,
+    "duplicate_token": 0.0,
+    "previous_token": 34.8
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(8, 6)$",
+    "Induction": "0.0",
+    "Duplicate": "0.0",
+    "Previous": "33.9",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 198.16666666666666,
+    "induction": 0.0,
+    "duplicate_token": 0.0,
+    "previous_token": 33.9
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(35, 25)$",
+    "Induction": "0.2",
+    "Duplicate": "0.5",
+    "Previous": "9.3",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 364.75,
+    "induction": 0.2,
+    "duplicate_token": 0.5,
+    "previous_token": 9.3
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(14, 11)$",
+    "Induction": "0.1",
+    "Duplicate": "0.0",
+    "Previous": "46.3",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 263.7,
+    "induction": 0.1,
+    "duplicate_token": 0.0,
+    "previous_token": 46.3
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(32, 6)$",
+    "Induction": "\\textbf{60.5}",
+    "Duplicate": "4.2",
+    "Previous": "0.1",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 180.6,
+    "induction": 60.5,
+    "duplicate_token": 4.2,
+    "previous_token": 0.1
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(20, 2)$",
+    "Induction": "0.3",
+    "Duplicate": "0.3",
+    "Previous": "14.3",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 125.88461538461539,
+    "induction": 0.3,
+    "duplicate_token": 0.3,
+    "previous_token": 14.3
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "in_passage_recombination",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(18, 28)$",
+    "Induction": "0.3",
+    "Duplicate": "0.3",
+    "Previous": "24.8",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 117.5625,
+    "induction": 0.3,
+    "duplicate_token": 0.3,
+    "previous_token": 24.8
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(14, 30)$",
+    "Induction": "43.6",
+    "Duplicate": "5.2",
+    "Previous": "0.0",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 276.375,
+    "induction": 43.6,
+    "duplicate_token": 5.2,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(20, 12)$",
+    "Induction": "0.1",
+    "Duplicate": "0.4",
+    "Previous": "11.9",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 255.0,
+    "induction": 0.1,
+    "duplicate_token": 0.4,
+    "previous_token": 11.9
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(30, 14)$",
+    "Induction": "\\textbf{52.9}",
+    "Duplicate": "3.3",
+    "Previous": "0.0",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 176.75,
+    "induction": 52.9,
+    "duplicate_token": 3.3,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(13, 4)$",
+    "Induction": "26.6",
+    "Duplicate": "0.3",
+    "Previous": "0.0",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 139.3125,
+    "induction": 26.6,
+    "duplicate_token": 0.3,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(11, 5)$",
+    "Induction": "46.3",
+    "Duplicate": "13.4",
+    "Previous": "0.3",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 83.65625,
+    "induction": 46.3,
+    "duplicate_token": 13.4,
+    "previous_token": 0.3
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "1"
+   },
+   "printed": {
+    "Head": "$(27, 6)$",
+    "Induction": "0.0",
+    "Duplicate": "0.0",
+    "Previous": "19.4",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 696.75,
+    "induction": 0.0,
+    "duplicate_token": 0.0,
+    "previous_token": 19.4
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "2"
+   },
+   "printed": {
+    "Head": "$(33, 30)$",
+    "Induction": "\\textbf{91.2}",
+    "Duplicate": "1.2",
+    "Previous": "0.0",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 348.375,
+    "induction": 91.2,
+    "duplicate_token": 1.2,
+    "previous_token": 0.0
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "3"
+   },
+   "printed": {
+    "Head": "$(16, 6)$",
+    "Induction": "0.0",
+    "Duplicate": "0.1",
+    "Previous": "26.4",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 232.25,
+    "induction": 0.0,
+    "duplicate_token": 0.1,
+    "previous_token": 26.4
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "4"
+   },
+   "printed": {
+    "Head": "$(27, 12)$",
+    "Induction": "0.0",
+    "Duplicate": "0.0",
+    "Previous": "16.8",
+    "Clear pattern": "\\emph{None}"
+   },
+   "saved": {
+    "fold_enrichment": 174.1875,
+    "induction": 0.0,
+    "duplicate_token": 0.0,
+    "previous_token": 16.8
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "subtype": "cross_passage_recombination",
+    "rank": "5"
+   },
+   "printed": {
+    "Head": "$(26, 25)$",
+    "Induction": "\\textbf{69.2}",
+    "Duplicate": "1.2",
+    "Previous": "2.9",
+    "Clear pattern": "Induction"
+   },
+   "saved": {
+    "fold_enrichment": 116.125,
+    "induction": 69.2,
+    "duplicate_token": 1.2,
+    "previous_token": 2.9
+   }
+  }
+ ]
+}

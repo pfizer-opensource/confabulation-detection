@@ -1,0 +1,80 @@
+{
+  "name": "pipeline-counts",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b"
+      },
+      "printed": {
+        "Statements": "9{,}802",
+        "Flagged": "925",
+        "Rejected (share)": "93 (10.1\\%)",
+        "Evaluable": "832",
+        "Faithful": "322",
+        "Unfaithful": "510",
+        "Unfaithful per response": "0.36"
+      },
+      "saved": {
+        "responses": 1403,
+        "statements": 9802,
+        "flagged": 925,
+        "rejected": 93,
+        "evaluable": 832,
+        "faithful": 322,
+        "unfaithful": 510,
+        "rejected_share": 0.1005,
+        "unfaithful_per_response": 0.3635
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b"
+      },
+      "printed": {
+        "Statements": "14{,}716",
+        "Flagged": "1{,}195",
+        "Rejected (share)": "240 (20.1\\%)",
+        "Evaluable": "955",
+        "Faithful": "467",
+        "Unfaithful": "488",
+        "Unfaithful per response": "0.35"
+      },
+      "saved": {
+        "responses": 1403,
+        "statements": 14716,
+        "flagged": 1195,
+        "rejected": 240,
+        "evaluable": 955,
+        "faithful": 467,
+        "unfaithful": 488,
+        "rejected_share": 0.2008,
+        "unfaithful_per_response": 0.3478
+      }
+    },
+    {
+      "key": {
+        "model": "gemini_3_5_flash"
+      },
+      "printed": {
+        "Statements": "13{,}699",
+        "Flagged": "555",
+        "Rejected (share)": "244 (44.0\\%)",
+        "Evaluable": "311",
+        "Faithful": "297",
+        "Unfaithful": "14",
+        "Unfaithful per response": "0.01"
+      },
+      "saved": {
+        "responses": 1403,
+        "statements": 13699,
+        "flagged": 555,
+        "rejected": 244,
+        "evaluable": 311,
+        "faithful": 297,
+        "unfaithful": 14,
+        "rejected_share": 0.4396,
+        "unfaithful_per_response": 0.01
+      }
+    }
+  ]
+}

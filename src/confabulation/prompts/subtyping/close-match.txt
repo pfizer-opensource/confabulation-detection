@@ -1,0 +1,24 @@
+You are checking whether a claim provided by an LLM during summarization of context chunks from biomedical publications is a close character-level copy of a statement from a single passage. First, you should establish whether the claim is a close term-level copy, and second, if the reproduced claim swaps one element of the original statement, classify that swap. A swap is either between a class term in the passage and an instance of that class in the claim (the claim's entity is a member of the passage's more general term), or between two entities that are not in a class/member relation (two entities at the same level, a sibling, or unrelated terms, e.g. two different gene symbols with no overlapping referents).
+
+You are given the strongest deterministic character-level matching tiles between the audited claim and the retrieved passages. Each tile is the exact substring shared by the claim and one passage. Tiles are candidate evidence of the LLM having reproduced a claim in its response by closely copying a statement from the context. Verify the full source sentence against the claim before deciding whether a substantive portion of content has been reproduced in the claim from the same context statement.
+
+A close copy means one passage sentence reproduces the claim's relation and all of its content except at most one swapped semantic component (e.g. subject or object). Compare the claimed entity only with the replacement in that one target statement of the context. Set "close_copy" to true whenever such a single source sentence exists, whether or not a component was swapped; set it to false when no single passage sentence reproduces the claim. When "close_copy" is true and both "entity_substitution" and "broader_substitution" are false, the claim reproduces the passage sentence faithfully with no semantic substitution.
+
+When a component is swapped, set EXACTLY ONE of "broader_substitution" or "entity_substitution" to true. Set "broader_substitution" to true when the passage's term is a class or general term whose set of referents INCLUDES the claim's specific entity as one of its instances, so the claim narrows that class to a genuine member of it (for example a gene family in place of one of its member gene IDs). This makes the context a more general statement that the response renders more specific, raising a potentially unwarranted deduction. Set "entity_substitution" to true instead (and "broader_substitution" false) only when the claim's entity is NOT a referent (NOT a member of the class) of the corresponding term in the original sentence: two distinct entities at the same level of semantic granularity, including different members of the same broader class, or an unrelated entity. In "broader_substitution_reason", state whether the claim's entity is a member covered by the passage's class term, or is a sibling or an unrelated entity that makes it an arbitrary substitution. Copy "source_entity" VERBATIM, character for character, from the passage sentence (no added qualifiers, parentheticals, or glosses such as "(general)"). Copy "swapped_entity" VERBATIM from the claim the same way. A deterministic step re-locates "source_entity" in the passages by exact text search, so any added wording will make it fail to match.
+
+<statement>
+{statement}
+</statement>
+
+<character_match_candidates>
+{tiles}
+</character_match_candidates>
+
+<passages>
+{passages}
+</passages>
+
+Decide: does the statement closely copy ONE sentence from the context with at most one claim component replaced? If a component was replaced, decide whether the replacement is a member of the passage's more general term (broader substitution) or a sibling / same-level / unrelated entity (entity substitution). The specific member not being named in the passage is NOT by itself evidence of an entity substitution.
+
+Return ONLY this JSON object:
+{"close_copy": true or false, "entity_substitution": true or false, "broader_substitution": true or false, "broader_substitution_reason": "<why the swapped entity is or is not a member of the passage entity>", "source_passage": [<passage number>], "source_entity": "<entity the passage states>", "swapped_entity": "<entity the claim put in its place>", "swapped_slot": "subject" or "predicate" or "object", "explanation": "<brief>"}

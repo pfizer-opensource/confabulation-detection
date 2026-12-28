@@ -1,0 +1,51 @@
+{
+  "name": "ablation-direction-comparison",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b"
+      },
+      "printed": {
+        "Faithful statements": "147",
+        "Mean introduction": "38.1\\%",
+        "Median introduction": "25.0\\%",
+        "Unfaithful statements": "225",
+        "Mean correction": "4.3\\%",
+        "Difference (percentage points)": "33.8",
+        "Permutation p": "$5.0\\times10^{-5}$"
+      },
+      "saved": {
+        "faithful_statements": 147,
+        "mean_introduction": 0.3810597542773182,
+        "median_introduction": 0.25,
+        "unfaithful_statements": 225,
+        "mean_correction": 0.0432746957273133,
+        "difference": 0.3377850585500049,
+        "p_value": 4.999750012499375e-05
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b"
+      },
+      "printed": {
+        "Faithful statements": "132",
+        "Mean introduction": "36.8\\%",
+        "Median introduction": "21.7\\%",
+        "Unfaithful statements": "250",
+        "Mean correction": "3.7\\%",
+        "Difference (percentage points)": "33.1",
+        "Permutation p": "$5.0\\times10^{-5}$"
+      },
+      "saved": {
+        "faithful_statements": 132,
+        "mean_introduction": 0.3681948548837156,
+        "median_introduction": 0.21743523029229406,
+        "unfaithful_statements": 250,
+        "mean_correction": 0.03690382292852719,
+        "difference": 0.33129103195518844,
+        "p_value": 4.999750012499375e-05
+      }
+    }
+  ]
+}

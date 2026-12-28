@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title description">
+  <title id="title">Question answering with literature retrieval, and detection of unfaithful statements</title>
+  <desc id="description">A question goes to retrieval, the retrieved passages go to a language model, and the model writes a long-form answer. The answer then passes through statement extraction, support screening, the evaluability judge, faithfulness adjudication and confabulation subtyping.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#9aa1ac"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #1f2430; }
+      .card { fill: #ffffff; stroke: #e2e6ec; stroke-width: 1.5; }
+      .flow { stroke: #9aa1ac; stroke-width: 1.5; marker-end: url(#arrow); }
+      .panel { font-size: 17px; font-weight: bold; }
+      .letter { font-size: 13px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+      .caps { font-size: 9px; font-weight: bold; letter-spacing: 1.5px; fill: #5b6470; }
+      .body { font-size: 12px; }
+      .step { font-size: 14px; }
+      .number { font-size: 14px; font-weight: bold; fill: #2f5e8c; text-anchor: middle; }
+      .passage { fill: #eaf1f8; stroke: #2f5e8c; stroke-width: 1.2; }
+      .line { fill: #e2e6ec; }
+    </style>
+  </defs>
+  <rect width="1000" height="290" fill="#ffffff"/>
+
+  <circle cx="44" cy="30" r="12" fill="#1f2430"/>
+  <text x="44" y="35" class="letter">A</text>
+  <text x="64" y="36" class="panel">Question answering with literature retrieval</text>
+
+  <rect x="33" y="52" width="210" height="91" rx="7" class="card"/>
+  <text x="48" y="74" class="caps">QUESTION</text>
+  <text x="48" y="103" class="body">What diseases are associated</text>
+  <text x="48" y="119" class="body">with AKT2 variants?</text>
+  <line x1="250" y1="107" x2="266" y2="107" class="flow"/>
+
+  <rect x="274" y="52" width="210" height="91" rx="7" class="card"/>
+  <text x="289" y="74" class="caps">RETRIEVE · RAG</text>
+  <rect x="365" y="87" width="40" height="32" rx="4" class="passage"/>
+  <rect x="360" y="92" width="40" height="32" rx="4" class="passage"/>
+  <rect x="355" y="97" width="40" height="32" rx="4" class="passage"/>
+  <line x1="491" y1="107" x2="507" y2="107" class="flow"/>
+
+  <rect x="515" y="52" width="210" height="91" rx="7" class="card"/>
+  <text x="530" y="74" class="caps">GENERATE</text>
+  <rect x="597" y="95" width="48" height="24" rx="5" fill="#f1f2f5" stroke="#c9cfd8" stroke-width="1.2"/>
+  <text x="621" y="112" class="body" font-weight="bold" text-anchor="middle">LLM</text>
+  <line x1="732" y1="107" x2="748" y2="107" class="flow"/>
+
+  <rect x="756" y="52" width="210" height="91" rx="7" class="card"/>
+  <text x="771" y="74" class="caps">LONG-FORM ANSWER</text>
+  <rect x="802" y="92" width="119" height="5" rx="2.5" class="line"/>
+  <rect x="802" y="104" width="94" height="5" rx="2.5" class="line"/>
+  <rect x="802" y="116" width="107" height="5" rx="2.5" class="line"/>
+
+  <line x1="33" y1="162" x2="966" y2="162" stroke="#e2e6ec" stroke-width="1.5"/>
+
+  <circle cx="44" cy="187" r="12" fill="#1f2430"/>
+  <text x="44" y="192" class="letter">B</text>
+  <text x="64" y="193" class="panel">Detection and subtyping of unfaithful statements</text>
+
+  <rect x="33" y="209" width="174" height="59" rx="7" class="card"/>
+  <circle cx="55" cy="238" r="11" fill="#e6eef6"/>
+  <text x="55" y="243" class="number">1</text>
+  <text x="84" y="234" class="step">Statement</text>
+  <text x="84" y="252" class="step">extraction</text>
+  <line x1="209" y1="238" x2="221" y2="238" class="flow"/>
+
+  <rect x="223" y="209" width="174" height="59" rx="7" class="card"/>
+  <circle cx="245" cy="238" r="11" fill="#e6eef6"/>
+  <text x="245" y="243" class="number">2</text>
+  <text x="274" y="234" class="step">Support</text>
+  <text x="274" y="252" class="step">screening step</text>
+  <line x1="399" y1="238" x2="411" y2="238" class="flow"/>
+
+  <rect x="413" y="209" width="174" height="59" rx="7" class="card"/>
+  <circle cx="435" cy="238" r="11" fill="#e6eef6"/>
+  <text x="435" y="243" class="number">3</text>
+  <text x="464" y="234" class="step">Evaluability</text>
+  <text x="464" y="252" class="step">judge</text>
+  <line x1="589" y1="238" x2="601" y2="238" class="flow"/>
+
+  <rect x="603" y="209" width="174" height="59" rx="7" class="card"/>
+  <circle cx="625" cy="238" r="11" fill="#e6eef6"/>
+  <text x="625" y="243" class="number">4</text>
+  <text x="654" y="234" class="step">Faithfulness</text>
+  <text x="654" y="252" class="step">adjudication step</text>
+  <line x1="779" y1="238" x2="791" y2="238" class="flow"/>
+
+  <rect x="793" y="209" width="174" height="59" rx="7" class="card"/>
+  <circle cx="815" cy="238" r="11" fill="#e6eef6"/>
+  <text x="815" y="243" class="number">5</text>
+  <text x="844" y="234" class="step">Confabulation</text>
+  <text x="844" y="252" class="step">subtyping</text>
+</svg>

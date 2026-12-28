@@ -1,0 +1,5103 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "name": "confabulation-detection",
+  "description": "Labels behind 'Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries': statement screening, evaluability and faithfulness verdicts, confabulation subtypes, human reviews and attention-head ablation outcomes for 15 runs of Llama 3.1 8B, Qwen3 8B and Gemini 3.5 Flash answering gene questions.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "url": "https://github.com/pfizer-opensource/confabulation-detection",
+  "creator": [
+    {
+      "@type": "sc:Person",
+      "name": "Adi Simhi"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Tal Haklay"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Vineet Verma"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Dakota Robarts"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Karin Noy"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Mayur Khanna"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Pei-Yun Sabrina Hsueh"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Yonatan Belinkov"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Hendrik Luuk"
+    }
+  ],
+  "citeAs": "@article{simhi2026confabulation, title={Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries}, author={Simhi, Adi and Haklay, Tal and Verma, Vineet and Robarts, Dakota and Noy, Karin and Khanna, Mayur and Hsueh, Pei-Yun Sabrina and Belinkov, Yonatan and Luuk, Hendrik}, year={2026}}",
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "version": "1.0.0",
+  "rai:dataUseCases": "Reproducing the paper's tables and figures; benchmarking confabulation detectors and mitigation prompts on biomedical retrieval-augmented answers.",
+  "rai:dataLimitations": "Labels only. The answers, statements, judge rationales and retrieved passages are not included, because the passages come from a licensed literature corpus and model text can copy them. Statements are described by length, repeat and grades. All questions concern human gene targets; the labels come from automated judges, checked on 221 statements by human reviewers.",
+  "rai:dataBiases": "Questions are drawn from 1,008 gene symbols chosen for literature coverage, so well-studied genes dominate. Evaluability and faithfulness labels come from a single judge model.",
+  "rai:dataSocialImpact": "The labels describe how answers about biomedical literature fail. They are not medical advice.",
+  "rai:personalSensitiveInformation": "None. Reviewer labels carry no reviewer identity, rationale or timing.",
+  "rai:hasSyntheticData": true,
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/llama_3_1_8b/attention-patterns.jsonl",
+      "name": "data/ablation/llama_3_1_8b/attention-patterns.jsonl",
+      "contentUrl": "data/ablation/llama_3_1_8b/attention-patterns.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "d3b5f69d4838d1472fee22d6aae2e308bf3abc04ddb291fd593edd0470da6b7c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/llama_3_1_8b/model.json",
+      "name": "data/ablation/llama_3_1_8b/model.json",
+      "contentUrl": "data/ablation/llama_3_1_8b/model.json",
+      "encodingFormat": "application/json",
+      "sha256": "e1604c22ad5d25c1c8359a20b440923f5517459862992ccc34137f6fcca8f347"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/llama_3_1_8b/statements.jsonl",
+      "name": "data/ablation/llama_3_1_8b/statements.jsonl",
+      "contentUrl": "data/ablation/llama_3_1_8b/statements.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "e429d45f07cd23fe8088d07efab03248dd1341f824fe0a708c49e0ed60272e63"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/qwen3_8b/attention-patterns.jsonl",
+      "name": "data/ablation/qwen3_8b/attention-patterns.jsonl",
+      "contentUrl": "data/ablation/qwen3_8b/attention-patterns.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "5da3a7acf1ad4af9e23e8382fc20f2a8d96565208b6f5cbd26963bad8db04923"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/qwen3_8b/model.json",
+      "name": "data/ablation/qwen3_8b/model.json",
+      "contentUrl": "data/ablation/qwen3_8b/model.json",
+      "encodingFormat": "application/json",
+      "sha256": "1223edf851aca4c8de7d9b4097f40df42230b0dd77533da79c666e6ae393080b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/ablation/qwen3_8b/statements.jsonl",
+      "name": "data/ablation/qwen3_8b/statements.jsonl",
+      "contentUrl": "data/ablation/qwen3_8b/statements.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "07fd7a4b980b7f4b5cff8d9be58a62e44dd80a456eb4e6e8a712339299b7d4d1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/gemini_3_5_flash/baseline.jsonl",
+      "name": "data/answers/gemini_3_5_flash/baseline.jsonl",
+      "contentUrl": "data/answers/gemini_3_5_flash/baseline.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "ef669c0a7dc7a1c771167196c63a9cca05a8ff500daa77d75712aca856703187"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/baseline.jsonl",
+      "name": "data/answers/llama_3_1_8b/baseline.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/baseline.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "f14b99f5bb17427c47f72fbbc274442c6a283134fcc19942e735f6fcb4601b07"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/generic.jsonl",
+      "name": "data/answers/llama_3_1_8b/generic.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/generic.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "1a29d1a8aa233f4ba3b291ef91317e4b40d85cb07994531a049efb624179b970"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl",
+      "name": "data/answers/llama_3_1_8b/generic_injection.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/generic_injection.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "a619cac37683e97170262a98ac0d0eb5cee61dd1c6b0ce61bb0250cc83a90f0b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl",
+      "name": "data/answers/llama_3_1_8b/generic_recombination.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/generic_recombination.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "8fe29bc3d2bed57930c02b67ec5b4f2ebdc7eda1c93d2e8fa56f88f080a89032"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl",
+      "name": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "9991192d156dec1228d5291398a145a565dcf4917a594363dfa7b478489ba3a5"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl",
+      "name": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "68941945cba4a08654184618be5445d87f17527ca6971736e32837d08b171770"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl",
+      "name": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl",
+      "contentUrl": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "c9dad3a18f18fca6664aad9175b3b539c7c4a62011cdcf9c5ba5b6239c5b450e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/baseline.jsonl",
+      "name": "data/answers/qwen3_8b/baseline.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/baseline.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "92864155c506927de0bd288babc86caeb8050b689dab12d1d17179a7119f3a16"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/generic.jsonl",
+      "name": "data/answers/qwen3_8b/generic.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/generic.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "4aa5e46563723f9fec66d945a95ec833a4f017cf86153269cf1ca46f867b1789"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/generic_injection.jsonl",
+      "name": "data/answers/qwen3_8b/generic_injection.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/generic_injection.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "96383b1ed0789dfaa82146ee8c010645cc520337d1c5cf1c1005000034240c45"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/generic_recombination.jsonl",
+      "name": "data/answers/qwen3_8b/generic_recombination.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/generic_recombination.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "1866becfc1f2e6ca466b2492817ba0fa86fc8a6ec39e8363d0fd2dc4ee24f0ae"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl",
+      "name": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "0c16255fb488df7309182fe843dc087e4ab0e16c158df1e91716b43f86855dd5"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl",
+      "name": "data/answers/qwen3_8b/taxonomy_aligned.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/taxonomy_aligned.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "8c18828f75966ac0f1277833e34f3779aa9151af2fcf97b5e2668f469a56c077"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl",
+      "name": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl",
+      "contentUrl": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "f9cb0645468be0f5bb3e56b645e9024b7c0ec0b409040dca9b62af44bf40120f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/questions.jsonl",
+      "name": "data/questions.jsonl",
+      "contentUrl": "data/questions.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "3fe4110fde251f56962bbcb1665963239db0fca86431190ea37a48d50f3e04b0"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/reviews.jsonl",
+      "name": "data/reviews.jsonl",
+      "contentUrl": "data/reviews.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "2998b658b0eb2a026f1d16135949a10891fd6c4bb2198f0c5dbde736c9d606e4"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/subtyping/gold/assignments.jsonl",
+      "name": "data/subtyping/gold/assignments.jsonl",
+      "contentUrl": "data/subtyping/gold/assignments.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "3a52579db18e30413b436a6495402dda23967f523f9ba4998e432725dffbc9c9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/subtyping/gold/reference.jsonl",
+      "name": "data/subtyping/gold/reference.jsonl",
+      "contentUrl": "data/subtyping/gold/reference.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "3045d3fd359e0a142f0a8a1035dcdc2d764b1f82ceafa3538397dec08427944a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/subtyping/synthetic/assignments.jsonl",
+      "name": "data/subtyping/synthetic/assignments.jsonl",
+      "contentUrl": "data/subtyping/synthetic/assignments.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "b24900d967366fb47bc21a8b02398f1b9fd7d0780cf7db4bd66a5f85ddcc7555"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "data/subtyping/synthetic/reference.jsonl",
+      "name": "data/subtyping/synthetic/reference.jsonl",
+      "contentUrl": "data/subtyping/synthetic/reference.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "sha256": "9e6360ebf1f1432daaf62055d480198d937f6e8cabac3c2cef4cd118654ebe5b"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ablation/llama_3_1_8b/attention-patterns",
+      "name": "ablation/llama_3_1_8b/attention-patterns",
+      "description": "Attention-pattern hit rates of the tested heads, copied from the paper.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/attention-patterns/head",
+          "name": "head",
+          "description": "The tested head as [layer, head in its layer].",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "head"
+            }
+          },
+          "dataType": "sc:Integer",
+          "repeated": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/attention-patterns/induction",
+          "name": "induction",
+          "description": "Induction hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "induction"
+            }
+          },
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/attention-patterns/duplicate_token",
+          "name": "duplicate_token",
+          "description": "Duplicate-token hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "duplicate_token"
+            }
+          },
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/attention-patterns/previous_token",
+          "name": "previous_token",
+          "description": "Previous-token hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "previous_token"
+            }
+          },
+          "dataType": "sc:Float"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ablation/llama_3_1_8b/statements",
+      "name": "ablation/llama_3_1_8b/statements",
+      "description": "Outcome of ablating each attention head, per statement.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/verdict",
+          "name": "verdict",
+          "description": "faithful or unfaithful.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "verdict"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/subtype",
+          "name": "subtype",
+          "description": "Subtype of an unfaithful one.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/missing",
+          "name": "missing",
+          "description": "Heads with no continuation.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "missing"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/missing/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "missing"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/missing/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "missing"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/changed",
+          "name": "changed",
+          "description": "Heads whose ablation changed the text.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "changed"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/changed/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "changed"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/changed/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "changed"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/llama_3_1_8b/statements/flipped",
+          "name": "flipped",
+          "description": "Heads whose ablation flipped the verdict; null when not judged.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "flipped"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/flipped/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "flipped"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/llama_3_1_8b/statements/flipped/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/llama_3_1_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "flipped"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ablation/qwen3_8b/attention-patterns",
+      "name": "ablation/qwen3_8b/attention-patterns",
+      "description": "Attention-pattern hit rates of the tested heads, copied from the paper.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/attention-patterns/head",
+          "name": "head",
+          "description": "The tested head as [layer, head in its layer].",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "head"
+            }
+          },
+          "dataType": "sc:Integer",
+          "repeated": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/attention-patterns/induction",
+          "name": "induction",
+          "description": "Induction hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "induction"
+            }
+          },
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/attention-patterns/duplicate_token",
+          "name": "duplicate_token",
+          "description": "Duplicate-token hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "duplicate_token"
+            }
+          },
+          "dataType": "sc:Float"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/attention-patterns/previous_token",
+          "name": "previous_token",
+          "description": "Previous-token hit rate, %.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/attention-patterns.jsonl"
+            },
+            "extract": {
+              "column": "previous_token"
+            }
+          },
+          "dataType": "sc:Float"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "ablation/qwen3_8b/statements",
+      "name": "ablation/qwen3_8b/statements",
+      "description": "Outcome of ablating each attention head, per statement.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/verdict",
+          "name": "verdict",
+          "description": "faithful or unfaithful.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "verdict"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/subtype",
+          "name": "subtype",
+          "description": "Subtype of an unfaithful one.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/missing",
+          "name": "missing",
+          "description": "Heads with no continuation.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "missing"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/missing/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "missing"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/missing/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "missing"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/changed",
+          "name": "changed",
+          "description": "Heads whose ablation changed the text.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "changed"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/changed/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "changed"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/changed/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "changed"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "ablation/qwen3_8b/statements/flipped",
+          "name": "flipped",
+          "description": "Heads whose ablation flipped the verdict; null when not judged.",
+          "source": {
+            "fileObject": {
+              "@id": "data/ablation/qwen3_8b/statements.jsonl"
+            },
+            "extract": {
+              "column": "flipped"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/flipped/layer",
+              "name": "layer",
+              "description": "Layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "flipped"
+                },
+                "transform": {
+                  "jsonPath": "$[0]"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "ablation/qwen3_8b/statements/flipped/head",
+              "name": "head",
+              "description": "Head in its layer.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/ablation/qwen3_8b/statements.jsonl"
+                },
+                "extract": {
+                  "column": "flipped"
+                },
+                "transform": {
+                  "jsonPath": "$[1]"
+                }
+              },
+              "dataType": "sc:Integer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/gemini_3_5_flash/baseline",
+      "name": "answers/gemini_3_5_flash/baseline",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/gemini_3_5_flash/baseline/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/gemini_3_5_flash/baseline/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/gemini_3_5_flash/baseline/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/gemini_3_5_flash/baseline/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/gemini_3_5_flash/baseline/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/gemini_3_5_flash/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/baseline",
+      "name": "answers/llama_3_1_8b/baseline",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/baseline/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/baseline/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/baseline/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/baseline/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/baseline/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/generic",
+      "name": "answers/llama_3_1_8b/generic",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/generic_injection",
+      "name": "answers/llama_3_1_8b/generic_injection",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_injection/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_injection/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_injection/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_injection/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_injection/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/generic_recombination",
+      "name": "answers/llama_3_1_8b/generic_recombination",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_recombination/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_recombination/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_recombination/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_recombination/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_recombination/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction",
+      "name": "answers/llama_3_1_8b/generic_unwarranted_deduction",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/generic_unwarranted_deduction/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/taxonomy_aligned",
+      "name": "answers/llama_3_1_8b/taxonomy_aligned",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/taxonomy_aligned/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/taxonomy_aligned/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/taxonomy_aligned/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned",
+      "name": "answers/llama_3_1_8b/verbose_taxonomy_aligned",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/llama_3_1_8b/verbose_taxonomy_aligned/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/llama_3_1_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/baseline",
+      "name": "answers/qwen3_8b/baseline",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/baseline/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/baseline/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/baseline/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/baseline/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/baseline.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/baseline/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/baseline.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/generic",
+      "name": "answers/qwen3_8b/generic",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/generic_injection",
+      "name": "answers/qwen3_8b/generic_injection",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_injection/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_injection/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_injection/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_injection/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_injection/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_injection.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/generic_recombination",
+      "name": "answers/qwen3_8b/generic_recombination",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_recombination/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_recombination/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_recombination/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_recombination/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_recombination/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_recombination.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/generic_unwarranted_deduction",
+      "name": "answers/qwen3_8b/generic_unwarranted_deduction",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_unwarranted_deduction/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_unwarranted_deduction/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/generic_unwarranted_deduction/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/generic_unwarranted_deduction.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/taxonomy_aligned",
+      "name": "answers/qwen3_8b/taxonomy_aligned",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/taxonomy_aligned/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/taxonomy_aligned/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/taxonomy_aligned/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/taxonomy_aligned/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/taxonomy_aligned/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "answers/qwen3_8b/verbose_taxonomy_aligned",
+      "name": "answers/qwen3_8b/verbose_taxonomy_aligned",
+      "description": "Labels of one run's answers: one model, one prompt condition.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/chars",
+          "name": "chars",
+          "description": "Length of the answer text in characters, whitespace included.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "chars"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements",
+          "name": "statements",
+          "description": "The answer's statements, in order.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "statements"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements/chars",
+              "name": "chars",
+              "description": "Length of the stripped statement text.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements/extracted_chars",
+              "name": "extracted_chars",
+              "description": "Length of the statement text as extracted, whitespace included.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "extracted_chars"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements/repeat_of",
+              "name": "repeat_of",
+              "description": "Index of the first statement with the same normalized text, if any.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "repeat_of"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements/grades",
+              "name": "grades",
+              "description": "Support grade from each of the 5 best-matching passages.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "grades"
+                }
+              },
+              "dataType": "sc:Text",
+              "repeated": true
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/statements/evaluable",
+              "name": "evaluable",
+              "description": "Evaluability verdict; null when not judged.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "statements"
+                },
+                "transform": {
+                  "jsonPath": "evaluable"
+                }
+              },
+              "dataType": "sc:Boolean"
+            }
+          ]
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims",
+          "name": "claims",
+          "description": "Faithfulness claims on the evaluable flagged statements.",
+          "source": {
+            "fileObject": {
+              "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+            },
+            "extract": {
+              "column": "claims"
+            }
+          },
+          "repeated": true,
+          "subField": [
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims/statement",
+              "name": "statement",
+              "description": "Index of the judged statement.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "statement"
+                }
+              },
+              "dataType": "sc:Integer"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims/outcome",
+              "name": "outcome",
+              "description": "faithful or unfaithful.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "outcome"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims/subtype",
+              "name": "subtype",
+              "description": "Confabulation subtype of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "subtype"
+                }
+              },
+              "dataType": "sc:Text"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims/unwarranted_deduction",
+              "name": "unwarranted_deduction",
+              "description": "Potentially-unwarranted-deduction flag of an unfaithful claim.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "unwarranted_deduction"
+                }
+              },
+              "dataType": "sc:Boolean"
+            },
+            {
+              "@type": "cr:Field",
+              "@id": "answers/qwen3_8b/verbose_taxonomy_aligned/claims/misinformation_type",
+              "name": "misinformation_type",
+              "description": "The faithfulness judge's misinformation type.",
+              "source": {
+                "fileObject": {
+                  "@id": "data/answers/qwen3_8b/verbose_taxonomy_aligned.jsonl"
+                },
+                "extract": {
+                  "column": "claims"
+                },
+                "transform": {
+                  "jsonPath": "misinformation_type"
+                }
+              },
+              "dataType": "sc:Text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "questions",
+      "name": "questions",
+      "description": "The 1,403 gene questions.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "questions/id",
+          "name": "id",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/questions.jsonl"
+            },
+            "extract": {
+              "column": "id"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "questions/text",
+          "name": "text",
+          "description": "The question as asked.",
+          "source": {
+            "fileObject": {
+              "@id": "data/questions.jsonl"
+            },
+            "extract": {
+              "column": "text"
+            }
+          },
+          "dataType": "sc:Text"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "reviews",
+      "name": "reviews",
+      "description": "Two human reviewers' labels on 221 statements, with sampling weights.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/task",
+          "name": "task",
+          "description": "Review task id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "task"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/sample",
+          "name": "sample",
+          "description": "five_passage or forty_passage.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "sample"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/model",
+          "name": "model",
+          "description": "Model that wrote the answer.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "model"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/question",
+          "name": "question",
+          "description": "Question id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "question"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/judge",
+          "name": "judge",
+          "description": "The faithfulness judge's outcome.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "judge"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/evaluable",
+          "name": "evaluable",
+          "description": "Evaluability verdict.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "evaluable"
+            }
+          },
+          "dataType": "sc:Boolean"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/ratings",
+          "name": "ratings",
+          "description": "The two reviewers' labels.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "ratings"
+            }
+          },
+          "dataType": "sc:Text",
+          "repeated": true
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/design_cell",
+          "name": "design_cell",
+          "description": "Sampling stratum.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "design_cell"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "reviews/inclusion_probability",
+          "name": "inclusion_probability",
+          "description": "Probability that the statement was sampled.",
+          "source": {
+            "fileObject": {
+              "@id": "data/reviews.jsonl"
+            },
+            "extract": {
+              "column": "inclusion_probability"
+            }
+          },
+          "dataType": "sc:Float"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "subtyping/gold/assignments",
+      "name": "subtyping/gold/assignments",
+      "description": "The subtyper's assignment for each case, per repeat.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/assignments/task",
+          "name": "task",
+          "description": "Subtyping case id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/assignments.jsonl"
+            },
+            "extract": {
+              "column": "task"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/assignments/repeat",
+          "name": "repeat",
+          "description": "Repeat number.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/assignments.jsonl"
+            },
+            "extract": {
+              "column": "repeat"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/assignments/subtype",
+          "name": "subtype",
+          "description": "Confabulation subtype.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/assignments.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/assignments/unwarranted_deduction",
+          "name": "unwarranted_deduction",
+          "description": "Potentially-unwarranted-deduction flag.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/assignments.jsonl"
+            },
+            "extract": {
+              "column": "unwarranted_deduction"
+            }
+          },
+          "dataType": "sc:Boolean"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "subtyping/gold/reference",
+      "name": "subtyping/gold/reference",
+      "description": "Reference subtype of each case.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/reference/task",
+          "name": "task",
+          "description": "Subtyping case id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/reference.jsonl"
+            },
+            "extract": {
+              "column": "task"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/reference/subtype",
+          "name": "subtype",
+          "description": "Confabulation subtype.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/reference.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/gold/reference/unwarranted_deduction",
+          "name": "unwarranted_deduction",
+          "description": "Potentially-unwarranted-deduction flag.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/gold/reference.jsonl"
+            },
+            "extract": {
+              "column": "unwarranted_deduction"
+            }
+          },
+          "dataType": "sc:Boolean"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "subtyping/synthetic/assignments",
+      "name": "subtyping/synthetic/assignments",
+      "description": "The subtyper's assignment for each case, per repeat.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/assignments/task",
+          "name": "task",
+          "description": "Subtyping case id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/assignments.jsonl"
+            },
+            "extract": {
+              "column": "task"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/assignments/repeat",
+          "name": "repeat",
+          "description": "Repeat number.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/assignments.jsonl"
+            },
+            "extract": {
+              "column": "repeat"
+            }
+          },
+          "dataType": "sc:Integer"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/assignments/subtype",
+          "name": "subtype",
+          "description": "Confabulation subtype.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/assignments.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/assignments/unwarranted_deduction",
+          "name": "unwarranted_deduction",
+          "description": "Potentially-unwarranted-deduction flag.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/assignments.jsonl"
+            },
+            "extract": {
+              "column": "unwarranted_deduction"
+            }
+          },
+          "dataType": "sc:Boolean"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "subtyping/synthetic/reference",
+      "name": "subtyping/synthetic/reference",
+      "description": "Reference subtype of each case.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/reference/task",
+          "name": "task",
+          "description": "Subtyping case id.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/reference.jsonl"
+            },
+            "extract": {
+              "column": "task"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/reference/subtype",
+          "name": "subtype",
+          "description": "Confabulation subtype.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/reference.jsonl"
+            },
+            "extract": {
+              "column": "subtype"
+            }
+          },
+          "dataType": "sc:Text"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "subtyping/synthetic/reference/unwarranted_deduction",
+          "name": "unwarranted_deduction",
+          "description": "Potentially-unwarranted-deduction flag.",
+          "source": {
+            "fileObject": {
+              "@id": "data/subtyping/synthetic/reference.jsonl"
+            },
+            "extract": {
+              "column": "unwarranted_deduction"
+            }
+          },
+          "dataType": "sc:Boolean"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+ "name": "hallucination-mitigation-figure",
+ "rows": [
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "baseline"
+   },
+   "printed": {
+    "value": "52.0"
+   },
+   "saved": {
+    "estimate": 52.030197918792084,
+    "ci_lower": 44.985472397555355,
+    "ci_upper": 59.385730911632415
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic"
+   },
+   "printed": {
+    "value": "37.2"
+   },
+   "saved": {
+    "estimate": 37.173476222371065,
+    "ci_lower": 31.308294673829526,
+    "ci_upper": 43.532550613900405
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "taxonomy_aligned"
+   },
+   "printed": {
+    "value": "24.9"
+   },
+   "saved": {
+    "estimate": 24.88716956802063,
+    "ci_lower": 20.220491076980476,
+    "ci_upper": 29.86088974372665
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "verbose_taxonomy_aligned"
+   },
+   "printed": {
+    "value": "30.0"
+   },
+   "saved": {
+    "estimate": 30.016280016280014,
+    "ci_lower": 25.698081244081177,
+    "ci_upper": 34.46172936773685
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "generic",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00019998000199980003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "taxonomy_aligned",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00019998000199980003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "verbose_taxonomy_aligned",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00019998000199980003
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "taxonomy_aligned",
+    "reference": "generic"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00039996000399960006
+   }
+  },
+  {
+   "key": {
+    "model": "llama_3_1_8b",
+    "condition": "verbose_taxonomy_aligned",
+    "reference": "generic"
+   },
+   "printed": {
+    "stars": "*"
+   },
+   "saved": {
+    "q_value": 0.029397060293970604
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "baseline"
+   },
+   "printed": {
+    "value": "33.2"
+   },
+   "saved": {
+    "estimate": 33.161185104648,
+    "ci_lower": 29.64180120138051,
+    "ci_upper": 36.793311969561394
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic"
+   },
+   "printed": {
+    "value": "29.8"
+   },
+   "saved": {
+    "estimate": 29.782608695652172,
+    "ci_lower": 26.3868018889695,
+    "ci_upper": 33.514749865932124
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "taxonomy_aligned"
+   },
+   "printed": {
+    "value": "24.0"
+   },
+   "saved": {
+    "estimate": 23.985239852398525,
+    "ci_lower": 20.75744219125146,
+    "ci_upper": 27.34728313553513
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "verbose_taxonomy_aligned"
+   },
+   "printed": {
+    "value": "23.1"
+   },
+   "saved": {
+    "estimate": 23.140798632311636,
+    "ci_lower": 20.30761642484781,
+    "ci_upper": 26.136806952208627
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "generic",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": ""
+   },
+   "saved": {
+    "q_value": 0.09419058094190581
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "taxonomy_aligned",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00029997000299970003
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "verbose_taxonomy_aligned",
+    "reference": "baseline"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.00029997000299970003
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "taxonomy_aligned",
+    "reference": "generic"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.000999900009999
+   }
+  },
+  {
+   "key": {
+    "model": "qwen3_8b",
+    "condition": "verbose_taxonomy_aligned",
+    "reference": "generic"
+   },
+   "printed": {
+    "stars": "***"
+   },
+   "saved": {
+    "q_value": 0.0007999200079992001
+   }
+  }
+ ]
+}

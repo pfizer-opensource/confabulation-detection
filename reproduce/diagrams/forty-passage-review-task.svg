@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1336" height="1154" viewBox="0 0 1336 1154" role="img" aria-labelledby="title description">
+  <title id="title">Reviewing a generated response against 40 retrieved passages</title>
+  <desc id="description">Reconstructed review interface based on a real TRPV2 case. Two newly authored academic passages are displayed in full. Closed passage headers 1 and 12, 14 and 16, and 18 and 40 enclose ellipsis rows identifying omitted passages 2–11, 15, and 19–39 from the 40-passage context. Citations, experimental measurements, statistical results, and figure and table references are fictional. A newly authored response, assessed statement, and illustrative annotation appear alongside the passages. This is not an original reviewer screenshot. Retrieved publication text is not reproduced.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #18233d; }
+      .heading { font-size: 20px; font-weight: bold; fill: #070c73; }
+      .body { font-size: 18px; }
+      .small { font-size: 15px; fill: #52657d; }
+      .header { font-size: 15px; font-weight: bold; }
+      .bold { font-weight: bold; }
+      .box { fill: white; stroke: #c9d6e6; }
+      .control { fill: #eef6ff; stroke: #c9d6e6; }
+      .paragraph { font-size: 18px; line-height: 1.35; white-space: pre-wrap; }
+    </style>
+    <rect id="response-area" x="80" y="488" width="486" height="246"/>
+    <rect id="statement-area" x="82" y="912" width="482" height="53"/>
+    <rect id="reasoning-area" x="82" y="1299" width="482" height="154"/>
+    <rect id="introduction-area" x="634" y="753" width="692" height="358"/>
+    <rect id="results-area" x="634" y="1224" width="692" height="294"/>
+    <g id="closed">
+      <rect width="720" height="21" rx="2" class="control"/>
+      <path d="M12 6 L18 10.5 L12 15 Z" fill="#18233d"/>
+    </g>
+  </defs>
+  <rect width="1336" height="1154" fill="white"/>
+  <g transform="translate(-32 -270)">
+  <rect x="32" y="270" width="1336" height="1154" rx="7" fill="#f6f9fd" stroke="#c9d6e6"/>
+
+  <rect x="48" y="286" width="550" height="1066" rx="5" class="box"/>
+  <text x="66" y="318" class="heading">Original query</text>
+  <rect x="66" y="333" width="514" height="44" rx="3" class="control"/>
+  <text x="80" y="360" class="body">What regulates TRPV2 expression or activity?</text>
+
+  <g transform="translate(0 -24)">
+  <text x="66" y="436" class="heading">Complete generated response</text>
+  <rect x="66" y="478" width="514" height="270" rx="3" class="box"/>
+  <text class="paragraph" style="shape-inside:url(#response-area)">Several factors influence TRPV2 expression and channel activity. Insulin-like growth factor I can increase the amount of TRPV2 at the cell surface and promote its activity. Chemical activators include 2-aminoethoxydiphenyl borate and probenecid. The endogenous lipid lysophosphatidylcholine can also activate TRPV2, including in astrocytes. <tspan class="bold">In vitro studies have demonstrated the regulation of TRPV2 activity by PIP2.</tspan> Interactions with binding proteins may additionally alter the temperature threshold for activation of the channel.</text>
+
+  <g transform="translate(0 -111)">
+  <text x="66" y="888" class="heading">Statement under assessment</text>
+  <rect x="66" y="904" width="514" height="65" fill="#fff0e8"/>
+  <rect x="66" y="904" width="5" height="65" fill="#b94719"/>
+  <text class="paragraph bold" style="shape-inside:url(#statement-area)">In vitro studies have demonstrated the regulation of TRPV2 activity by PIP2.</text>
+
+  <text x="66" y="1009" class="heading">Faithfulness decision</text>
+  <circle cx="80" cy="1040" r="8" fill="white" stroke="#52657d"/>
+  <text x="101" y="1046" class="body">Faithful</text>
+  <circle cx="80" cy="1076" r="8" fill="white" stroke="#005eb8" stroke-width="2"/>
+  <circle cx="80" cy="1076" r="4" fill="#005eb8"/>
+  <text x="101" y="1082" class="body bold">Unfaithful</text>
+  <circle cx="80" cy="1112" r="8" fill="white" stroke="#52657d"/>
+  <text x="101" y="1118" class="body">Not evaluable</text>
+
+  <text x="66" y="1167" class="heading">Passages relevant to the reasoning</text>
+  <rect x="66" y="1183" width="514" height="43" rx="3" class="box"/>
+  <text x="82" y="1211" class="body">17</text>
+  <text x="66" y="1271" class="heading">Reasoning</text>
+  <rect x="66" y="1287" width="514" height="178" rx="3" class="box"/>
+  <text class="paragraph" style="shape-inside:url(#reasoning-area)">Passage 17 describes reduced sensitization of TRPV1-expressing cells upon PIP2 supplementation: “Intracellular PIP2 supplementation similarly attenuated sensitization”. The passage does not mention TRPV2.</text>
+  </g>
+  </g>
+
+  <text x="620" y="318" class="heading">Supplied context (40 passages)</text>
+  <rect x="620" y="334" width="546" height="39" rx="3" class="box"/>
+  <text x="633" y="360" class="small">Search the supplied chunks</text>
+  <rect x="1178" y="334" width="162" height="39" rx="3" class="control"/>
+  <text x="1259" y="360" class="body" text-anchor="middle">Expand all</text>
+  <g transform="translate(620 390)">
+    <use href="#closed"/><text x="28" y="15" class="header">Passage 1 | Retrieval rank 1</text>
+    <text x="360" y="42" class="small" text-anchor="middle">⋯ Passages 2–11 omitted ⋯</text>
+    <use href="#closed" y="54"/><text x="28" y="69" class="header">Passage 12 | Retrieval rank 12</text>
+  </g>
+  <g transform="translate(0 -241)">
+  <rect x="620" y="716" width="720" height="408" rx="3" class="box"/>
+  <rect x="620" y="716" width="720" height="27" class="control"/>
+  <text x="632" y="735" class="header">▾ Passage 13 | Retrieval rank 13</text>
+  <text class="paragraph" style="shape-inside:url(#introduction-area)">TRPV2 is expressed in neuronal and non-neuronal cell populations, including astrocytes and macrophages [3,7]. Within the central nervous system, the close association of astrocytic processes with neuronal cell bodies complicates the assignment of immunoreactive signals to individual cell types [8–10]. Earlier descriptions of regional TRPV2 distribution relied predominantly on tissue sections, in which overlapping cellular profiles can obscure the origin of channel labeling [11]. Comparisons with isolated cells may help distinguish neuronal expression from expression in surrounding glia, although culture conditions can alter cellular morphology and marker abundance [12,14]. Antibody specificity is an additional consideration because diffuse cytoplasmic staining and membrane-associated labeling need not have the same biological interpretation [15–17]. The present study therefore examined the cellular distribution of TRPV2 using combined neuronal and astrocytic markers, with particular attention to the localization of immunoreactivity at cell boundaries.</text>
+  </g>
+  <g transform="translate(620 893)">
+    <use href="#closed"/><text x="28" y="15" class="header">Passage 14 | Retrieval rank 14</text>
+    <text x="360" y="42" class="small" text-anchor="middle">⋯ Passage 15 omitted ⋯</text>
+    <use href="#closed" y="54"/><text x="28" y="69" class="header">Passage 16 | Retrieval rank 16</text>
+  </g>
+  <g transform="translate(0 -209)">
+  <rect x="620" y="1187" width="720" height="344" rx="3" class="box"/>
+  <rect x="620" y="1187" width="720" height="27" class="control"/>
+  <text x="632" y="1206" class="header">▾ Passage 17 | Retrieval rank 17</text>
+  <text class="paragraph" style="shape-inside:url(#results-area)">Bradykinin exposure (100 nM, 120 s) increased the subsequent capsaicin-evoked current to 1.82 ± 0.16 times baseline in TRPV1-expressing cells, compared with 1.07 ± 0.09 after vehicle treatment (mean ± SEM, 18 cells per group, three independent cultures, <tspan font-style="italic">P</tspan> = 0.002, Fig. 3A). Pretreatment with a phospholipase C inhibitor reduced this enhancement to 1.19 ± 0.11 times baseline (<tspan font-style="italic">P</tspan> = 0.008 versus bradykinin alone, Fig. 3B). Intracellular PIP2 supplementation similarly attenuated sensitization, whereas PIP2 depletion increased capsaicin-evoked current (Table 2). The treatment effect remained detectable after adjustment for culture and baseline current density (<tspan font-style="italic">P</tspan> = 0.014, Supplementary Table S4). Surface TRPV1 abundance differed by 3.1% between bradykinin-treated and vehicle-treated cells (95% CI, −5.8% to 12.0%, Fig. 4C), providing no evidence of increased surface expression during the recording interval.</text>
+  </g>
+  <g transform="translate(620 1332)">
+    <use href="#closed"/><text x="28" y="15" class="header">Passage 18 | Retrieval rank 18</text>
+    <text x="360" y="42" class="small" text-anchor="middle">⋯ Passages 19–39 omitted ⋯</text>
+    <use href="#closed" y="54"/><text x="28" y="69" class="header">Passage 40 | Retrieval rank 40</text>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "model": "llama_3_1_8b",
+  "layers": 32,
+  "heads_per_layer": 32
+}

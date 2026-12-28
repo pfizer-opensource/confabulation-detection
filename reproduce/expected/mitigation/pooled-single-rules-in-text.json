@@ -1,0 +1,127 @@
+{
+  "name": "pooled-single-rules-in-text",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "injection",
+        "condition": "all_single_rules",
+        "reference": "generic"
+      },
+      "printed": {
+        "ratio": "0.42",
+        "interval": "0.27--0.71",
+        "q": "0.007"
+      },
+      "saved": {
+        "condition_count": 76,
+        "reference_count": 69,
+        "ratio": 0.42406767562193887,
+        "ci_lower": 0.2719892425466617,
+        "ci_upper": 0.7090121178825566,
+        "p_value": 0.0013998600139986002,
+        "q_value": 0.007465920074659201
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "category": "recombination",
+        "condition": "all_single_rules",
+        "reference": "generic"
+      },
+      "printed": {
+        "ratio": "0.88",
+        "interval": "0.74--1.06",
+        "q": "0.207"
+      },
+      "saved": {
+        "condition_count": 575,
+        "reference_count": 251,
+        "ratio": 0.8819922955703724,
+        "ci_lower": 0.7400751495471748,
+        "ci_upper": 1.0570754990360836,
+        "p_value": 0.1685831416858314,
+        "q_value": 0.20748694361333098
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "all_statements",
+        "condition": "all_single_rules",
+        "reference": "generic"
+      },
+      "printed": {
+        "ratio": "0.48",
+        "interval": "0.30--0.81",
+        "q": "0.014"
+      },
+      "saved": {
+        "ratio": 0.48080655324511656,
+        "ci_lower": 0.30230780491088116,
+        "ci_upper": 0.8107180470905855,
+        "p_value": 0.0053994600539946005,
+        "q_value": 0.0143985601439856
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "condition": "all_single_rules",
+        "reference": "generic"
+      },
+      "printed": {
+        "ratio": "0.51",
+        "interval": "0.33--0.81",
+        "q": "0.015"
+      },
+      "saved": {
+        "ratio": 0.5115319865319865,
+        "ci_lower": 0.32671606610386517,
+        "ci_upper": 0.8108236404916537,
+        "p_value": 0.007599240075992401,
+        "q_value": 0.015198480151984802
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "design": "equal_response_lengths",
+        "category": "recombination",
+        "condition": "generic_unwarranted_deduction",
+        "reference": "generic"
+      },
+      "printed": {
+        "ratio": "1.45",
+        "interval": "1.13--1.87",
+        "q": "0.013"
+      },
+      "saved": {
+        "condition_count": 146,
+        "reference_count": 101,
+        "ratio": 1.4455445544554455,
+        "ci_lower": 1.1304259442164155,
+        "ci_upper": 1.8658536585365855,
+        "p_value": 0.0031996800319968005,
+        "q_value": 0.012798720127987202
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "reference": "generic",
+        "smallest": "q, single rules"
+      },
+      "printed": {
+        "q": "0.051"
+      },
+      "saved": {
+        "q_value": 0.05119488051194881
+      }
+    }
+  ]
+}

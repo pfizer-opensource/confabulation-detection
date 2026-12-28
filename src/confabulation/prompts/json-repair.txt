@@ -1,0 +1,6 @@
+The text in <broken_json> was intended to be JSON but failed to parse. Return the complete corrected JSON only. Preserve the intended data and do not add an explanation, Markdown fences, or any text outside the JSON.
+
+<parser_error>{parser_error}</parser_error>
+<broken_json>
+{broken_json}
+</broken_json>

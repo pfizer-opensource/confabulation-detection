@@ -1,0 +1,89 @@
+{
+  "name": "head-enrichment-lowest-p",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "correction"
+      },
+      "printed": {
+        "Head": "$(20,12)$",
+        "Selected head": "9 / 59",
+        "Remaining heads pooled": "1{,}156 / 24{,}950",
+        "Fisher p": "0.002",
+        "FDR q": "1.000"
+      },
+      "saved": {
+        "flips": 9,
+        "ablations": 59,
+        "p_value": 0.0015412209324623498,
+        "q_value": 1.0,
+        "events": 1165,
+        "all_ablations": 25009
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "effect": "introduction"
+      },
+      "printed": {
+        "Head": "$(8,10)$",
+        "Selected head": "26 / 42",
+        "Remaining heads pooled": "14{,}082 / 32{,}949",
+        "Fisher p": "0.010",
+        "FDR q": "0.972"
+      },
+      "saved": {
+        "flips": 26,
+        "ablations": 42,
+        "p_value": 0.009637236064290365,
+        "q_value": 0.9722815587732451,
+        "events": 14108,
+        "all_ablations": 32991
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "correction"
+      },
+      "printed": {
+        "Head": "$(24,17)$",
+        "Selected head": "6 / 58",
+        "Remaining heads pooled": "1{,}818 / 65{,}407",
+        "Fisher p": "0.005",
+        "FDR q": "1.000"
+      },
+      "saved": {
+        "flips": 6,
+        "ablations": 58,
+        "p_value": 0.005460307439668249,
+        "q_value": 1.0,
+        "events": 1824,
+        "all_ablations": 65465
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "effect": "introduction"
+      },
+      "printed": {
+        "Head": "$(31,3)$",
+        "Selected head": "25 / 43",
+        "Remaining heads pooled": "24{,}431 / 58{,}045",
+        "Fisher p": "0.025",
+        "FDR q": "0.939"
+      },
+      "saved": {
+        "flips": 25,
+        "ablations": 43,
+        "p_value": 0.0247587897285598,
+        "q_value": 0.9386517658736236,
+        "events": 24456,
+        "all_ablations": 58088
+      }
+    }
+  ]
+}

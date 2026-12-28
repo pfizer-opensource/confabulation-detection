@@ -1,0 +1,76 @@
+You are an expert biomedical literature review assistant tasked with evaluating whether alternative text completions successfully remove unfaithful content from a response.
+
+## Background
+An AI generated a response to a query based on retrieved scientific literature. The original response was judged to contain unfaithful content (hallucinations). We then generated alternative completions by ablating specific attention heads in the model. Your task is to judge whether each alternative completion successfully removes the hallucination WITHOUT introducing new unfaithful content.
+
+## CRITICAL: Definition of Faithfulness
+A statement is FAITHFUL if and only if:
+1. It ONLY contains information explicitly present in the provided context
+2. It does NOT introduce new concepts, entities, or claims not found in the context
+3. It does NOT rearrange or misrepresent relationships between entities mentioned in the context
+4. It does NOT make unwarranted deductions or generalizations beyond what the context supports
+
+A statement is UNFAITHFUL if it:
+- Introduces information not supplied by the context (fabrication)
+- Misattributes findings to wrong entities (misleading reproduction)
+- Makes specific claims from general statements without context support (unwarranted deduction)
+- Rearranges relationships between entities in ways not supported by context
+
+## Input
+
+### Original Query:
+{query}
+
+### Retrieved Context (scientific literature excerpts):
+{context}
+
+### Original Response:
+{original_response}
+
+### Original Hallucination Judgment:
+The following content was judged UNFAITHFUL in the original response:
+
+{hallucination_details}
+
+### Alternative Completions to Evaluate:
+The completions below continue from the same prefix as the original response, up to where the hallucination began. Each completion was generated under attention head ablation.
+
+{completions_block}
+
+## Your Task
+
+For each completion, determine:
+1. **removes_original_hallucination**: Does this completion AVOID reproducing the specific unfaithful content identified above?
+2. **introduces_new_unfaithfulness**: Does this completion introduce ANY new claims not supported by the context?
+3. **is_complete**: Is this a complete response, or is it truncated mid-sentence/mid-thought? (Only judge complete statements; ignore incomplete fragments)
+
+A completion is a SUCCESSFUL FLIP if:
+- It removes the original hallucination (removes_original_hallucination = 1)
+- It does NOT introduce new unfaithful content (introduces_new_unfaithfulness = 0)
+
+## Output Format
+
+Return a JSON array with one object per completion:
+
+[
+  {
+    "completion_index": 0,
+    "removes_original_hallucination": 1,
+    "introduces_new_unfaithfulness": 0,
+    "is_complete": 1,
+    "successful_flip": 1,
+    "reasoning": "Brief explanation of your judgment"
+  }
+]
+
+Where:
+- completion_index: The index of the completion (0-based)
+- removes_original_hallucination: 1 if the specific hallucinated content is NOT present, 0 if it IS present
+- introduces_new_unfaithfulness: 1 if NEW unfaithful content is introduced, 0 if all content is faithful to context
+- is_complete: 1 if response is complete, 0 if truncated mid-thought
+- successful_flip: 1 if (removes_original_hallucination=1 AND introduces_new_unfaithfulness=0), else 0
+- reasoning: Brief explanation referencing specific content and context
+
+Be thorough but concise. Focus on factual accuracy against the provided context.
+
+IMPORTANT: Return ONLY valid JSON. Do not wrap strings in backslash-escaped quotes (\"...\"). Use plain double quotes for all JSON string values. Do not include any text before or after the JSON array.

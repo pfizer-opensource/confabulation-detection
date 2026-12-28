@@ -1,0 +1,485 @@
+{
+  "name": "mitigation-rate-ratios",
+  "rows": [
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.71 (0.60--0.84)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.7144596351601591,
+        "ci_lower": 0.6024004366253437,
+        "ci_upper": 0.8391866707973957,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.48 (0.38--0.59)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.47832163942301614,
+        "ci_lower": 0.38437940276412397,
+        "ci_upper": 0.5892297631834758,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.58 (0.48--0.69)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.5769011308226994,
+        "ci_lower": 0.4831344944917172,
+        "ci_upper": 0.6862522179361673,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.67 (0.53--0.83)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{4.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.6694872822532397,
+        "ci_lower": 0.534334540005377,
+        "ci_upper": 0.8323124371013432,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00039996000399960006
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.81 (0.67--0.97)",
+        "p": "0.029",
+        "q": "\\textbf{0.029}"
+      },
+      "saved": {
+        "ratio": 0.8074649741316408,
+        "ci_lower": 0.6703119345596871,
+        "ci_upper": 0.9744884815236716,
+        "p_value": 0.029397060293970604,
+        "q_value": 0.029397060293970604
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.21 (0.96--1.53)",
+        "p": "0.105",
+        "q": "0.105"
+      },
+      "saved": {
+        "ratio": 1.2060945674935313,
+        "ci_lower": 0.9605615228140236,
+        "ci_upper": 1.5308556011408339,
+        "p_value": 0.10538946105389461,
+        "q_value": 0.10538946105389461
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.91 (0.88--0.95)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.9138951234441951,
+        "ci_lower": 0.8816176899695988,
+        "ci_upper": 0.946989486638605,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.79 (0.75--0.83)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.7911650683533972,
+        "ci_lower": 0.7531366173499783,
+        "ci_upper": 0.8309964275869753,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.00 (0.96--1.04)",
+        "p": "0.888",
+        "q": "0.888"
+      },
+      "saved": {
+        "ratio": 1.0026525198938991,
+        "ci_lower": 0.96419426566579,
+        "ci_upper": 1.0433138195134684,
+        "p_value": 0.8883111688831117,
+        "q_value": 0.8883111688831117
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.87 (0.83--0.90)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.8657066309444071,
+        "ci_lower": 0.8297412421331088,
+        "ci_upper": 0.903632681549809,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.10 (1.05--1.14)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 1.0971198928332215,
+        "ci_lower": 1.052932737266237,
+        "ci_upper": 1.14438048241652,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "llama_3_1_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.27 (1.21--1.33)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 1.267311411992263,
+        "ci_lower": 1.2085062208671642,
+        "ci_upper": 1.3296063413232029,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.90 (0.79--1.02)",
+        "p": "0.094",
+        "q": "0.094"
+      },
+      "saved": {
+        "ratio": 0.898116535994298,
+        "ci_lower": 0.7926124250474486,
+        "ci_upper": 1.0194009017185495,
+        "p_value": 0.09419058094190581,
+        "q_value": 0.09419058094190581
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.72 (0.63--0.83)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.7232926017784769,
+        "ci_lower": 0.6271758250146134,
+        "ci_upper": 0.8325674615183531,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.70 (0.61--0.80)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{3.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.6978278538383157,
+        "ci_lower": 0.6107978424146542,
+        "ci_upper": 0.7951940151177348,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00029997000299970003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.81 (0.70--0.92)",
+        "p": "$1.0\\times10^{-3}$",
+        "q": "$\\boldsymbol{1.0\\times10^{-3}}$"
+      },
+      "saved": {
+        "ratio": 0.8053438198615563,
+        "ci_lower": 0.6997588267287038,
+        "ci_upper": 0.9240197613901815,
+        "p_value": 0.000999900009999,
+        "q_value": 0.000999900009999
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.78 (0.67--0.90)",
+        "p": "$4.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{8.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.7769903190411207,
+        "ci_lower": 0.6738854769938778,
+        "ci_upper": 0.8968774414169947,
+        "p_value": 0.00039996000399960006,
+        "q_value": 0.0007999200079992001
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "unfaithful_per_statement",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.96 (0.83--1.12)",
+        "p": "0.624",
+        "q": "0.624"
+      },
+      "saved": {
+        "ratio": 0.9647932968240698,
+        "ci_lower": 0.8327691879885512,
+        "ci_upper": 1.1203176452642711,
+        "p_value": 0.6235376462353764,
+        "q_value": 0.6235376462353764
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "generic",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.94 (0.92--0.96)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.9377548246806199,
+        "ci_lower": 0.9191203560778918,
+        "ci_upper": 0.9565252183422657,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.88 (0.87--0.90)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.8839358521337322,
+        "ci_lower": 0.8661415691564052,
+        "ci_upper": 0.9021570070221254,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "baseline"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.11 (1.09--1.13)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 1.112938298450666,
+        "ci_lower": 1.0917528867387623,
+        "ci_upper": 1.1344492852701973,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "0.94 (0.92--0.96)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 0.942608695652174,
+        "ci_lower": 0.9235817605408317,
+        "ci_upper": 0.9617894475011979,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "generic"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.19 (1.16--1.21)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 1.1868115942028985,
+        "ci_lower": 1.1636728923451374,
+        "ci_upper": 1.2104877914312813,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    },
+    {
+      "key": {
+        "model": "qwen3_8b",
+        "rate": "statements_per_response",
+        "condition": "verbose_taxonomy_aligned",
+        "reference": "taxonomy_aligned"
+      },
+      "printed": {
+        "Rate ratio (95% CI)": "1.26 (1.23--1.28)",
+        "p": "$2.0\\times10^{-4}$",
+        "q": "$\\boldsymbol{2.0\\times10^{-4}}$"
+      },
+      "saved": {
+        "ratio": 1.2590713407134069,
+        "ci_lower": 1.2346170988346405,
+        "ci_upper": 1.2849024984958344,
+        "p_value": 0.00019998000199980003,
+        "q_value": 0.00019998000199980003
+      }
+    }
+  ]
+}

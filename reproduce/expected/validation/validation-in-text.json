@@ -1,0 +1,247 @@
+{
+  "name": "validation-in-text",
+  "rows": [
+    {
+      "key": {
+        "sentence": "five_passage_reviewers_unfaithful"
+      },
+      "printed": {
+        "text": "22 of 86"
+      },
+      "saved": {
+        "reviewers_successes": 22,
+        "reviewers_total": 86,
+        "reviewers_estimate": 0.2558139534883721,
+        "reviewers_ci_lower": 0.17543075268015518,
+        "reviewers_ci_upper": 0.35707906459892824
+      }
+    },
+    {
+      "key": {
+        "sentence": "five_passage_unfaithful_share"
+      },
+      "printed": {
+        "text": "13.6\\% (95\\% CI 7.8--20.4\\%)"
+      },
+      "saved": {
+        "estimate": 0.13607742747761167,
+        "ci_lower": 0.07834483592440028,
+        "ci_upper": 0.204384807444116
+      }
+    },
+    {
+      "key": {
+        "sentence": "four_label_agreement"
+      },
+      "printed": {
+        "text": "163 of 221 statements (73.8\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "binary_agreement"
+      },
+      "printed": {
+        "text": "79.1\\% of the statements"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "binary_agreement_counts"
+      },
+      "printed": {
+        "text": "140 of 177, 95\\% CI 72.5--84.4\\%"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "binary_chance"
+      },
+      "printed": {
+        "text": "against 51.4\\% expected"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "judge_agreement"
+      },
+      "printed": {
+        "text": "agreed with 88.4\\% in the five-passage assessment and 75.9\\% in the forty-passage"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "forty_passage_false_positive_rate"
+      },
+      "printed": {
+        "text": "13.5\\% (1.1--29.0\\%) of faithful"
+      },
+      "saved": {
+        "estimate": 0.13530037595324332
+      }
+    },
+    {
+      "key": {
+        "sentence": "forty_passage_false_negative_rate"
+      },
+      "printed": {
+        "text": "14.0\\% (4.4--24.9\\%) of unfaithful"
+      },
+      "saved": {
+        "estimate": 0.14029661015476688
+      }
+    },
+    {
+      "key": {
+        "sentence": "five_passage_sensitivity"
+      },
+      "printed": {
+        "text": "39.2\\% (95\\% CI 23.5--66.9\\%) of unfaithful"
+      },
+      "saved": {
+        "estimate": 0.3923941007830971,
+        "ci_lower": 0.2353572899851794,
+        "ci_upper": 0.6687934602068716
+      }
+    },
+    {
+      "key": {
+        "sentence": "five_passage_specificity"
+      },
+      "printed": {
+        "text": "99.1\\% (97.8--100\\%) of faithful"
+      },
+      "saved": {
+        "estimate": 0.9911705083814802,
+        "ci_lower": 0.9778574462851178,
+        "ci_upper": 1.0
+      }
+    },
+    {
+      "key": {
+        "sentence": "forty_passage_sensitivity"
+      },
+      "printed": {
+        "text": "86.0\\% (75.1--95.6\\%) of unfaithful"
+      },
+      "saved": {
+        "estimate": 0.8597033898452331,
+        "ci_lower": 0.7510962448690514,
+        "ci_upper": 0.9562181072171457
+      }
+    },
+    {
+      "key": {
+        "sentence": "forty_passage_specificity"
+      },
+      "printed": {
+        "text": "86.5\\% (71.0--98.9\\%) of faithful"
+      },
+      "saved": {
+        "estimate": 0.8646996240467566,
+        "ci_lower": 0.7097656615377888,
+        "ci_upper": 0.9891040642477362
+      }
+    },
+    {
+      "key": {
+        "sentence": "evaluability_agreement"
+      },
+      "printed": {
+        "text": "160 of 163 statements (98.2\\%, 94.7--99.4\\%)"
+      },
+      "saved": {
+        "agreement_successes": 160,
+        "agreement_total": 163,
+        "agreement_estimate": 0.9815950920245399,
+        "agreement_ci_lower": 0.9472918604459674,
+        "agreement_ci_upper": 0.9937212493035056
+      }
+    },
+    {
+      "key": {
+        "sentence": "evaluability_agreement_appendix"
+      },
+      "printed": {
+        "text": "Agreement was 160 of 163 (98.2\\%, 95\\% CI 94.7--99.4\\%)"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "kappa"
+      },
+      "printed": {
+        "text": "$\\kappa=0.92$ (95\\% bootstrap CI 0.81--1.00)"
+      },
+      "saved": {
+        "kappa": 0.9196912465101001,
+        "ci_lower": 0.811298911785135,
+        "ci_upper": 1.0
+      }
+    },
+    {
+      "key": {
+        "sentence": "rejected_per_sample"
+      },
+      "printed": {
+        "text": "Each sample included 13 rejected statements"
+      },
+      "saved": {
+        "five_passage": 13,
+        "forty_passage": 13
+      }
+    },
+    {
+      "key": {
+        "sentence": "rejected_confirmed"
+      },
+      "printed": {
+        "text": "20 of the 26"
+      },
+      "saved": {}
+    },
+    {
+      "key": {
+        "sentence": "sample_per_model"
+      },
+      "printed": {
+        "text": "Llama 3.1 (66), Qwen3 (88), and Gemini 3.5 Flash (67)"
+      },
+      "saved": {
+        "llama_3_1_8b": 66,
+        "qwen3_8b": 88,
+        "gemini_3_5_flash": 67
+      }
+    },
+    {
+      "key": {
+        "sentence": "ratings"
+      },
+      "printed": {
+        "text": "442 ratings"
+      },
+      "saved": {
+        "ratings": 442
+      }
+    },
+    {
+      "key": {
+        "sentence": "five_passage_selection"
+      },
+      "printed": {
+        "faithful": "96",
+        "unfaithful": "34"
+      },
+      "saved": {
+        "faithful": 96,
+        "unfaithful": 34
+      }
+    }
+  ]
+}
